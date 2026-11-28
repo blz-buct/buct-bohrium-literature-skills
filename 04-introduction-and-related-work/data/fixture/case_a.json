@@ -1,0 +1,77 @@
+{
+  "case_id": "case_a",
+  "topic": "efficient long-document question answering with sparse retrieval",
+  "venue": "FIXTURE-VENUE-A",
+  "language": "en",
+  "fixture_note": "Hand-written fixture for intro-ledger; not a real submission and the literature entries are fictional.",
+  "literature": [
+    {
+      "id": "L1",
+      "title": "FIXTURE-L1: sparse retrieval for long documents",
+      "authors": "Fixture Author A",
+      "year": 2021,
+      "venue": "FIXTURE-VENUE-A",
+      "kind": "method"
+    },
+    {
+      "id": "L2",
+      "title": "FIXTURE-L2: dual encoders for passage search",
+      "authors": "Fixture Author B",
+      "year": 2022,
+      "venue": "FIXTURE-VENUE-B",
+      "kind": "baseline"
+    },
+    {
+      "id": "L3",
+      "title": "FIXTURE-L3: cross-encoder reranking at scale",
+      "authors": "Fixture Author C",
+      "year": 2023,
+      "venue": "FIXTURE-VENUE-C",
+      "kind": "method"
+    },
+    {
+      "id": "L4",
+      "title": "FIXTURE-L4: long-document QA benchmark",
+      "authors": "Fixture Author D",
+      "year": 2020,
+      "venue": "FIXTURE-VENUE-D",
+      "kind": "dataset"
+    }
+  ],
+  "claims": [
+    {
+      "id": "B1",
+      "role": "background",
+      "text": "Sparse retrieval keeps inference cost linear in the number of indexed passages, which matters when a single query has to cover a long input.",
+      "supports": [
+        "L1",
+        "L2"
+      ]
+    },
+    {
+      "id": "R1",
+      "role": "related",
+      "text": "Dual encoders dominate short-passage benchmarks, while cross-encoder reranking recovers accuracy on long passages at a much higher cost per query.",
+      "supports": [
+        "L3",
+        "L4"
+      ]
+    },
+    {
+      "id": "G1",
+      "role": "gap",
+      "text": "No prior fixture work reports latency and answer quality on the same long-document split: existing systems either re-rank with a full cross encoder, which is quadratic in passages, or drop passages, which loses recall, so the two costs are never compared under one budget.",
+      "supports": [
+        "L1",
+        "L3"
+      ]
+    },
+    {
+      "id": "D1",
+      "role": "contribution",
+      "text": "We report latency and answer quality for both families under one token budget on the fixture split.",
+      "evidence": "Table 2 (fixture): sparse 0.71 EM at 38 ms/query, dense+rerank 0.74 EM at 210 ms/query.",
+      "supports": []
+    }
+  ]
+}

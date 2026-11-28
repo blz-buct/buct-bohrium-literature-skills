@@ -1,0 +1,41 @@
+{
+  "note": "示例数据：由 cite-loom 自造用于测试，非真实文献，不可引用。",
+  "entries": [
+    {
+      "id": "C1",
+      "number": "1",
+      "source_format": "bibtex",
+      "raw": "@article{c1, author={Bakker, Ines and Moreau, Luc}, title={Ultrafiltration pre-treatment for seawater desalination}, journal={Desalination}, year={2018}, volume={445}, pages={20-28}, doi={10.1016/j.desal.2018.07.021}}"
+    },
+    {
+      "id": "C2",
+      "number": "2",
+      "source_format": "ris",
+      "raw": "TY  - JOUR\nAU  - Rossi, Giulia\nTI  - Chlorine disinfection by-products in distribution systems\nJO  - Water Research\nPY  - 2019\nVL  - 160\nSP  - 42\nEP  - 55\nDO  - 10.1016/j.watres.2019.05.031\nER  - "
+    },
+    {
+      "id": "C3",
+      "number": "3",
+      "source_format": "apa",
+      "raw": "Nguyen, T., & Osei, K. (2020). Advanced oxidation for micropollutant removal. Chemical Engineering Journal, 400, 125912. https://doi.org/10.1016/j.cej.2020.125912"
+    },
+    {
+      "id": "C4",
+      "number": "4",
+      "source_format": "cnki",
+      "raw": "[4] 孙某, 吴某. 阳离子聚合物调理污泥的脱水性能[J]. 中国给水排水, 2017, 33(11): 92-97. DOI: 10.19853/j.zgjsps.1000-4602.2017.11.019"
+    },
+    {
+      "id": "C5",
+      "number": "5",
+      "source_format": "bibtex",
+      "raw": "@article{c5, author={Tanaka, Hiro and Sato, Emi}, title={Membrane cleaning strategies: an overview}, journal={Journal of Water Process Engineering}, year={2021}, volume={41}, pages={102045}, doi={10.1016/j.jwpe.2021.102045}}"
+    },
+    {
+      "id": "C6",
+      "number": "6",
+      "source_format": "apa",
+      "raw": "Andersen, P. (2016). Real-time control of biological nutrient removal. Water Science and Technology, 74(8), 1890-1899. https://doi.org/10.2166/wst.2016.365"
+    }
+  ]
+}

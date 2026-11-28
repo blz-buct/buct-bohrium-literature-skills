@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "xlate-term-lock check report",
+  "description": "Payload written by `xlate.py check` to --out/--json. Validated by --validate and by tests/test_xlate.py.",
+  "type": "object",
+  "required": [
+    "skill",
+    "skill_version",
+    "case_id",
+    "status",
+    "status_reasons",
+    "alignment",
+    "coverage",
+    "terms",
+    "numbers",
+    "citations",
+    "formulas",
+    "relations",
+    "evidence",
+    "uncertainty",
+    "glossary_used"
+  ],
+  "properties": {
+    "skill": {"type": "string", "enum": ["xlate-term-lock"]},
+    "skill_version": {"type": "string"},
+    "case_id": {"type": ["string", "null"]},
+    "status": {"type": "string", "enum": ["pass", "partial", "fail"]},
+    "status_reasons": {"type": "array", "items": {"type": "string"}},
+    "alignment": {
+      "type": "object",
+      "required": ["ok", "missing", "duplicated", "extra", "order"],
+      "properties": {
+        "ok": {"type": "boolean"},
+        "source_segments": {"type": "integer"},
+        "target_segments": {"type": "integer"},
+        "missing": {"type": "array", "items": {"type": "string"}},
+        "duplicated": {"type": "array", "items": {"type": "string"}},
+        "extra": {"type": "array", "items": {"type": "string"}},
+        "order": {"type": "array", "items": {"type": "string"}},
+        "out_of_order": {"type": "boolean"}
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["segments_total", "segments_need_translation",
+                   "segments_translated", "coverage_rate"],
+      "properties": {
+        "segments_total": {"type": "integer"},
+        "segments_need_translation": {"type": "integer"},
+        "segments_translated": {"type": "integer"},
+        "passthrough": {"type": "array", "items": {"type": "string"}},
+        "passthrough_verified": {"type": "array", "items": {"type": "string"}},
+        "mixed_language": {"type": "array", "items": {"type": "string"}},
+        "coverage_rate": {"type": "number"}
+      }
+    },
+    "terms": {
+      "type": "object",
+      "required": ["entries", "confirmed", "required_checks", "satisfied",
+                   "consistency_rate"],
+      "properties": {
+        "entries": {"type": "integer"},
+        "confirmed": {"type": "integer"},
+        "required_checks": {"type": "integer"},
+        "satisfied": {"type": "integer"},
+        "consistency_rate": {"type": "number"},
+        "violations": {"type": "array", "items": {"type": "object"}},
+        "forbidden_hits": {"type": "array", "items": {"type": "object"}},
+        "terms_used": {"type": "array", "items": {"type": "object"}},
+        "extraction_proposals": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "numbers": {
+      "type": "object",
+      "required": ["source_tokens", "matched", "preservation_rate"],
+      "properties": {
+        "source_tokens": {"type": "integer"},
+        "matched": {"type": "integer"},
+        "preservation_rate": {"type": "number"},
+        "missing": {"type": "array", "items": {"type": "object"}},
+        "extra": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "citations": {
+      "type": "object",
+      "required": ["source_markers", "target_markers"],
+      "properties": {
+        "source_markers": {"type": "array"},
+        "target_markers": {"type": "array"},
+        "missing": {"type": "array", "items": {"type": "object"}},
+        "extra": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "formulas": {
+      "type": "object",
+      "required": ["source_numbers", "target_numbers"],
+      "properties": {
+        "source_numbers": {"type": "array"},
+        "target_numbers": {"type": "array"},
+        "missing": {"type": "array", "items": {"type": "object"}},
+        "extra": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "relations": {
+      "type": "object",
+      "required": ["cues_checked", "missing"],
+      "properties": {
+        "cues_checked": {"type": "integer"},
+        "missing": {"type": "array", "items": {"type": "object"}},
+        "note": {"type": "string"}
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["segment", "section", "page", "chars"],
+        "properties": {
+          "segment": {"type": "string"},
+          "section": {"type": "string"},
+          "page": {"type": "integer"},
+          "chars": {"type": "integer"}
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": ["missing", "manual_confirm"],
+      "properties": {
+        "missing": {"type": "array"},
+        "manual_confirm": {"type": "array"}
+      }
+    },
+    "glossary_used": {"type": "array", "items": {"type": "object"}}
+  }
+}

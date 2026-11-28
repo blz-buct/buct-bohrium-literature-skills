@@ -1,0 +1,447 @@
+{
+ "note": "Measured on the build machine with scripts/pdfmini.py; the four source PDFs are public arXiv papers and are not redistributed in this bundle.",
+ "measured_at": "2026-11-27",
+ "papers": [
+  {
+   "key": "attention",
+   "title": "Attention Is All You Need",
+   "source": "attention.pdf",
+   "pages": 15,
+   "sections": 26,
+   "tables": [
+    {
+     "page": 8,
+     "rows": 6,
+     "cols": 6,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 9,
+     "rows": 3,
+     "cols": 6,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 9,
+     "rows": 3,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 10,
+     "rows": 13,
+     "cols": 3,
+     "grid_method": "inferred"
+    }
+   ],
+   "equations": [
+    "1",
+    "2",
+    "3"
+   ],
+   "references": 40,
+   "missing": [],
+   "missing_count": 0,
+   "section_titles": [
+    "Attention Is All You Need",
+    "Abstract",
+    "1 Introduction",
+    "2 Background",
+    "3 Model Architecture",
+    "3.1 Encoder and Decoder Stacks",
+    "3.2 Attention",
+    "3.2.1 Scaled Dot-Product Attention",
+    "3.2.2 Multi-Head Attention",
+    "3.2.3 Applications of Attention in our Model",
+    "3.3 Position-wise Feed-Forward Networks",
+    "3.4 Embeddings and Softmax",
+    "3.5 Positional Encoding",
+    "4 Why Self-Attention",
+    "5 Training",
+    "5.1 Training Data and Batching",
+    "5.2 Hardware and Schedule",
+    "5.3 Optimizer",
+    "5.4 Regularization",
+    "6 Results",
+    "6.1 Machine Translation",
+    "6.2 Model Variations",
+    "6.3 English Constituency Parsing",
+    "7 Conclusion",
+    "References",
+    "Attention Visualizations"
+   ],
+   "elapsed_s": 1.12
+  },
+  {
+   "key": "bert",
+   "title": "BERT",
+   "source": "bert.pdf",
+   "pages": 16,
+   "sections": 21,
+   "tables": [
+    {
+     "page": 6,
+     "rows": 5,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 7,
+     "rows": 5,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 9,
+     "rows": 4,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 16,
+     "rows": 10,
+     "cols": 7,
+     "grid_method": "ruled"
+    }
+   ],
+   "equations": [],
+   "references": 69,
+   "missing": [],
+   "missing_count": 0,
+   "section_titles": [
+    "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "2.1 Unsupervised Feature-based Approaches",
+    "2.2 Unsupervised Fine-tuning Approaches",
+    "2.3 Transfer Learning from Supervised Data",
+    "3 BERT",
+    "3.1 Pre-training BERT",
+    "3.2 Fine-tuning BERT",
+    "4 Experiments",
+    "4.1 GLUE",
+    "4.2 SQuAD v1.1",
+    "4.3 SQuAD v2.0",
+    "4.4 SWAG",
+    "5 Ablation Studies",
+    "5.1 Effect of Pre-training Tasks",
+    "5.2 Effect of Model Size",
+    "5.3 Feature-based Approach with BERT",
+    "6 Conclusion",
+    "References"
+   ],
+   "elapsed_s": 0.65
+  },
+  {
+   "key": "t5",
+   "title": "T5",
+   "source": "t5.pdf",
+   "pages": 67,
+   "sections": 43,
+   "tables": [
+    {
+     "page": 14,
+     "rows": 4,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 21,
+     "rows": 4,
+     "cols": 4,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 39,
+     "rows": 3,
+     "cols": 4,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 39,
+     "rows": 3,
+     "cols": 6,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 39,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 39,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 41,
+     "rows": 4,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 57,
+     "rows": 12,
+     "cols": 5,
+     "grid_method": "inferred"
+    }
+   ],
+   "equations": [],
+   "references": 146,
+   "missing": [],
+   "missing_count": 0,
+   "section_titles": [
+    "Exploring the Limits of Transfer Learning with a Uni\u001ced Text-to-Text Transformer",
+    "Abstract",
+    "1. Introduction",
+    "2. Setup",
+    "2.1 Model",
+    "2.2 The Colossal Clean Crawled Corpus",
+    "2.3 Downstream Tasks",
+    "2.4 Input and Output Format",
+    "3. Experiments",
+    "3.1 Baseline",
+    "3.1.1 Model",
+    "3.1.2 Training",
+    "3.1.3 Vocabulary",
+    "3.1.4 Unsupervised Objective",
+    "3.1.5 Baseline Performance",
+    "3.2 Architectures",
+    "3.2.1 Model Structures",
+    "3.2.2 Comparing Different Model Structures",
+    "3.2.3 Objectives",
+    "3.2.4 Results",
+    "3.3 Unsupervised Objectives",
+    "3.3.1 Disparate High-Level Approaches",
+    "3.3.2 Simplifying the BERT Objective",
+    "3.3.3 Varying the Corruption Rate",
+    "3.3.4 Corrupting Spans",
+    "3.3.5 Discussion",
+    "3.4 Pre-training Data set",
+    "3.4.1 Unlabeled Data Sets",
+    "3.4.2 Pre-training Data set Size",
+    "3.5 Training Strategy",
+    "3.5.1 Fine-tuning Methods",
+    "3.5.2 Multi-task Learning",
+    "3.5.3 Combining Multi-Task Learning with Fine-Tuning",
+    "3.6 Scaling",
+    "3.7 Putting It All Together",
+    "4. Re\u001dection",
+    "4.1 Takeaways",
+    "4.2 Outlook",
+    "1. Ground-truth:",
+    "2. Ground-truth:",
+    "3. Ground-truth:",
+    "4. Ground-truth:",
+    "References"
+   ],
+   "elapsed_s": 5.07
+  },
+  {
+   "key": "gpt3",
+   "title": "GPT-3",
+   "source": "gpt3.pdf",
+   "pages": 60,
+   "sections": 50,
+   "tables": [
+    {
+     "page": 15,
+     "rows": 10,
+     "cols": 7,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 19,
+     "rows": 7,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 27,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 37,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 38,
+     "rows": 8,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 48,
+     "rows": 4,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 52,
+     "rows": 5,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 55,
+     "rows": 4,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 55,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 56,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 56,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 56,
+     "rows": 2,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 57,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 57,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 59,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 59,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 59,
+     "rows": 2,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 60,
+     "rows": 3,
+     "cols": 3,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 60,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 60,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 60,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    },
+    {
+     "page": 60,
+     "rows": 3,
+     "cols": 2,
+     "grid_method": "inferred"
+    }
+   ],
+   "equations": [],
+   "references": 0,
+   "missing": [
+    {
+     "item": "page text",
+     "page": 1
+    }
+   ],
+   "missing_count": 1,
+   "section_titles": [
+    "1 Introduction",
+    "2 Approach",
+    "2.1 Model and Architectures",
+    "2.2 Training Dataset",
+    "2.3 Training Process",
+    "2.4 Evaluation",
+    "3 Results",
+    "3.1 Language Modeling, Cloze, and Completion Tasks",
+    "3.1.1 Language Modeling",
+    "3.1.2 LAMBADA",
+    "3.1.3 HellaSwag",
+    "3.1.4 StoryCloze",
+    "3.2 Closed Book Question Answering",
+    "3.3 Translation",
+    "3.4 Winograd-Style Tasks",
+    "3.5 Common Sense Reasoning",
+    "3.6 Reading Comprehension",
+    "3.7 SuperGLUE",
+    "3.8 NLI",
+    "3.9 Synthetic and Qualitative Tasks",
+    "3.9.1 Arithmetic",
+    "3.9.2 Word Scrambling and Manipulation Tasks",
+    "3.9.3 SAT Analogies",
+    "3.9.4 News Article Generation",
+    "3.9.5 Learning and Using Novel Words",
+    "3.9.6 Correcting English Grammar",
+    "4 Measuring and Preventing Memorization Of Benchmarks",
+    "5 Limitations",
+    "6 Broader Impacts",
+    "6.1 Misuse of Language Models",
+    "6.1.1 Potential Misuse Applications",
+    "6.1.2 Threat Actor Analysis",
+    "6.1.3 External Incentive Structures",
+    "6.2 Fairness, Bias, and Representation",
+    "6.2.1 Gender",
+    "6.2.2 Race",
+    "6.2.3 Religion",
+    "6.2.4 Future Bias and Fairness Challenges",
+    "6.3 Energy Usage",
+    "7 Related Work",
+    "8 Conclusion",
+    "Acknowledgements",
+    "Contributions",
+    "A Details of Common Crawl Filtering",
+    "B Details of Model Training",
+    "C Details of Test Set Contamination Studies",
+    "D Total Compute Used to Train Language Models",
+    "E Human Quality Assessment of Synthetic News Articles",
+    "F Additional Samples from GPT-3",
+    "G Details of Task Phrasing and Speci\u0002cations"
+   ],
+   "elapsed_s": 3.77
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "note": "合成夹具：两篇独立编排的虚构论文，DOI 使用 10.0000/ 保留示例前缀，不是真实论文，也不代表真实实验。",
+  "papers": [
+    {
+      "source_id": "paper_a",
+      "doi": "10.0000/fixture.10a",
+      "title": "合成示例甲：方法 X 的主实验",
+      "authors": ["Fixture Author A"],
+      "year": 2024,
+      "version": "v1.0-fixture",
+      "license": "CC0-1.0 (synthetic fixture)",
+      "paragraphs": [
+        {
+          "paragraph_id": "A-P1",
+          "text": "MethodX 使用 DatasetD1。MethodX 属于 SupervisedLearning。"
+        },
+        {
+          "paragraph_id": "A-P2",
+          "text": "MethodX 验证 DatasetD1。Method-X 验证 Dataset-D1。MethodX 改进 MethodY。MethodX 对比 BaselineB。"
+        },
+        {
+          "paragraph_id": "A-P3",
+          "text": "MethodY 属于 UnsupervisedLearning。"
+        },
+        {
+          "paragraph_id": "A-P4",
+          "text": "实验重复三次。"
+        }
+      ]
+    },
+    {
+      "source_id": "paper_b",
+      "doi": "10.0000/fixture.10b",
+      "title": "合成示例乙：方法 W 的跨数据集比较",
+      "authors": ["Fixture Author B"],
+      "year": 2025,
+      "version": "v1.0-fixture",
+      "license": "CC0-1.0 (synthetic fixture)",
+      "paragraphs": [
+        {
+          "paragraph_id": "B-P1",
+          "text": "MethodX 验证 DatasetD2。MethodY 属于 UnsupervisedLearning。"
+        },
+        {
+          "paragraph_id": "B-P2",
+          "text": "MethodW 对比 MethodX。MethodW 改进 MethodY。MethodX 对比 MethodY。"
+        },
+        {
+          "paragraph_id": "B-P3",
+          "text": "ToolT 使用 DatasetD1。"
+        }
+      ]
+    }
+  ]
+}

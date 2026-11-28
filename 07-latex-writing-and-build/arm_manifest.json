@@ -1,0 +1,171 @@
+{
+ "arm_version": "1.1",
+ "paper": {
+  "title": "写作13｜LaTeX 写作与编译",
+  "challenge_id": "product-arena-07-865de7e4"
+ },
+ "entrypoint": "src/reproduce.py",
+ "environment": {
+  "dependencies": "requirements.txt",
+  "gpu_required": false,
+  "python_version": "3.11",
+  "estimated_runtime_minutes": 0.28
+ },
+ "execution": {
+  "log_path": "results/run.log",
+  "exit_code": 0,
+  "ran_at": "2026-11-28T09:06:20Z",
+  "wall_time_s": 11,
+  "artifacts": [
+   {
+    "id": "answer",
+    "path": "execution/results/answer.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "c273d88e84cb6843bcb141f41844a5aa98d329e5f9efb5cf4c3ae7833940119a"
+   },
+   {
+    "id": "checks",
+    "path": "execution/results/checks.json",
+    "type": "metric",
+    "format": "json",
+    "checksum_sha256": "d3f89d93d6d39fcff20d067458cfb61028fffaeb57af13c45023e4d14217c8bb"
+   },
+   {
+    "id": "report",
+    "path": "execution/results/latex_report.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "70ab15f575aece0ba4cb08ea21bd8eadc5ee9074eb83e99c9c1e82ed89f5cc73"
+   },
+   {
+    "id": "scaffold",
+    "path": "execution/results/scaffold.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "97ab699b37bfb679cb7aabb3daf0109c03bbaec76b8b3b874b5fb5a6aec7a7c4"
+   },
+   {
+    "id": "defects",
+    "path": "execution/results/defects_broken.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "fdbd874f7b76b5e7ef70f868bd6a950afee7b428c7837cdd6ad8e6323eaabf54"
+   },
+   {
+    "id": "fixes",
+    "path": "execution/results/fixes_broken.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "d360aa85eb87e6e522027faedca68a9e1d0ea2ab03fedd99d249d7ba48dbbba9"
+   },
+   {
+    "id": "fixed-tex",
+    "path": "execution/results/broken_fixed.tex",
+    "type": "data",
+    "format": "other",
+    "checksum_sha256": "72f5ee5ca0c6f6602a6535c84352c23c6f9c98b8fd3d936efb31daed6fee6f0e"
+   },
+   {
+    "id": "selftest",
+    "path": "execution/results/selftest.txt",
+    "type": "data",
+    "format": "other",
+    "checksum_sha256": "97cc3b58c3bc7625d136b0cf58d27a37499767b9aac0bcc248ea54395e26313d"
+   },
+   {
+    "id": "compile",
+    "path": "execution/results/compile.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "f1702e1a2da40034b6e103646e537bb5309d166b8195bd22ecc68139f3cdf27b"
+   },
+   {
+    "id": "unittest",
+    "path": "execution/results/unittest.txt",
+    "type": "data",
+    "format": "other",
+    "checksum_sha256": "36cec5b43340ed7acd46b51466ae1af9866408908b34d46dbc89b349b5bd1398"
+   },
+   {
+    "id": "robustness",
+    "path": "execution/results/robustness.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "300fe8e856a07f61a384962cdf0c902f6bfd5fb3c5941e86caadfb341d32eeb8"
+   },
+   {
+    "id": "contract",
+    "path": "execution/results/contract.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "8b231ea3b8fb0bc4bd5ff38bb353fa8ca7ad71394d459c632a26f98de2ba84b2"
+   },
+   {
+    "id": "run_log",
+    "path": "execution/run.log",
+    "type": "log",
+    "format": "txt",
+    "checksum_sha256": "db1bf767c4889c22e0ee0e616121112797f56d26ee689d279a43548bd99bb7ad"
+   }
+  ]
+ },
+ "expected_outputs": [
+  {
+   "name": "坏交叉引用定位召回率",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "引用修复后未定义引用数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "重复标签识别与去重",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "环境配对错误修复率",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "干净文档静态误报数（越低越好）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  }
+ ],
+ "characterization": {
+  "path": "characterization.json"
+ },
+ "trace": "trace/trace.jsonl",
+ "handoff": {
+  "status": "partial",
+  "blocked_by": "",
+  "next_suggestion": "拿到平台模板后增加 .cls/.sty 版本探测与多轮编译日志解析，并把跨文件 \\input 的 label 合并进来。",
+  "hypothesis": "只要把“注释屏蔽但保留字符偏移”和“唯一候选才自动改”这两条守住，静态修复就能在不伪造内容的前提下把首轮编译的引用类 fatal 项清零。"
+ },
+ "skills_used": []
+}

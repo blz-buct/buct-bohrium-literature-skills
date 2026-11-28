@@ -1,0 +1,2 @@
+https://github.com/blz-buct/buct-bohrium-literature-skills
+01-literature-translation/data/SKILL.md

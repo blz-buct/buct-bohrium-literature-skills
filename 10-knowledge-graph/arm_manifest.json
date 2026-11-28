@@ -1,0 +1,199 @@
+{
+ "arm_version": "1.1",
+ "paper": {
+  "title": "阅读15｜文献知识图谱构建",
+  "challenge_id": "product-arena-10-760d1a0b"
+ },
+ "entrypoint": "src/reproduce.py",
+ "environment": {
+  "dependencies": "requirements.txt",
+  "gpu_required": false,
+  "python_version": "3.11",
+  "estimated_runtime_minutes": 0.25
+ },
+ "execution": {
+  "log_path": "results/run.log",
+  "exit_code": 0,
+  "ran_at": "2026-11-28T09:05:27Z",
+  "wall_time_s": 9,
+  "artifacts": [
+   {
+    "id": "answer",
+    "path": "execution/results/answer.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "6654a9f70211c54b630bcfb2cd156cc837c92b557e472b86987386f2121e3d3b"
+   },
+   {
+    "id": "checks",
+    "path": "execution/results/checks.json",
+    "type": "metric",
+    "format": "json",
+    "checksum_sha256": "f9b571b51368f637af046ab903b33de1df4c56c0e37c4570841af813fdacd792"
+   },
+   {
+    "id": "graph",
+    "path": "execution/results/graph.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "68390712fb60f8733693c7ccf49f4eacd80283feb8f59fc0c42d59d6f5bef030"
+   },
+   {
+    "id": "scaffold",
+    "path": "execution/results/scaffold.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "7885a2a78de08b01b7003bea680f8ae8eefc1582c7ad61944672f8850db39253"
+   },
+   {
+    "id": "graphml",
+    "path": "execution/results/graph.graphml",
+    "type": "data",
+    "format": "other",
+    "checksum_sha256": "eef0b96fac949bfe2ad277b7b99f15ba2689ed6b6f334ec757bf94b6de4375a3"
+   },
+   {
+    "id": "cypher",
+    "path": "execution/results/graph.cypher",
+    "type": "data",
+    "format": "other",
+    "checksum_sha256": "d5832d88eecfd4f0deb5122a4462656e7d9ad15931b02c2c8366e324bd888eee"
+   },
+   {
+    "id": "queries",
+    "path": "execution/results/queries.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "7904bf8fd2b6d049ed8e20cbf93d6563b60e15d2db790084d93185df173f24ee"
+   },
+   {
+    "id": "summary",
+    "path": "execution/results/kg_summary.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "7e2e7e8660d808ef606ada7b13d1ef3b942bc7af4a51bcb9b3573871be55a866"
+   },
+   {
+    "id": "selftest",
+    "path": "execution/results/selftest.txt",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "bb20413b109c54c7da14715beb7d9b95fcc62bfad34860fd24452a9835181575"
+   },
+   {
+    "id": "unittest",
+    "path": "execution/results/unittest.txt",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "ec80267d592af9f0267d8a1bc820030f2f9e828c7a7493dbb713468b94a0e42d"
+   },
+   {
+    "id": "robustness",
+    "path": "execution/results/robustness.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "6ac28b85c3def03a101996e8e98f1b373b9642cd7dfe4135d5e4060fcaf014b2"
+   },
+   {
+    "id": "timeout",
+    "path": "execution/results/timeout.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "815a1f8efdf70002142107dcdb03d36aca5dd599586d607ec22a2a9619e7c8aa"
+   },
+   {
+    "id": "concurrency",
+    "path": "execution/results/concurrency.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "678a3d33ba483af828370754a1469a1d67c6344911e19638da28bc087878b775"
+   },
+   {
+    "id": "schema",
+    "path": "execution/results/schema.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "3c5373eb915a93242f0c985cdc81ab28e4716867cd35958375e801a13628794f"
+   },
+   {
+    "id": "contract",
+    "path": "execution/results/contract.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "1f65fe32d19ffd9b3cc354122ccdaad2f86d0b73217a9cd0e8267c90ef86331a"
+   },
+   {
+    "id": "rubric",
+    "path": "execution/results/rubric.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "4db20de2307e291052b5ded4f2857ede6ac5e60097d73b3e0713ae9034cc960e"
+   },
+   {
+    "id": "run_log",
+    "path": "execution/run.log",
+    "type": "log",
+    "format": "txt",
+    "checksum_sha256": "b04f629a68053326d4370308d9ce35a8e5525bb3b53c31e332d4a5987babc89c"
+   }
+  ]
+ },
+ "expected_outputs": [
+  {
+   "name": "抽取边数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "节点数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "冲突组数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "句子覆盖率",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "三轮查询结果条数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  }
+ ],
+ "characterization": {
+  "path": "characterization.json"
+ },
+ "trace": "trace/trace.jsonl",
+ "handoff": {
+  "status": "partial",
+  "blocked_by": "",
+  "next_suggestion": "拿到真实论文后，把别名表换成材料实体表并补中文实体分词；再为条件从句增加显式 qualifier 字段，避免把带条件的结论抽成无条件边。",
+  "hypothesis": "把“实体必须在句中出现、证据必须能切片回原文、同对实体不同关系不合并”变成构建时断言，可以在不调用模型的前提下把文献图谱的可追溯性守住。"
+ },
+ "skills_used": []
+}

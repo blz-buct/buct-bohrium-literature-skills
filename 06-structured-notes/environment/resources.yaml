@@ -1,0 +1,28 @@
+# Resource entry point for the evaluator: bundled files are relative to data/.
+entry: data/SKILL.md
+cli: python3 data/case_entry.py
+network: false
+budget_seconds: 900
+resources:
+  - path: RESULTS.md
+    kind: doc
+  - path: SKILL.md
+    kind: doc
+  - path: case_entry.py
+    kind: script
+  - path: fixtures/notes_a.json
+    kind: fixture
+  - path: fixtures/notes_b.json
+    kind: fixture
+  - path: fixtures/notes_c.json
+    kind: fixture
+  - path: fixtures/paper_a.json
+    kind: fixture
+  - path: fixtures/paper_c.json
+    kind: fixture
+  - path: make_fixtures.py
+    kind: script
+  - path: notes.py
+    kind: script
+  - path: schema/result.schema.json
+    kind: schema

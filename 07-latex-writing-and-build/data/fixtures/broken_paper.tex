@@ -1,0 +1,104 @@
+% ============================================================================
+% 合成夹具（示例），随 latex-lint 包分发，用于演示静态体检与交叉引用修复。
+% 它不是平台下发的正式案例；这份坏夹具没有编译过（本机 MiKTeX 只实测了 minimal.tex）。
+% 预埋：5 个公式、8 个坏交叉引用、1 个重复标签、2 个环境配对错误、
+%       1 处花括号未闭合、4 处数学模式非法字符、1 张不规范三线表。
+% ============================================================================
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\bibliographystyle{plain}
+
+\begin{document}
+\title{示例稿件：稀疏注意力用于中英翻译}
+\author{示例作者}
+\maketitle
+
+\section{引言}\label{sec:introduction}
+机器翻译系统的质量通常用 BLEU 衡量。早期工作见 \cite{smith2020,ghost2021}，
+另一条路线见 \cite{doe2019,missing2022}。本节结论可参见第~\ref{sec:introducion}~节，
+相关工作见第~\ref{sec:relatedwork}~节，方法见第~\ref{sec:methd}~节。
+
+\section{相关工作}\label{sec:related-work}
+循环网络与注意力机制的对比可追溯到图~\ref{fig:pipelne}。本文延续
+\ref{sec:experiments} 的实验设置，并复用 \eqref{eq:three} 的记号。
+
+\begin{figure}[t]
+\centering
+\fbox{示例框图占位}
+\caption{示例流程图（占位，非真实实验结果）}
+\label{fig:pipeline}
+\end{figure}
+
+\section{方法}\label{sec:method}
+模型由编码器与解码器组成，\textbf{这里故意少一个右花括号
+编码器的输出经过池化后送入解码器。
+
+\end{enumerate}
+\begin{itemize}
+  \item 稀疏注意力只保留 top-$k$ 的连接；
+  \item 位置编码使用正弦函数。
+
+\section{方法（重复标签，用于触发检测）}\label{sec:method}
+本段说明损失函数，参见公式~\ref{eq:on} 与公式~\ref{eq:tow}。
+
+\begin{equation}\label{eq:one}
+\mathcal{L} = -\sum_{i=1}^{N} \log p(y_i \mid x_i)
+\end{equation}
+
+\begin{equation}\label{eq:two}
+p(y_i \mid x_i) = \frac{\exp(z_i)}{\sum_j \exp(z_j)}
+\end{equation}
+
+\begin{equation}\label{eq:three}
+z_i = W h_i + b
+\end{equation}
+
+\begin{equation}\label{eq:four}
+h_i &= \mathrm{Attn}(Q, K, V)
+\end{equation}
+
+\begin{equation}\label{eq:five}
+\Delta = \alpha # \beta
+\end{equation}
+
+行内公式也有一个陷阱：$E = mc^2 % 这里的注释吃掉了收尾的美元符号
+
+\section{实验}\label{sec:experiments}
+结果见表~\ref{tab:result}，最后一个公式见
+\ref{eq:fivee}。
+
+\begin{table}[t]
+\centering
+\caption{示例结果（列格式含竖线、使用 hline，触发三线表警告）}
+\begin{tabular}{|l|c|}
+\hline
+模型 & BLEU \\
+\hline
+基线 & 29.3 \\
+本文 & 31.4 \\
+\hline
+\end{tabular}
+\label{tab:results}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{规范的三线表示例}
+\begin{tabular}{lc}
+\toprule
+设置 & BLEU \\
+\midrule
+低资源 & 28.7 \\
+全量 & 31.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{结论}\label{sec:conclusion}
+本文验证了稀疏注意力的有效性。
+
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,34 @@
+# Resource entry point for the evaluator: bundled files are relative to data/.
+entry: data/SKILL.md
+cli: python3 data/extract.py
+network: false
+budget_seconds: 900
+resources:
+  - path: RESULTS.md
+    kind: doc
+  - path: SKILL.md
+    kind: doc
+  - path: case01.pdf.b64
+    kind: doc
+  - path: case02.pdf.b64
+    kind: doc
+  - path: case03.pdf.b64
+    kind: doc
+  - path: case_merge.pdf.b64
+    kind: doc
+  - path: extract.py
+    kind: script
+  - path: gen_cases.py
+    kind: script
+  - path: ocr.py
+    kind: script
+  - path: pdfmini.py
+    kind: script
+  - path: real_world.json
+    kind: schema
+  - path: schema/result.schema.json
+    kind: schema
+  - path: table_compare.json
+    kind: schema
+  - path: tests/test_paper_parse.py
+    kind: script

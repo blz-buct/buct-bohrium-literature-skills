@@ -1,0 +1,52 @@
+{
+  "conclusion": "方法 M 在 D1 上优于基线；模块 C 对 D1 上的准确率有贡献。",
+  "creator": "fixture",
+  "created_at": "2025-01-01T00:00:00Z",
+  "license": "CC0-1.0",
+  "method": {
+    "id": "method:main",
+    "description": "在 D1 上做 5 折交叉验证并重复 10 次，报告平均准确率；D2 与消融实验使用同一套评估脚本。"
+  },
+  "assertions": [
+    {
+      "assertion_id": "assertion:09-1",
+      "text": "方法 M 在数据集 D1 上的准确率为 0.87。",
+      "evidence_id": "evidence:09-1",
+      "paragraph_id": "P1",
+      "evidence_quote": "方法 M 的准确率从 0.81 提升到 0.87",
+      "confidence": 0.95,
+      "confidence_reason": "主实验直接报告该数值，且重复 10 次；扣 0.05 是因为表格未在本文中给出标准差。",
+      "evidence_kind": "direct"
+    },
+    {
+      "assertion_id": "assertion:09-2",
+      "text": "方法 M 在数据集 D2 上的准确率为 0.79。",
+      "evidence_id": "evidence:09-2",
+      "paragraph_id": "P3",
+      "evidence_quote": "方法 M 的准确率为 0.79",
+      "confidence": 0.9,
+      "confidence_reason": "正文直接给出数值；D2 只报告了一个点估计，没有重复次数。",
+      "evidence_kind": "direct"
+    },
+    {
+      "assertion_id": "assertion:09-3",
+      "text": "基线 B 在数据集 D2 上的准确率为 0.83。",
+      "evidence_id": "evidence:09-3",
+      "paragraph_id": "P3",
+      "evidence_quote": "基线 B 的 0.83",
+      "confidence": 0.85,
+      "confidence_reason": "数值来自同一句的对比宾语，未给出基线 B 的独立表格。",
+      "evidence_kind": "direct"
+    },
+    {
+      "assertion_id": "assertion:09-4",
+      "text": "去掉模块 C 会使方法 M 在 D1 上的准确率下降 0.04。",
+      "evidence_id": "evidence:09-4",
+      "paragraph_id": "P4",
+      "evidence_quote": "去掉模块 C 后，方法 M 在 D1 上的准确率下降 0.04",
+      "confidence": 0.8,
+      "confidence_reason": "消融实验只给单次差值，没有方差；方向明确但幅度稳定性未知。",
+      "evidence_kind": "direct"
+    }
+  ]
+}

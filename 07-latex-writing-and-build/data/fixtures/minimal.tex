@@ -1,0 +1,29 @@
+% 最小可编译文档（静态检查示例，非正式案例）。
+% 中文正文用 ctexart，这样 pdflatex 能真正编出 PDF；若用 article 而不加 ctex，
+% 首个中文字符就会触发 "Unicode character ... not set up for use with LaTeX"，
+% 本 Skill 会在静态检查阶段先把这类缺陷报出来（cjk_without_ctex）。
+\documentclass[11pt]{ctexart}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\begin{document}
+\section{最小示例}\label{sec:min}
+本文只包含一个公式、一张三线表和一条引用~\cite{smith2020}。
+
+\begin{equation}\label{eq:min}
+E = mc^2
+\end{equation}
+
+公式~\eqref{eq:min} 是本文件唯一的编号公式。
+
+\begin{table}[t]
+\centering
+\caption{最小三线表}
+\begin{tabular}{lc}
+\toprule
+项 & 值 \\
+\midrule
+样本数 & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

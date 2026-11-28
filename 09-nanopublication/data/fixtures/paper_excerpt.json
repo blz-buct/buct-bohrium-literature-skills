@@ -1,0 +1,30 @@
+{
+  "paper": {
+    "source_id": "fixture-paper-09",
+    "doi": "10.0000/fixture.09",
+    "title": "合成示例：一个用于演示 Nanopublication 打包的虚构论文",
+    "authors": ["Fixture Author A", "Fixture Author B"],
+    "year": 2025,
+    "version": "v1.0-fixture",
+    "license": "CC0-1.0 (synthetic fixture, not a real paper)"
+  },
+  "note": "本文件是合成夹具，不是真实论文；DOI 10.0000/ 段为保留示例前缀。真实使用时请换成你自己的论文与段落。",
+  "paragraphs": [
+    {
+      "paragraph_id": "P1",
+      "text": "我们在数据集 D1 上进行主实验：方法 M 的准确率从 0.81 提升到 0.87。"
+    },
+    {
+      "paragraph_id": "P2",
+      "text": "主实验采用 5 折交叉验证，并重复 10 次，报告平均准确率。"
+    },
+    {
+      "paragraph_id": "P3",
+      "text": "在数据集 D2 上，方法 M 的准确率为 0.79，低于基线 B 的 0.83。"
+    },
+    {
+      "paragraph_id": "P4",
+      "text": "消融实验显示，去掉模块 C 后，方法 M 在 D1 上的准确率下降 0.04。"
+    }
+  ]
+}

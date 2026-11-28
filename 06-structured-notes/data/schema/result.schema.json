@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/note-anchor/result.schema.json",
+  "title": "note-anchor --json result",
+  "description": "The document written by `notes.py build --json` and `notes.py check --json`; keys are sorted, no timestamp is included, so identical inputs give byte-identical files.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "skill",
+    "version",
+    "mode",
+    "strict",
+    "exit_code",
+    "status",
+    "paper_id",
+    "input_sha256"
+  ],
+  "properties": {
+    "skill": {
+      "type": "string",
+      "enum": ["note-anchor"]
+    },
+    "version": {
+      "type": "string",
+      "description": "CLI version, e.g. 1.1.0"
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["build", "check"]
+    },
+    "strict": {
+      "type": "boolean"
+    },
+    "allow_fail": {
+      "type": "boolean",
+      "description": "check only: --allow-fail turns a fail verdict into exit code 0"
+    },
+    "exit_code": {
+      "type": "integer",
+      "enum": [0, 1, 2],
+      "description": "0 ok / 1 findings / 2 gate or usage"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ok", "pass", "partial", "fail"],
+      "description": "build is always ok; check mirrors the report verdict (pass/partial/fail)"
+    },
+    "paper_id": {
+      "type": "string"
+    },
+    "input_sha256": {
+      "type": "string",
+      "description": "sha256 of the input text (check: paper text + newline + notes text)"
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sections", "paragraphs", "chars", "figures", "tables"],
+      "properties": {
+        "sections": {"type": "integer"},
+        "paragraphs": {"type": "integer"},
+        "chars": {"type": "integer"},
+        "figures": {"type": "integer"},
+        "tables": {"type": "integer"}
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claims", "missing", "duplicates", "review", "errors"],
+      "properties": {
+        "claims": {"type": "integer"},
+        "missing": {"type": "integer"},
+        "duplicates": {"type": "integer"},
+        "review": {"type": "integer"},
+        "errors": {"type": "integer"}
+      }
+    }
+  }
+}

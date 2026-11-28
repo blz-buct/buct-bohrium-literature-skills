@@ -1,0 +1,90 @@
+{
+  "fixture_version": "1.0.0",
+  "note": "Hand-written fixture bundles; not real experiment records.",
+  "categories": [
+    "materials",
+    "instrument",
+    "software",
+    "statistics",
+    "ethics"
+  ],
+  "expectations": {
+    "case_full": {
+      "coverage": 1.0,
+      "found": [
+        "materials",
+        "instrument",
+        "software",
+        "statistics",
+        "ethics"
+      ],
+      "missing": [],
+      "todos": 0,
+      "conflicts": [],
+      "parameters": {
+        "batch_size": "32",
+        "learning_rate": "3e-5",
+        "epochs": "12",
+        "seed": "13",
+        "max_length": "512",
+        "beam": "4"
+      },
+      "strict_exit": 0
+    },
+    "case_partial": {
+      "coverage": 0.4,
+      "found": [
+        "materials",
+        "statistics"
+      ],
+      "missing": [
+        "instrument",
+        "software",
+        "ethics"
+      ],
+      "todos": 3,
+      "conflicts": [],
+      "parameters": {
+        "batch_size": "16",
+        "learning_rate": "5e-5",
+        "epochs": "8",
+        "seed": "7"
+      },
+      "strict_exit": 2
+    },
+    "case_conflict": {
+      "coverage": 0.8,
+      "found": [
+        "materials",
+        "instrument",
+        "software",
+        "statistics"
+      ],
+      "missing": [
+        "ethics"
+      ],
+      "todos": 1,
+      "conflicts": [
+        {
+          "key": "batch_size",
+          "values": [
+            "32",
+            "64"
+          ]
+        },
+        {
+          "key": "seed",
+          "values": [
+            "13",
+            "21"
+          ]
+        }
+      ],
+      "parameters": {
+        "learning_rate": "3e-5",
+        "epochs": "12"
+      },
+      "strict_exit": 2
+    }
+  }
+}

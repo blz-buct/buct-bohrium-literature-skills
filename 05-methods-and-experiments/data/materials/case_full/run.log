@@ -1,0 +1,4 @@
+[run] start
+[run] batch_size=32 seed=13 epochs=12
+[run] learning_rate=3e-5 max_length=512 beam=4
+[run] done

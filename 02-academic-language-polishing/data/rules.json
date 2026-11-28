@@ -1,0 +1,208 @@
+{
+  "version": "1.0.0",
+  "name": "academic-lint ruleset",
+  "notes": "Hand-authored rule set for this submission. Each rule carries the reason it exists (rationale) so a third party can decide whether a finding should be accepted; no external style guide is bundled or claimed as a source.",
+  "rules": [
+    {
+      "id": "CHI-01",
+      "category": "chinglish",
+      "label": "空转铺垫",
+      "severity": "high",
+      "auto": false,
+      "scope": "sentence",
+      "pattern": "\\b(?:as is well known|it is well known that|with the rapid (?:development|growth) of)\\b",
+      "repair": "删除空转铺垫，直接给出与本课题相关的具体事实或数字",
+      "rationale": "这类开场不含可核对信息，审稿人无法据此判断研究脉络；命中即建议以具体事实替换。"
+    },
+    {
+      "id": "CHI-02",
+      "category": "chinglish",
+      "label": "泛化 role 表述",
+      "severity": "high",
+      "auto": false,
+      "scope": "sentence",
+      "pattern": "\\bplays? an? (?:important|critical|vital) role in\\b",
+      "repair": "改写为具体作用（例如 'halves the quadratic cost'），避免 role 式泛化",
+      "rationale": "role 句式把可量化的作用替换成态度词，属于中译英常见的语义稀释。"
+    },
+    {
+      "id": "RED-01",
+      "category": "redundancy",
+      "label": "冗长连接",
+      "severity": "medium",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "\\bdue to the fact that\\b",
+      "replacement": "because",
+      "rationale": "五词连接短语等价于一个连词，替换不改变命题内容。"
+    },
+    {
+      "id": "RED-02",
+      "category": "redundancy",
+      "label": "冗余不定式",
+      "severity": "low",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "\\bin order to\\b",
+      "replacement": "to",
+      "rationale": "in order 不承载语义，删除后句子结构不变。"
+    },
+    {
+      "id": "RED-03",
+      "category": "redundancy",
+      "label": "数量短语冗余",
+      "severity": "low",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "\\ba (?:large|great) (?:number|deal) of\\b",
+      "replacement": "many",
+      "rationale": "数量语义由 many 完整保留；原短语只增加长度。"
+    },
+    {
+      "id": "RED-04",
+      "category": "redundancy",
+      "label": "提示语冗余",
+      "severity": "low",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "\\bit is worth noting that\\b",
+      "replacement": "Notably,",
+      "rationale": "提示语可压缩为句首副词，不改变断言强度。"
+    },
+    {
+      "id": "REG-01",
+      "category": "register",
+      "label": "口语化量词",
+      "severity": "medium",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "\\b(?:a lot of|lots of)\\b",
+      "replacement": "many",
+      "rationale": "口语量词在期刊正文中不合适，many 保留原有量化含义。"
+    },
+    {
+      "id": "ABS-01",
+      "category": "overclaim",
+      "label": "绝对化断言",
+      "severity": "high",
+      "auto": false,
+      "scope": "sentence",
+      "pattern": "\\b(?:proves?|proved|obviously|undoubtedly|clearly demonstrates?)\\b",
+      "repair": "弱化为 suggests/indicates，并在同句绑定证据位置（表号、图号或统计量）",
+      "rationale": "观察性实验只能支持 'consistent with'，不能支持 prove；改写必须同时保留原有限定强度，不能反向加强。"
+    },
+    {
+      "id": "PAS-01",
+      "category": "passive",
+      "label": "被动堆叠",
+      "severity": "medium",
+      "auto": false,
+      "scope": "sentence",
+      "check": "max_passives",
+      "max_passives": 1,
+      "repair": "拆分句子或补出施事者改为主动；报告结果时优先用 we 作主语",
+      "rationale": "单句两处以上被动会让施事者消失，方法步骤难以复做。"
+    },
+    {
+      "id": "LEN-01",
+      "category": "length",
+      "label": "超长句",
+      "severity": "medium",
+      "auto": false,
+      "scope": "sentence",
+      "check": "max_words",
+      "max_words": 38,
+      "repair": "按逻辑关系切成两句，每个限定条件（比例、随机种子、版本）单独成句",
+      "rationale": "超过 38 词通常包含两个以上命题，切分后每个条件都能被单独核对。"
+    },
+    {
+      "id": "TNS-01",
+      "category": "tense",
+      "label": "段落时态漂移",
+      "severity": "high",
+      "auto": false,
+      "scope": "paragraph",
+      "check": "paragraph_tense",
+      "past_min": 3,
+      "repair": "统一为段落主体时态：方法与操作使用过去时，结论与解释使用现在时",
+      "rationale": "同一段内单句切换时态会让读者误判该句是本文操作还是普遍结论。"
+    },
+    {
+      "id": "SVA-01",
+      "category": "agreement",
+      "label": "主谓一致疑点",
+      "severity": "high",
+      "auto": false,
+      "scope": "sentence",
+      "pattern": "\\b(?:results|findings|studies|models|methods|data)\\s+(?:shows|demonstrates|indicates|suggests|reveals|provides|has|is|was)\\b|\\b(?:this|that|each|every)\\s+(?:finding|result|study|model|method|approach|dataset|experiment)\\s+(?:show|demonstrate|indicate|suggest|reveal|provide)\\b",
+      "repair": "按中心词单复数调整谓语（results show / the result shows）",
+      "rationale": "中心词与谓语数不一致是硬错误；只报可疑搭配，保留原句其余部分。"
+    },
+    {
+      "id": "ART-01",
+      "category": "article",
+      "label": "冠词缺失疑点",
+      "severity": "medium",
+      "auto": false,
+      "scope": "sentence",
+      "pattern": "\\b(?:in|on|at|by|with|from|for|during|after|before)\\s+(?:appendix|experiment|dataset|figure|table|analysis|sample|test set)\\b",
+      "repair": "单数可数名词前补 a/an/the，或改成复数；冠词选择需人工确认",
+      "rationale": "汉语无冠词，介词后裸单数名词是典型残留；只提示不自动补，因为 a/the 取决于上下文。"
+    },
+    {
+      "id": "PUN-01",
+      "category": "punctuation",
+      "label": "全角标点",
+      "severity": "medium",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": "[，。；：]",
+      "replacement_map": {"，": ", ", "。": ". ", "；": "; ", "：": ": "},
+      "rationale": "英文正文中的全角标点会破坏排版与检索；一对一映射，不改动文字。"
+    },
+    {
+      "id": "PUN-02",
+      "category": "punctuation",
+      "label": "连续空格",
+      "severity": "low",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": " {2,}",
+      "replacement": " ",
+      "rationale": "多余空格不影响语义，压缩为单个空格。"
+    },
+    {
+      "id": "PUN-03",
+      "category": "punctuation",
+      "label": "标点前空格",
+      "severity": "low",
+      "auto": true,
+      "scope": "sentence",
+      "pattern": " +(?=[,.;:])",
+      "replacement": "",
+      "rationale": "英文标点前不留空格；删除空格即可，不触碰标点本身。"
+    },
+    {
+      "id": "TERM-01",
+      "category": "terminology",
+      "label": "术语变体漂移",
+      "severity": "high",
+      "auto": false,
+      "scope": "sentence",
+      "check": "glossary_variant",
+      "repair": "统一为术语表中的 canonical 写法，并在全篇回扫同一概念的其他变体",
+      "rationale": "同一概念出现多种写法会让读者以为是不同对象；以随包术语表为准，不猜领域习惯。"
+    },
+    {
+      "id": "ABBR-01",
+      "category": "terminology",
+      "label": "缩写先用后定义",
+      "severity": "high",
+      "auto": false,
+      "scope": "document",
+      "check": "glossary_abbr",
+      "repair": "在首次出现处写全称并加括号缩写；后文统一用缩写",
+      "rationale": "缩写先于定义出现时，读者无法回溯全称；这是格式硬约束，不涉及语义判断。"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "note": "示例数据：由 cite-loom 自造用于测试，非真实文献，不可引用。",
+  "entries": [
+    {
+      "id": "A1",
+      "number": "1",
+      "source_format": "bibtex",
+      "raw": "@article{a1, author={Zhang, San and Li, Si}, title={Ozone pretreatment and sludge settleability}, journal={Water Research}, year={2021}, volume={195}, pages={116789}, doi={10.1016/j.watres.2021.116789}}"
+    },
+    {
+      "id": "A2",
+      "number": "2",
+      "source_format": "ris",
+      "raw": "TY  - JOUR\nAU  - Marin, Paula\nAU  - Novak, Radek\nTI  - Intermittent aeration control in membrane bioreactors\nJO  - Journal of Membrane Science\nPY  - 2019\nVL  - 580\nSP  - 117300\nDO  - 10.1016/j.memsci.2019.117300\nER  - "
+    },
+    {
+      "id": "A3",
+      "number": "3",
+      "source_format": "apa",
+      "raw": "Okafor, N., & Jensen, M. (2022). Nutrient removal under low dissolved oxygen. Bioresource Technology, 345, 126543. https://doi.org/10.1016/j.biortech.2021.126543"
+    },
+    {
+      "id": "A4",
+      "number": "4",
+      "source_format": "cnki",
+      "raw": "[4] 陈某, 周某. 污泥龄对除磷效果的影响[J]. 中国给水排水, 2018, 34(9): 55-60. DOI: 10.19853/j.zgjsps.1000-4602.2018.09.011"
+    },
+    {
+      "id": "A5",
+      "number": "5",
+      "source_format": "bibtex",
+      "raw": "@article{a5, author={Ibrahim, Hana}, title={Fouling layer composition in anaerobic membrane bioreactors}, journal={Water Research}, year={2020}, volume={171}, pages={115412}, doi={10.1016/j.watres.2019.115412}}"
+    },
+    {
+      "id": "A6",
+      "number": "6",
+      "source_format": "ris",
+      "raw": "TY  - JOUR\nAU  - Petrov, Anton\nAU  - Silva, Maria\nAU  - Kaur, Simran\nAU  - Osei, Kwame\nTI  - Energy footprint of aeration blowers in full-scale plants\nJO  - Applied Energy\nPY  - 2017\nVL  - 205\nSP  - 1165\nEP  - 1174\nDO  - 10.1016/j.apenergy.2017.08.107\nER  - "
+    },
+    {
+      "id": "A7",
+      "number": "7",
+      "source_format": "apa",
+      "raw": "Haddad, R., & Ferreira, L. (2021). Phosphorus recovery from digested sludge ash. Resources Conservation and Recycling, 168, 105312. https://doi.org/10.1016/j.resconrec.2020.105312"
+    },
+    {
+      "id": "A8",
+      "number": "8",
+      "source_format": "cnki",
+      "raw": "[8] 刘某, 郑某. 低碳源条件下的反硝化除磷[J]. 环境科学, 2019, 40(3): 1312-1319. DOI: 10.13227/j.hjkx.2018.09.043"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "academic-lint report",
+  "description": "Payload written by `lint.py` to --out-json/--json. Validated by --validate and by tests/test_lint.py.",
+  "type": "object",
+  "required": [
+    "tool",
+    "tool_version",
+    "ruleset_version",
+    "input",
+    "status",
+    "paragraphs",
+    "sentences",
+    "issues",
+    "issue_count",
+    "by_rule",
+    "by_category",
+    "by_severity",
+    "protected_token_count",
+    "input_sha256"
+  ],
+  "properties": {
+    "tool": {"type": "string", "enum": ["academic-lint"]},
+    "tool_version": {"type": "string"},
+    "ruleset_version": {"type": ["string", "integer"]},
+    "input": {"type": "string"},
+    "status": {"type": "string", "enum": ["clean", "findings"]},
+    "paragraphs": {"type": "integer"},
+    "sentences": {"type": "integer"},
+    "issue_count": {"type": "integer"},
+    "protected_token_count": {"type": "integer"},
+    "input_sha256": {"type": "string"},
+    "by_rule": {"type": "object"},
+    "by_category": {"type": "object"},
+    "by_severity": {"type": "object"},
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule_id", "category", "severity", "para", "sentence", "line",
+                     "col_start", "col_end", "quote", "suggestion", "evidence", "auto",
+                     "abs_line", "crosses_line", "at_sentence_start"],
+        "properties": {
+          "rule_id": {"type": "string"},
+          "category": {"type": "string"},
+          "severity": {"type": "string", "enum": ["high", "medium", "low"]},
+          "para": {"type": "integer"},
+          "sentence": {"type": "integer"},
+          "line": {"type": "integer"},
+          "col_start": {"type": "integer"},
+          "col_end": {"type": "integer"},
+          "abs_line": {"type": "integer"},
+          "quote": {"type": "string"},
+          "suggestion": {"type": "string"},
+          "evidence": {"type": "string"},
+          "auto": {"type": "boolean"},
+          "crosses_line": {"type": "boolean"},
+          "at_sentence_start": {"type": "boolean"}
+        }
+      }
+    },
+    "autofix": {
+      "type": "object",
+      "required": ["applied", "skipped", "remaining", "remaining_auto",
+                   "protected_preserved", "protected_count", "changed_lines"],
+      "properties": {
+        "applied": {"type": "array", "items": {"type": "object"}},
+        "skipped": {"type": "array", "items": {"type": "object"}},
+        "remaining": {"type": "integer"},
+        "remaining_auto": {"type": "integer"},
+        "protected_preserved": {"type": "boolean"},
+        "protected_count": {"type": "integer"},
+        "changed_lines": {"type": "integer"},
+        "sha256_before": {"type": "string"},
+        "sha256_after": {"type": "string"}
+      }
+    }
+  }
+}

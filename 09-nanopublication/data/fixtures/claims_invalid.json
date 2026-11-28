@@ -1,0 +1,53 @@
+{
+  "conclusion": "故意写坏的 claim spec：用于验证校验器能逐条报错。",
+  "creator": "fixture",
+  "created_at": "2025-01-01T00:00:00Z",
+  "license": "CC0-1.0",
+  "assertions": [
+    {
+      "assertion_id": "assertion:09-1",
+      "text": "方法 M 在数据集 D1 上的准确率为 0.87。",
+      "evidence_id": "evidence:shared",
+      "paragraph_id": "P1",
+      "evidence_quote": "",
+      "confidence": 0.9,
+      "confidence_reason": "缺证据，理由不成立。"
+    },
+    {
+      "assertion_id": "assertion:09-2",
+      "text": "方法 M 在数据集 D1 上的准确率为 0.87。",
+      "evidence_id": "evidence:shared",
+      "paragraph_id": "P1",
+      "evidence_quote": "方法 M 的准确率从 0.81 提升到 0.87",
+      "confidence": 1.7,
+      "confidence_reason": "置信度故意越界。"
+    },
+    {
+      "assertion_id": "assertion:09-3",
+      "text": "方法 M 在数据集 D2 上的准确率为 0.79。",
+      "evidence_id": "evidence:09-3",
+      "paragraph_id": "P3",
+      "evidence_quote": "这句话在原文里并不存在",
+      "confidence": 0.8,
+      "confidence_reason": "证据故意写错。"
+    },
+    {
+      "assertion_id": "assertion:09-4",
+      "text": "方法 M 在 D1 上准确率为 0.87，并且优于基线。",
+      "evidence_id": "evidence:09-4",
+      "paragraph_id": "P1",
+      "evidence_quote": "方法 M 的准确率从 0.81 提升到 0.87",
+      "confidence": 0.7,
+      "confidence_reason": "断言故意不原子。"
+    },
+    {
+      "assertion_id": "assertion:09-1",
+      "text": "去掉模块 C 会使准确率下降。",
+      "evidence_id": "evidence:09-5",
+      "paragraph_id": "P4",
+      "evidence_quote": "去掉模块 C 后，方法 M 在 D1 上的准确率下降 0.04",
+      "confidence": 0.6,
+      "confidence_reason": "id 故意重复。"
+    }
+  ]
+}

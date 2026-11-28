@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150">
+  <style>text{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;fill:#111}
+  .box{fill:#f4f6fb;stroke:#8b9dc3;stroke-width:1.2;rx:8}
+  .lbl{font-size:11px;fill:#555}</style>
+  <rect class="box" x="8" y="34" width="120" height="56" rx="8"/>
+  <text x="24" y="58">PDF bytes</text><text class="lbl" x="24" y="76">encrypted? decrypt</text>
+  <rect class="box" x="152" y="34" width="120" height="56" rx="8"/>
+  <text x="168" y="58">spans</text><text class="lbl" x="168" y="76">gutter -&gt; columns</text>
+  <rect class="box" x="296" y="34" width="120" height="56" rx="8"/>
+  <text x="312" y="58">blocks</text><text class="lbl" x="312" y="76">pNN-bMMM ids</text>
+  <rect class="box" x="440" y="34" width="120" height="56" rx="8"/>
+  <text x="456" y="58">structure</text><text class="lbl" x="456" y="76">sections / tables</text>
+  <rect class="box" x="584" y="34" width="120" height="56" rx="8"/>
+  <text x="600" y="58">evidence</text><text class="lbl" x="600" y="76">page + block_id</text>
+  <rect class="box" x="728" y="34" width="144" height="56" rx="8"/>
+  <text x="744" y="58">result.json</text><text class="lbl" x="744" y="76">missing != guessed</text>
+  <g stroke="#8b9dc3" stroke-width="1.2" fill="none">
+    <path d="M128 62h24"/><path d="M272 62h24"/><path d="M416 62h24"/>
+    <path d="M560 62h24"/><path d="M704 62h24"/>
+  </g>
+  <text class="lbl" x="8" y="120">OCR is a hook, not a hidden step: pages without a text layer are reported, then
+  optionally filled with source:"ocr" text by LITREVIEW_OCR_CMD / ocr-tool / rapidocr / tesseract.</text>
+</svg>

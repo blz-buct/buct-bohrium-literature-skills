@@ -1,0 +1,159 @@
+{
+ "arm_version": "1.1",
+ "paper": {
+  "title": "阅读03｜文献翻译",
+  "challenge_id": "product-arena-01-5a9928c1"
+ },
+ "entrypoint": "src/reproduce.py",
+ "environment": {
+  "dependencies": "requirements.txt",
+  "gpu_required": false,
+  "python_version": "3.11",
+  "estimated_runtime_minutes": 0.25
+ },
+ "execution": {
+  "log_path": "results/run.log",
+  "exit_code": 0,
+  "ran_at": "2026-11-28T08:58:26Z",
+  "wall_time_s": 9,
+  "artifacts": [
+   {
+    "id": "answer",
+    "path": "execution/results/answer.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "946c5bdfba90e11c4739436dc7afa6db684f632f182d02d586cb708c906f03d8"
+   },
+   {
+    "id": "checks",
+    "path": "execution/results/checks.json",
+    "type": "metric",
+    "format": "json",
+    "checksum_sha256": "fe67d4fbd491c353f0d4028ced5fb377afe630195bd1780f3b65dfaaffe0cd1d"
+   },
+   {
+    "id": "report_a",
+    "path": "execution/results/report_a.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "9587b7c3f4024b5c0702a4ba291d06176f8c5ccbd2cfebe35b43852b65baa3e9"
+   },
+   {
+    "id": "report_b",
+    "path": "execution/results/report_b.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "ced0dd765735f3b90a061e2a606508f9ec07daaa912c65ba67a7d7c99e007102"
+   },
+   {
+    "id": "report_c",
+    "path": "execution/results/report_c.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "0dc3e31160f1f8c0c7ab6f0d23f9beeaf47a6e799dd3bed9d80c991b8ef05a21"
+   },
+   {
+    "id": "bilingual_b",
+    "path": "execution/results/bilingual_b.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "927e3e6a75832274479e186d6ca0a9a48143917d3df153501f118e3b2f3b2298"
+   },
+   {
+    "id": "glossary_a",
+    "path": "execution/results/glossary_a.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "76d7c54a0fdc1662e640eec8badf218905297f4cada6e4d3bd058a6a0d14bfc7"
+   },
+   {
+    "id": "summary",
+    "path": "execution/results/run_summary.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "1b55b5e43361840d1b3de03abebeb89d89c2114941eeb0b3894e2108ac41b28a"
+   },
+   {
+    "id": "contract",
+    "path": "execution/results/contract.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "0de17472efb654900064243df6a415d083507ae69edccbef3c2356b4721ba850"
+   },
+   {
+    "id": "run_log",
+    "path": "execution/run.log",
+    "type": "log",
+    "format": "txt",
+    "checksum_sha256": "cb872c0d7e8d4018e3dd3e0e0bfc3cd256d094b57cd48a6241c662a581aa0cdb"
+   }
+  ]
+ },
+ "expected_outputs": [
+  {
+   "name": "术语一致率（干净夹具）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "数字/单位保留率（干净夹具）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "漏译段检出率（缺陷夹具）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "重复段检出率（缺陷夹具）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "引用标记丢失检出率（缺陷夹具）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "未确认术语被擅自翻译（越低越好）",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  }
+ ],
+ "characterization": {
+  "path": "characterization.json"
+ },
+ "trace": "trace/trace.jsonl",
+ "handoff": {
+  "status": "partial",
+  "blocked_by": "",
+  "next_suggestion": "把术语表做成可增量复用的项目词库（跨文献 --merge），并接一个可选的人工/模型二次审校环节来处理关系词与语义等价。",
+  "hypothesis": "术语一致性与标记保真可以完全脱离译文质量单独机检：只要术语表是数据、锁定按出现次数、数字先归一，长文翻译里最难通读发现的遗漏就能被集合运算抓出来。"
+ },
+ "skills_used": []
+}

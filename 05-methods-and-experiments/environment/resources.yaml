@@ -1,0 +1,38 @@
+# Resource entry point for the evaluator: bundled files are relative to data/.
+entry: data/SKILL.md
+cli: python3 data/repro.py
+network: false
+budget_seconds: 900
+resources:
+  - path: RESULTS.md
+    kind: doc
+  - path: SKILL.md
+    kind: doc
+  - path: evaluate.py
+    kind: script
+  - path: gold.json
+    kind: schema
+  - path: make_fixture.py
+    kind: script
+  - path: materials/case_conflict/params.cfg
+    kind: doc
+  - path: materials/case_conflict/protocol.md
+    kind: doc
+  - path: materials/case_conflict/run.log
+    kind: doc
+  - path: materials/case_full/params.cfg
+    kind: doc
+  - path: materials/case_full/protocol.md
+    kind: doc
+  - path: materials/case_full/run.log
+    kind: doc
+  - path: materials/case_partial/params.cfg
+    kind: doc
+  - path: materials/case_partial/protocol.md
+    kind: doc
+  - path: materials/case_partial/run.log
+    kind: doc
+  - path: repro.py
+    kind: script
+  - path: schema/result.schema.json
+    kind: schema

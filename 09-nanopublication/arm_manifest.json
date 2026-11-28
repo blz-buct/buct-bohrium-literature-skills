@@ -1,0 +1,199 @@
+{
+ "arm_version": "1.1",
+ "paper": {
+  "title": "阅读14｜Nanopublication",
+  "challenge_id": "product-arena-09-0e8befd4"
+ },
+ "entrypoint": "src/reproduce.py",
+ "environment": {
+  "dependencies": "requirements.txt",
+  "gpu_required": false,
+  "python_version": "3.11",
+  "estimated_runtime_minutes": 0.25
+ },
+ "execution": {
+  "log_path": "results/run.log",
+  "exit_code": 0,
+  "ran_at": "2026-11-28T09:03:18Z",
+  "wall_time_s": 9,
+  "artifacts": [
+   {
+    "id": "answer",
+    "path": "execution/results/answer.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "6d142046f07fd77468925dca651336fd1afb7da04f446a09067459b2adb10a9f"
+   },
+   {
+    "id": "checks",
+    "path": "execution/results/checks.json",
+    "type": "metric",
+    "format": "json",
+    "checksum_sha256": "82523dd972130fb09c3aec09e1453ff2582133b8d85272c87496a5c32e25031b"
+   },
+   {
+    "id": "nanopub",
+    "path": "execution/results/nanopub.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "d506c907bc5fba422e3bf776c177f30aa8db744ead8dbfd25e3b0d55dd0746bd"
+   },
+   {
+    "id": "nanopub-md",
+    "path": "execution/results/nanopub.md",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "a9044d155df9034bdff1d143decef3c7c7d9ced6917f689d05497ec591aa16e6"
+   },
+   {
+    "id": "nanopub-trig",
+    "path": "execution/results/nanopub.trig",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "89012d3f25286301e4f4a2757229816e03241db4d0b7b087fe78ffef4c4cc7df"
+   },
+   {
+    "id": "contract",
+    "path": "execution/results/contract.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "6a67802548478449433b6cb1b37f0b5f8d0ccae238bfe8722df1f7d83a279d27"
+   },
+   {
+    "id": "scaffold",
+    "path": "execution/results/scaffold.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "f00549074e462ee80713f0abeb0d12a4e1ce2e937443c3c7c2c2f39f2f93e561"
+   },
+   {
+    "id": "nanopub-invalid",
+    "path": "execution/results/nanopub_invalid.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "48d40bb311ad8e8332db22f44c3e0de176dd3394162c0844f933656b0f0fbb5d"
+   },
+   {
+    "id": "summary",
+    "path": "execution/results/run_summary.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "556deec41c6b2912fb4e5b2e95f88d2c00b611d9d61e381262249d46c5f5e12b"
+   },
+   {
+    "id": "selftest",
+    "path": "execution/results/selftest.txt",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "4719248e1ca718ac3cf29a4476aca17c380942c124a12a4930b33f001fcd0c00"
+   },
+   {
+    "id": "unittest",
+    "path": "execution/results/unittest.txt",
+    "type": "data",
+    "format": "txt",
+    "checksum_sha256": "b0f50cbdaceede1c48057044660bfe1415a84ceb21e1573df9affbdf35d64c64"
+   },
+   {
+    "id": "robustness",
+    "path": "execution/results/robustness.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "5e6cb42514ffddccdf445a419aa11741e73be4967461becb28eb559e8f6e2953"
+   },
+   {
+    "id": "timeout",
+    "path": "execution/results/timeout.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "be01e6bcafd37fdd487481e928c703f90fd95bec446a10627907c9c8ef50052b"
+   },
+   {
+    "id": "concurrency",
+    "path": "execution/results/concurrency.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "6e66577293a0d6be8127de3e90af13f799fd2a98fe79683d7c354bf3c17b0b24"
+   },
+   {
+    "id": "schema",
+    "path": "execution/results/schema.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "287f056cda8daaf7be314ff3d3a85a98a62b8c59af77bf708b46f98035b9dda7"
+   },
+   {
+    "id": "rubric",
+    "path": "execution/results/rubric.json",
+    "type": "data",
+    "format": "json",
+    "checksum_sha256": "a086dbb8215fdd6045ea47ce0faf18a3339c2dbe216b34fe9406b254ef043070"
+   },
+   {
+    "id": "run_log",
+    "path": "execution/run.log",
+    "type": "log",
+    "format": "txt",
+    "checksum_sha256": "5191c1878e2b4526fe8baebc9e66bf335a56eb8fb2b79a9b4e9c6701aa2fb8ed"
+   }
+  ]
+ },
+ "expected_outputs": [
+  {
+   "name": "正向夹具断言打包数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "正向夹具校验错误数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "负向夹具捕获的错误码种类",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "证据逐字定位成功率",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  },
+  {
+   "name": "溯源链条目数",
+   "type": "metric",
+   "produced_by": [
+    "checks",
+    "answer"
+   ],
+   "reference": "bundled fixture (self-made): expected_value is the value measured on that fixture and is not a claim about the hidden evaluation cases"
+  }
+ ],
+ "characterization": {
+  "path": "characterization.json"
+ },
+ "trace": "trace/trace.jsonl",
+ "handoff": {
+  "status": "partial",
+  "blocked_by": "",
+  "next_suggestion": "拿到平台真实论文后，补一个「段落 id 到文本偏移」的适配层，并把断言拆分建议做成可选的离线启发式，而不是替作者下结论。",
+  "hypothesis": "把“证据必须逐字存在、偏移必须能切片回原文、证据不能共用”变成构建时错误码，可以在不引入模型的情况下把纳米出版物的可追溯性守住。"
+ },
+ "skills_used": []
+}
