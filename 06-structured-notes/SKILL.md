@@ -1,200 +1,130 @@
 ---
-name: note-anchor
-description: 阅读10｜文献总结与结构化笔记
+name: evidence-linked-paper-notes
+description: Turn a supplied research paper into section-aligned structured notes (paper card + per-section notes + checkable knowledge points) in which every finding, number, condition and limitation carries an anchor that resolves back to the paper text. Use for literature reading, structured note-taking, paper cards, or a literature-review evidence base.
 ---
 
+# 文献总结与结构化笔记
 
-# note-anchor（阅读10｜文献总结与结构化笔记）
+这个 Skill 的目标不是"把论文压缩成一段摘要"，而是产出一份**能回到原文、能并排比较、能继续加工**的笔记。三条硬规则贯穿全程：
 
-challenge: `product-arena-06-6d8cf72b`
+1. 骨架跟着论文自己的章节走（不套通用摘要模板）；
+2. 每条实质结论都挂 anchor（页 / 段 / 表行 / 公式号）+ 最小原文引文；
+3. 材料没给、读不出、前后冲突的，写进 `uncertainties`，**不许编**。
 
-## 什么时候用
-note-anchor：把结构化笔记的骨架、锚点、数字做成可机检的三档状态机，三份自造夹具上分别跑出 pass / fail（退出码 1）/ partial，并把数字写进断言；另有 --self-test 72/72、21 项 unittest、--review 五维只读自检与 14 行鲁棒性实测（含 5 MB 门槛、1 MB 合成输入、--timeout 超时、两个并发进程与 --validate 的 schema 复验）作为机检证据。
+## 0. 先读契约，再动手
 
-## 怎么调用
-```bash
-python3 data/case_entry.py --in <pdf|txt> --out result.json --json result.json
+```sh
+cat /input/case.json; cat /input/task.md; ls -la /input
+python3 scripts/pg_contract.py scaffold /input/case.json --out /app/output/result.json
 ```
 
-评测入口（固定案例）：
-```bash
-python3 src/run_case.py --case /input/case.json --out /app/output/result.json
-```
-它读取 `/input/case.json`，按 `output_contract` 逐字段回填，未映射的字段列进 `missing_fields`，并在开始前先写一份 `status=partial` 的结果，超时也留下可交付物。
+`case.json` 里的 `output_contract.required_fields` 是硬契约：字段名、层级一律照抄，不能改名、不能少。scaffold 已经把每个必填字段建成空容器并生成 `result-checklist.md`；接下来你要做的是**用材料里的真实内容把它填满**，而不是留下 scaffold 的空值。
 
-## 能力与边界
-完整说明见 `data/SKILL.md`；资源清单见 `environment/resources.yaml`。
+若 `required_fields` 与本文件第 4 节的默认字段不同，以 `case.json` 为准，第 4 节只作字段语义参考。
 
-自检：`python3 data/case_entry.py --self-test`（应为 `SELF-TEST OK n/n`）。
+## 1. 建索引：先把材料变成可引用的锚点
 
-
----
-
-# note-anchor：结构化笔记的锚点核验
-
-## TL;DR
-
-一条命令跑完一例（`build` 出大纲，`check` 出报告；下面这行是 `check`）：
-
-```bash
-python data/notes.py check --paper /input/paper.json --notes /input/notes.json \
-       --out report.json --md notes.md --json result.json --brief --quiet
+```sh
+python3 scripts/pg_index.py build /input --out /app/work/index.json
+python3 scripts/pg_index.py show /app/work/index.json --limit 40
+python3 scripts/pg_index.py show /app/work/index.json --grep "关键词" --limit 20
+python3 scripts/pg_index.py show /app/work/index.json --source <材料名> --section Methods
 ```
 
-| 退出码 | 含义 |
-|---|---|
-| 0 | `build` 成功；`check` 时 status=pass 或 partial（未开 `--strict`） |
-| 1 | `check` 有硬错误（status=fail），报告照写 |
-| 2 | 用法/输入错误（缺文件、空文件、坏 JSON、超 5 MB、无法解码），或 `--strict` 门槛触发 |
-| 3 | 内部错误兜底（不打印 traceback） |
+索引给每个 PDF 段落、表格行、公式、图注、脚注分配一个稳定 id（如 `paper-0042`）和人类可读定位（`p.3 p03-b012`）。**后面所有引文都只能引用索引里存在的 id**。
 
-先跑 `python data/notes.py --scaffold --out draft.json` 拿空骨架：11 个字段 + `_todo`，照着填比读 schema 快。
-`--brief` 在正常产物之外只多打一行排序键 JSON（`case_id/status/counts/missing/elapsed_ms`），agent 不必读全量 JSON。
-`--review` 是只读自检：单独运行 `python data/notes.py --review` 会在内存里跑打包的干净样例，打印「完成度/正确性/完整性/可核验性/可靠体验」五行与 `review: 5/5 PASS`，**不写任何文件、不改退出码**。
-Never invent：论文里没有的段落、页码或数字一律记 `missing`/TODO，绝不编造锚点或数值。
+- PDF 无文字层（扫描件）：索引会给出 WARN 并把该页标进去；此时只能在 `uncertainties` 里如实说明"第 N 页为扫描页，无法机械核验"，不要凭猜测写内容。
+- 材料是 Markdown / 纯文本 / JSON / JATS XML / DOCX 时索引同样可用（按行号 / 字段路径 / 元素 id 定位）。
 
-## 评测时怎么用（Agent 照做）
+## 2. 读论文骨架，再决定笔记边界
 
-1. 读 `/input/case.json` 和 `/input/task.md`（若有）：确认 `output_contract` 要哪些字段，输入是只有论文还是论文+笔记草稿。
-2. 跑 `python data/case_entry.py --scaffold --case /input/case.json --out draft.json`（没有 case.json 就 `--scaffold --out draft.json`），拿到空骨架与 `_todo` 清单。
-3. 跑技能本身：只有论文用 `build`，有笔记草稿用 `check`，把 `--json` 落到本目录的 `payload.json`。
-4. 打开 `payload.json`，把 `draft.json` 里每个 `_todo` 字段按真实值填上：文字逐字引用论文段落、锚点照抄段号、数字照抄原文，不估算、不改写、不补全。
-5. `status` / `counts` / `stats` 必须是技能算出来的真值（直接取 `payload.json` 与 `report.json`），不是你自己判断的结论。
-6. 跑 `python data/notes.py check ... --validate`，若报 `E_SCHEMA` 就按报错里的字段与取值改类型，直到 stdout 出现 `schema: ok`。
-7. 跑 `python data/notes.py --review` 直到 `review: 5/5 PASS`；不 PASS 说明产物不自洽，回去改，不要绕过。
-8. 用 `python src/run_case.py --case /input/case.json --out /app/output/result.json --json ./skill_result.json` 落盘，然后在回复里如实写 `status` 与 `missing_fields`——没填上就是没填上。
+先看 `sections`（章节顺序、层级、页码），确认论文自身的论证顺序；再逐节处理。**不要**先写一段通读摘要再往回贴标签。
 
-## 产物结构
+对每一节回答四件事：这一节要解决什么、用了什么材料/方法/条件、得到了什么结果、留下了什么限制。章节之间的承接关系（前一节结论如何成为后一节前提）写进 `sections[].role` 或 `summary` 的对应句。
 
-`--json` 落下的 payload（`src/run_case.py` 会把它按 `output_contract` 压平进 `result.json`）：
+## 3. 一条知识点 = 一个可核验命题
 
-```json
-{"skill": "note-anchor", "version": "1.1.0", "mode": "check",
- "strict": false, "allow_fail": false, "exit_code": 1,
- "status": "fail", "paper_id": "demo-ozone-svi",
- "input_sha256": "9f2c…",
- "stats": {"sections": 5, "paragraphs": 9, "chars": 1834, "figures": 2, "tables": 1},
- "counts": {"claims": 10, "missing": 0, "duplicates": 0, "review": 2, "errors": 1}}
-```
+写 `knowledge_points` 时按下面的粒度拆：
 
-最容易写错的地方：
+- **一条只放一个命题**。含"A 且 B"的句子拆成两条。
+- 每条必须带：`claim`（命题）、`kind`（`finding` / `method` / `data` / `condition` / `limitation` / `definition` / `conclusion`）、`anchors`（至少一条 `{anchor_id, quote}`）。
+- `quote` 必须是索引锚点文本里的**连续片段**（大小写、空格会被规范化，但词序和数值必须一字不差）。**数值、单位、比较符、样本量必须出现在引文里**——`p < 0.05` 不能支撑 `p > 0.05`，引文里的 `5 mg` 不能支撑 `15 mg`。
+- 区分三层：作者实测结果（`finding`）、作者的解读（`conclusion`）、你的推断（`kind: inference` 且必须在 `claim` 里写明"推断"）。
 
-- `exit_code`：本次运行的**真实**退出码（0/1/2/3），不是 0 也不是"我希望的"。
-- `status`：与 `report.json` 的 `status` 逐字一致（`pass` / `partial` / `fail`），不要自己改写成 ok。
-- `counts`：五个数各等于 report 里对应列表长度（`claims` = 所有块 claim 总数，`errors` = 硬错误条数）。
-- `stats`：`build` 才有真实值；`check` 沿用同一篇论文 `outline` 的统计，别图省事写 0。
-- `input_sha256`：照抄 payload 里的值，别自己重算（BOM/GBK/CRLF 副本的 sha 也应一致）。
+## 4. 结果 JSON 的字段语义
 
-## 质量红线
-
-- 每条 claim 都必须有 `anchors`（段号），且段号真实存在于论文；没有锚点的结论就是没证据，不许写进笔记。
-- 数字、页码、图号一律照抄原文，不做四舍五入、不做单位换算、不补"大致"。
-- 材料里没有的内容写 `missing` / TODO，绝不编造段落、页码、图表编号。
-- 术语锁死本文件的字段表与五个块 `key`（`question`/`method`/`results`/`limitations`/`extension`），不自创字段名、不翻译成别的词。
-- 不虚构引用、作者、DOI 或数字；论文里找不到出处的，宁可空着。
-
-## 缺材料怎么办
-
-论文缺 `page`、缺某章、或笔记草稿少块时，照实产出：该记 `missing` 的记 `missing`，`status` 写 `partial`（硬错误才 `fail`），并在 `missing_fields` 里列清楚缺什么。**部分但诚实，永远好过完整但编造**——上游按 `status` 与 `missing_fields` 复核，编出来的字段一验就穿帮。
-
-## 退出码
-
-| 退出码 | 什么情况 | 一个真实例子 |
+| 字段 | 内容 | 判定标准 |
 |---|---|---|
-| 0 | 跑完且通过（`build` ok / `check` pass 或 partial） | `python data/notes.py check --paper fixtures/paper_a.json --notes fixtures/notes_a.json --out r.json` → `status=pass`，退出 0 |
-| 1 | `check` 有硬错误，报告照写 | 同一命令换上 `fixtures/notes_b.json` → `status=fail`、`errors=["number-not-in-source"]`，退出 1 |
-| 2 | 用法/输入错误，或 `--strict` 门槛 | `python data/notes.py build --paper nope.json --out o.json` → `error: missing_input: …`，退出 2 |
-| 3 | 内部错误兜底（不应发生） | 被注入异常时打印 `error: internal_error: <Type>: <msg>`，退出 3，不打印 traceback |
+| `case_id` | 照抄 `case.json` | 逐字一致 |
+| `status` | `complete` / `partial` / `blocked` | 覆盖全部要求且自检通过才 complete |
+| `paper_card` | 标题、作者、年份、期刊/来源、研究问题、数据、方法、条件、主要发现、局限、结论 | 字段齐备；确实未报告才写 `not_reported`，不能用空串逃检查 |
+| `summary` | 3–6 句：论文做了什么、怎么做、结论是什么、边界在哪 | 每句都能追到 anchor |
+| `sections` | 按论文真实顺序，每节 `title` / `page_range` / `role` / `key_points` | 顺序与 `sections` 索引一致，1-based |
+| `knowledge_points` | 见第 3 节 | 每条有 anchor + 数值可回溯 |
+| `anchors` | 你实际引用到的锚点清单（`id` / `locator` / `quote`） | 只列真实用到的，不堆全部索引 |
+| `findings` | 主要发现（可与 knowledge_points 同源，但按发现聚合） | 条件、对照、误差一并记录 |
+| `coverage` | 章节覆盖率、表格/公式/图注处理情况、扫描页数量 | 数字用实际统计，不写形容词 |
+| `uncertainties` | 读不出/冲突/需人工确认的项，逐条说明位置与原因 | 诚实优先；空数组也可，但必须有字段 |
 
-## 为什么不用提示词
+## 5. 交付前核验（两步，都必须绿）
 
-"每条笔记都要能指回原文"写在提示词里只是建议；写成 `claim → 段号 → 章节 → 页码` 的
-强制锚点后，它就变成可以复算的数字：锚点覆盖率、数字可核验率、漏章清单。改稿重跑，
-退化立刻可见。
-
-## 安装与运行
-
-纯 Python 标准库（3.11+ 可用，实测 3.13）。不联网、不写系统目录。
-
-```bash
-# 1) 论文 -> 大纲（--in 是 --paper 的别名）
-python data/notes.py build --paper fixtures/paper_a.json --out outline.json
-
-# 2) 笔记草稿 -> 报告（+ 人类可读 markdown）；--json 额外落一份运行结果
-python data/notes.py check --paper fixtures/paper_a.json \
-                      --notes fixtures/notes_a.json \
-                      --out report.json --md notes.md --json result.json
-
-# 3) 空骨架（11 个字段 + _todo），评测时先跑这个
-python data/notes.py --scaffold --out draft.json
-
-# 4) 想看完整体报告、不因 fail 中断（CI 里不要加这个）
-python data/notes.py check ... --allow-fail
-
-# 5) 自检 + 版本 + 帮助
-python data/notes.py --self-test   # 输出一行 SELF-TEST OK <passed>/<total>
-python data/notes.py --version     # note-anchor 1.1.0
-python data/notes.py --help        # 含 EXAMPLES 行
+```sh
+# 5a. 证据核验：把要写进笔记的命题先写成 claims.json
+python3 scripts/pg_evidence.py check /app/work/claims.json /app/work/index.json \
+    --report /app/output/evidence-check.json
+# 5b. 契约核验：字段齐、case_id 一致、status 与证据相符
+python3 scripts/pg_contract.py verify /input/case.json /app/output/result.json \
+    --report /app/output/contract-check.json
 ```
 
-EXAMPLE:
-`python3 notes.py check --in fixtures/notes_a.json --paper fixtures/paper_a.json --out report.json --md notes.md --strict`
-
-I/O 约定：始终写 `error: <code>: <message>` 到 stderr（`missing_input` / `wrong_path_type` /
-`empty_input` / `input_too_large` / `undecodable_input` / `malformed_input` / `usage_error` /
-`internal_error`）。UTF-8、UTF-8 BOM、GBK/GB18030 都能读，CRLF 归一化；超过 5 MB 的输入在解析前拒绝。
-`--json` 结果文件按键排序、不含时间戳，同一输入两次运行逐字节一致（含 `input_sha256`，
-所以 GBK/BOM/CRLF 副本得到完全相同的 payload）。`elapsed_ms` 只打在 stdout。
-
-## 输入格式
-
-论文（`paper_*.json`）：
+`claims.json` 的最小形状：
 
 ```json
-{"paper_id": "…", "title": "…",
- "sections": [{"id": "2", "title": "材料与方法",
-               "paragraphs": [{"id": "2.1", "page": 2, "text": "…"}]}]}
+{"claims": [
+  {"id": "c1", "claim": "在 25 °C、5 min 条件下容量衰减 12%。", "kind": "finding",
+   "anchors": [{"anchor_id": "paper-0042", "quote": "a 12% decrease after 5 min at 25 C"}]}
+]}
 ```
 
-- `sections[].id`：论文自己的章节编号，顺序即论文章节顺序。
-- `paragraphs[].id`：段号，全篇唯一；`page` 是页码（可缺省，缺省则该锚点没有页码）。
+`check` 会逐条告诉你：锚点是否存在、引文是否真的在那段文本里、命题里的数字有没有被引文支撑。**有 FAIL 就先改笔记，不要改核验结果。**
 
-笔记草稿（`notes_*.json`）：
+## 6. 人读版笔记
 
-```json
-{"paper_id": "…",
- "blocks": [{"key": "results", "title": "主要发现", "from_sections": ["3"],
-             "claims": [{"text": "…", "anchors": ["3.1"], "tags": ["finding"]}]}],
- "skipped": [{"section": "5", "reason": "附录，不入笔记"}]}
+除了 `result.json`，在 `/app/output` 再写一份 `notes.md`：
+
+```markdown
+# <论文标题>
+> 来源：<文件名> ｜ 页数：N ｜ 章节数：M ｜ 状态：complete/partial
+
+## 一句话结论（带页码）
+
+## 论文卡片
+| 字段 | 内容 | 出处 |
+
+## 分节笔记
+### 2. Methods（p.3–5）
+- 命题（p.3 p03-b012）：「原文引文」
+
+## 关键数值表
+| 指标 | 数值 | 条件 | 出处 |
+
+## 局限与不确定
 ```
 
-五块 `key` 固定：`question` / `method` / `results` / `limitations` / `extension`。
-块的先后**跟随论文**（工具检查"不倒退"），不是固定模板顺序；两块可以共用同一节。
+`notes.md` 是给人/评审看的，`result.json` 是给机器看的；两者内容必须一致（同一命题、同一 anchor）。
 
-## 判据（report.json 的字段）
+## 7. 预算与失败处理
 
-| 题面要求 | 机检字段 | 硬错误 |
-| --- | --- | --- |
-| 对得上 | `structure.order` / `order_ok` / `missing_sections` / `unknown_sections` | 漏章节、顺序倒退、引用不存在章节 |
-| 留得住 | `structure.empty_blocks` / `structure.missing_blocks` / 局限块的 `precondition` 标签 | 空块、缺块 |
-| 找得回 | `anchors.coverage` / `anchors.invalid` / `anchors.outside_block` / `missing` | 无锚点、锚点不存在、锚点跨块 |
-| 用得上 | `blocks.*.claims[].{anchors,pages,sections,tags,numbers}` | 重复条目 |
-| 数字 | `numbers.rate` / `numbers.mismatches` | claim 里的数字不在锚点段落 |
-| 图表 | `figures.unresolved` | （待复核，不判 fail） |
+平台预算：64 次模型请求 / 900 秒 / 单次回复 16k tokens。
 
-状态：`pass`（无任何问题）/ `partial`（只有待复核项）/ `fail`（有硬错误）。
+- **先粗后细**：索引 → 章节骨架 → 每节 3–5 条命题 → 关键数值表 → 补全。任何一步做完就落盘，别憋到最后。
+- 材料过大时按节分批处理（`pg_index.py show --section`），不要一次把所有段落塞进上下文。
+- 遇到加密 PDF / 无文字层 / 非目标语言 / 材料缺失：写清原因到 `uncertainties`，把已能确认的部分以 `status: partial` 交付，并在 `coverage` 记录未覆盖章节。
+- 任何一步失败都要留下可人工接管的痕迹（哪一步、哪份材料、什么报错）。
 
-## 不做的事（重要）
+## 8. 最小示例（示意，不是正式答案）
 
-- **不判断语义**：claim 与段落意思是否一致，工具不看。锚点对、数字对，结论仍可能写反。
-- **不抽取 PDF**：输入必须是已经段落化、带段号与页码的 JSON。
-- **不生成笔记正文**：草稿由人或上层 Agent 提供。
-- 夹具是自造示例论文，不是真实文献，其中的数字不可引用。
+输入：一份含 `Results` 节、正文写着 `At 25 C, the cell lost 12% capacity after 5 min.` 的 Markdown 论文。
+做法：`pg_index.py build` → 得到该段 anchor（如 `paper-0017`，定位 `lines 88-92`）→ 命题"25 °C、5 min 后容量下降 12%"引用该 anchor 与原文整句 → `pg_evidence.py check` 通过 → 写入 `knowledge_points` 与 `notes.md`。
 
-## 文件
-
-- `notes.py`：CLI 与核验逻辑（`build` / `check` / `--scaffold`）。
-- `case_entry.py`：扁平入口（evaluation 调它），`--scaffold` 直接委托给 `notes.py`。
-- `make_fixtures.py`：重新生成 `fixtures/`（应逐字节可复现）。
-- `fixtures/paper_a.json`、`paper_c.json`：两篇示例论文。
-- `fixtures/notes_a.json`（pass）、`notes_b.json`（fail）、`notes_c.json`（partial）：三档示例草稿。
+示例里的数字是演示用的，正式案例一律用实际材料。

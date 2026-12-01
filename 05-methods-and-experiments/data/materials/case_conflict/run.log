@@ -1,4 +1,0 @@
-[run] start
-[run] batch_size=64 seed=21
-[run] learning_rate=3e-5
-[run] done

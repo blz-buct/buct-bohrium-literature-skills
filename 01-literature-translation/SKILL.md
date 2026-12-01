@@ -1,177 +1,141 @@
 ---
-name: xlate-term-lock
-description: 阅读03｜文献翻译
+name: bilingual-literature-translation
+description: 把 /input 下的真实科研文献译成可逐段回查的双语对照稿：锚点索引、术语锁定、逐段对齐、数字与引用标记守恒、双脚本机械核验；用于文献翻译与术语一致性任务。
 ---
 
+# 文献翻译：术语锁定 · 段落对齐 · 保真核验
 
-# xlate-term-lock（阅读03｜文献翻译）
+一句话定位：把真实文献译成「每段都指得回锚点、每个术语全篇一个译名、每个数字都能机械对数」的双语对照交付物，而不是读起来通顺的改写。
 
-challenge: `product-arena-01-5a9928c1`
+三条铁律：
 
-## 什么时候用
-xlate-term-lock：标准库实现的文献翻译核验 Skill，把术语锁定（按出现次数）、段号对齐（漏译/重复/乱序）、数字与单位（万/亿/million 归一）、引用与公式编号、关系词提示做成可机检数字，并输出双语对照与待人工确认清单；三个合成夹具上运行并断言。
+1. **骨架跟材料走**：段落、章节、编号一律来自 `pg_index.py` 的锚点，不重排、不合并、不补写。
+2. **每条结论挂 anchor + 原文引文**：引文必须是该锚点里的连续片段，逐字，不改写、不拼接。
+3. **读不出就写 `uncertainties`**：扫描页、加密、图内文字、语言混杂，如实登记位置与原因。
 
-## 怎么调用
-```bash
-python3 data/xlate.py --in <pdf|txt> --out result.json --json result.json
+## 0. 先读契约
+
+```sh
+cat /input/case.json; cat /input/task.md; ls -la /input
+python3 scripts/pg_contract.py scaffold /input/case.json --out /app/output/result.json
 ```
 
-评测入口（固定案例）：
-```bash
-python3 src/run_case.py --case /input/case.json --out /app/output/result.json
-```
-它读取 `/input/case.json`，按 `output_contract` 逐字段回填，未映射的字段列进 `missing_fields`，并在开始前先写一份 `status=partial` 的结果，超时也留下可交付物。
+`required_fields` 是硬契约：字段名照抄，不漏项。`scaffold` 的空容器只是占位，**类型按任务语义填**（`verify` 只判非空），并先以 `status: "partial"` 落盘。技能根不是 CWD 时用绝对路径 `python3 /skills/weekly-skill/scripts/pg_index.py ...`。
 
-## 能力与边界
-完整说明见 `data/SKILL.md`；资源清单见 `environment/resources.yaml`。
+## 1. 建索引：把材料变成可引用锚点
 
-自检：`python3 data/xlate.py --self-test`（应为 `SELF-TEST OK n/n`）。
-
-
----
-
-# xlate-term-lock
-
-## TL;DR
-
-一条命令拿到机检报告（在 Skill 根目录执行；若当前目录就是 `data/`，把 `data/` 前缀去掉）：
-
-```bash
-python3 data/xlate.py --in /input/case.json --out /app/output/result.json --json /app/output/result.json --brief
+```sh
+python3 scripts/pg_index.py build /input --out /app/work/index.json
+python3 scripts/pg_index.py show /app/work/index.json --grep "state-of-charge" --limit 20
+python3 scripts/pg_index.py show /app/work/index.json --source <source_id> --section Methods
 ```
 
-省略子命令即 `check`；`--brief` 只额外打印一行可解析 JSON（`case_id/status/counts/missing/elapsed_ms`）。
-不确定要交付什么结构时，先跑 `python3 data/xlate.py --scaffold --out /app/work/draft.json`。
+- 锚点 id 形如 `<source_id>-0007`，带可读 `locator`（`p.3 p03-b012`、`lines 88-92`）；PDF 与 md / txt / json / xml / docx / csv 都支持。`source_id` 从 index.json 的 `sources[]` 读，不要猜。
+- `show` 每行只预览 220 字符；读完整 `text` 要按 `id` 在 `/app/work/index.json` 里查。`WARN ... no text layer` 的页按 §8 降级；页眉重复段会去重成同一 id；`"truncated": true` 说明锚点被截断，引文只能取可见部分。
+- `WARN pdf missing content ...` 会逐块列出受损区域（`page` + `bbox`），据此把该页写进 `coverage.unreadable` 与 `uncertainties`；`WARN ... failed` 说明该文件整份没读出来，照样记进 `uncertainties`，不要假装读过。
 
-| 退出码 | 含义 |
-|---|---|
-| `0` | `status=pass` 或 `partial`：机检通过（`partial` = 仍有 `manual_confirm` 待人工确认） |
-| `1` | `status=fail`：漏译 / 重复 / 术语漂移 / 数字或引用丢失（`--allow-fail` 可压回 0） |
-| `2` | 输入或用法错误：stderr 为 `error: <code>: <message>` |
-| `3` | 内部异常（防御分支，正常不出现） |
+## 2. 术语表：先锁定，再译第一段
 
-## 评测时怎么用（Agent 照做）
+| 字段 | 内容 | 判定 |
+|---|---|---|
+| `source_term` | 原文写法（保留连字符与大小写） | 能在锚点文本里搜到 |
+| `target_term` | 定稿译名 | 同一 `source_term` 全篇一个 |
+| `anchor_id` + `quote` | 首次出现处锚点与原文片段 | 引文是锚点内连续片段 |
+| `kind` | `term` / `abbr` / `formula` / `metric` | 缩写要记 `full_form` |
+| `locked` | `true` / `false` | 未核对写 `false` 并进 `uncertainties` |
 
-1. 先读 `/input/case.json` 与 `/input/task.md`：确认 `case_id`、`source_segments`（原文段）、
-   `draft_segments`（草稿译文段）、`glossary`（术语表），以及 `output_contract` 里要求的字段名。
-2. 跑骨架：`python3 data/xlate.py --scaffold --case /input/case.json --out /app/work/draft.json`，
-   屏幕上只会有一行 `scaffold: ... (fields=N todo=M)`；打开它，`_todo` 就是你必须逐条回答的清单。
-3. 跑机检拿事实：`python3 data/xlate.py --in /input/case.json --out /app/work/report.json --json /app/work/report.json --review`。
-   报告里的每个数字（术语 20/20、数字 22/22、漏段 `["S4"]`）都是这一步实测出来的，不要手算。
-4. 用报告回填骨架的 `_todo` 字段：值一律从 `report.json` 或 `case.json` **逐字复制**（段号 `S4`、
-   数字 `0.61`、引用 `[7]`、页码 `3`），没有出处的字段宁可留空并写进 `missing`。
-5. 自检结构：`python3 data/xlate.py --in /app/work/draft.json --out /app/work/draft.json --validate`
-   （把草稿当 case 跑会报错；正确做法是对最终报告跑 `--validate`，见下条一行），
-   遇到 `error: E_SCHEMA: ...` 按提示补齐字段再验，直到退出码为 `0`。
-6. 复核五维：`python3 data/xlate.py --in /input/case.json --out /app/work/report.json --review`，
-   末行必须是 `review: 5/5 PASS`；有 `FAIL` 就先修数据（漏段、术语漂移、无 locator），不要改表。
-7. 写交付物：`python3 src/run_case.py --case /input/case.json --out /app/output/result.json`
-   ——它按 `output_contract` 逐字段回填、未映射字段写进 `missing_fields`，先写 `partial` 再覆盖。
-8. 如实报 `status`：全绿才 `pass`；有未确认术语/待人工判断就 `partial`；有漏译或标记丢失就 `fail`。
-   读不到的材料写进 `missing_fields`/`manual_confirm`，不猜、不编、不把 `TODO` 换成假值。
+- 用 `show --grep` 扫候选词，连字符变体一并查（`state-of-charge` / `SOC`）。`forbidden_variants` 记不采用的译法防漂移；案例自带术语表优先，冲突写 `change_log`。
+- **术语一致性靠逐段核对，脚本判不了同义词**：每段回填 `terms_used`，漂移就改译文，改不动的进 `uncertainties`。
 
-## 产物结构
+## 3. 逐段双语对照
 
-`/app/output/result.json` 至少长这样（`_comment` 键是注释，交付前删掉）：
+- 先判锚点粒度：文本以连字符或逗号结尾、下一条以小写或半词开头（`of-charge (SOC) …`）→ 行碎片，必须先在阅读顺序上复原成段再译。
+- 双栏 PDF 会左右交替排出（索引按 `y` 排序）：按 `blocks[].bbox` 的 x0 分栏、栏内按 y 降序、行尾连字符与下行合并；做法见 `references/glossary-and-fidelity.md` §3。
+- 每段一条（字段见 §5），号连续、不重复。跨页/跨栏在 `notes` 写 `跨页续段 p.X→p.Y` 与拼接锚点 id，**仍按各自锚点分条**。标题、图注、表头、公式同属交付范围（用 `kind` 区分），整段公式/代码原样保留。
+- 连字丢失（`simplified`→`simplied`）：按正确词义译，记 `ligature loss @ p.N`，不照抄错拼。
+
+## 4. 守恒项（评委最常抓）
+
+数值与单位字面量不动，不换算（`5 mg` 不写 `0.005 g`）；数字一律半角（核验正则只认半角）；`[7]`、`(Smith et al., 2023)`、`Eq. (3)`、`Fig. 5` 原样原位；否定与限定不得丢（`did not improve` ≠ 改善，`may` ≠ 证明，`only under 25 C` 的条件不能省）；`A rather than B` 主次不得反。
+
+## 5. 结果 JSON 字段语义（以 `required_fields` 为准）
+
+| 字段 | 内容 | 判定 |
+|---|---|---|
+| `case_id` | 照抄 `case.json` | 逐字一致 |
+| `status` | `complete` / `partial` / `blocked` | 全覆盖且两核验都过才 `complete` |
+| `glossary` | §2 的术语表 | 每条五字段齐、可回查 |
+| `paragraphs` | §3 的逐段对照 | 段号连续、每段有 `anchor_id` |
+| `translation` | 按章节的译文全文 | 与 `paragraphs` 逐段一致，不另写一版 |
+| `anchors` | 实际引用的锚点 | `{id, locator, quote}`，只列用到的 |
+| `coverage` | 段数/已译/`missing_ids`、术语数、数字核对数、引用标记数、扫描页 | 实测计数 |
+| `uncertainties` | `{where, issue, handling}` | 可空数组，字段要在 |
+| `change_log` | 与草稿或前一版的差异 | 可空，字段要在 |
+
+另有 `title`（原文+译文）；字段名以 `required_fields` 为准。
+
+## 6. 交付前双核验（都绿才交付）
+
+**6a 保真核验：译文当"命题"、原文当"引文"。**
+
+```sh
+python3 scripts/pg_evidence.py check /app/work/claims.json /app/work/index.json \
+    --report /app/output/evidence-check.json
+```
 
 ```json
-{
-  "case_id": "A-normal",
-  "status": "partial",
-  "status_reasons": ["term:kernel estimator 在术语表里未确认，未擅自译名"],
-  "alignment": {
-    "_comment": "填真实段号；全对时写 []，不要写「无」或 0",
-    "missing": ["S4"], "duplicated": [], "extra": [], "out_of_order": false
-  },
-  "terms": {"required_checks": 20, "satisfied": 19, "consistency_rate": 0.95,
-            "violations": [{"segment": "S2", "term": "attention mechanism",
-                            "occurrences_source": 2, "occurrences_target": 1}],
-            "forbidden_hits": []},
-  "numbers": {"source_tokens": 22, "matched": 21, "missing": [{"segment": "S4", "token": "0.61"}], "extra": []},
-  "citations": {"source_markers": [3, 7, 8, 11], "target_markers": [3, 7, 8, 11], "missing": []},
-  "evidence": [{"segment": "S1", "section": "Title and Abstract", "page": 1, "chars": 132}],
-  "uncertainty": {"manual_confirm": [{"item": "term:kernel estimator", "reason": "target 未确认"}]},
-  "_comment": "数字逐字照抄原文；每个结论都要能指回 evidence 的某一行"
-}
+{"claims": [{"id": "P2", "kind": "translation",
+  "claim": "<该段中文译文，含其中的数字>",
+  "anchors": [{"anchor_id": "<source_id>-0042", "quote": "<被译的那句原文，逐字>"}]}]}
 ```
 
-最常填错的三处：`alignment.*` 要放**段号字符串**而不是计数；`terms.consistency_rate`
-是 `satisfied/required_checks` 的比值（不是百分数）；`evidence` 每段一行且 `page` 必填。
+- 硬失败（`anchor ... does not exist`、`quote not found verbatim`、`no anchor cited`）→ 退出码 1，改译文或换引文后重跑。
+- `numbers not supported` 行首标 `WARN`（不是 `FAIL`），另计 number gaps → 译文出现原文没有的数字（换算、自造序号、抄错位）。回原文核对；确需换算的补引依据锚点，或保留原单位写进 `uncertainties`。
+- 收尾判据：末行 `evidence: N/N fully anchored (0 hard failures, 0 number gaps)` 两个 0 才算绿。**退出码只在硬失败时为 1**，number gaps 不改变退出码，必须自己读这一行。`--allow-number-gaps` 会整体关掉数字检查，只在已人工裁定并写进 `change_log` 时用。
+- 长文分批：每 5–8 段一个 claims 文件。
 
-## 质量红线
+**6b 契约核验：**
 
-- **每条结论都要带 locator**：段号（`S1`）+ 页码（`page: 3`）或条目 id；没有 locator 的结论不许出现。
-- **数字逐字照抄**：`12.5%` 不写成 `12%`，`0.61` 不四舍五入，`200 万` 与 `2 million` 只做归一比较、原文不动。
-- **缺材料就写 `TODO` / `missing`**：读不到、对不上、术语未确认，一律进 `uncertainty.manual_confirm` 或 `missing_fields`，绝不猜。
-- **术语按术语表锁定**：`glossary` 里的 `target` 就是唯一合法译名；`status=todo` 的条目不许替它选译名，禁用变体（`forbidden`）出现即记违规。
-- **不编造引用、作者、DOI**：`[n]`、公式编号、参考文献只能来自输入；输入里没有就写 `missing`，不能补一个看起来合理的。
-
-## 缺材料怎么办
-
-如果 `/input/case.json` 缺 `draft_segments`、缺 `glossary` 的某个 `target`，或 `/input/task.md`
-要求的字段在材料里根本找不到，就在交付物里写 `status: "partial"`、把缺的项列进
-`missing_fields` / `uncertainty.manual_confirm`，并在 `status_reasons` 里一句话说明缺什么。
-**部分但诚实 > 完整但编造**：少写一个字段只会丢那一项的分数，编一个值会让整份结论不可信。
-
-## 退出码
-
-| 码 | 含义 | 具体例子 |
-|---|---|---|
-| `0` | 机检通过（`pass`/`partial`） | 干净夹具 a：`status=pass`，术语 20/20、数字 22/22 |
-| `1` | 有发现（`fail` 且未给 `--allow-fail`） | 缺陷夹具 b：漏段 `S4`、重复 `S3`、丢 3 条引用 → 退出 1 |
-| `2` | 输入/用法错误 | `--in nope.json` → `error: missing_input: case file not found`；`--strict` 遇到 `partial` → `error: strict: ...` |
-| `3` | 内部异常 | 只有代码缺陷才会到这里；stderr 为 `error: internal: <类型>: <消息>` |
-
-## 输入格式
-
-```json
-{"case_id": "A-normal", "direction": "en->zh",
- "source_segments": [{"id": "S1", "section": "Title and Abstract", "page": 1, "text": "..."}],
- "glossary":        [{"source": "attention mechanism", "target": "注意力机制",
-                      "status": "confirmed", "forbidden": ["关注机制"]}],
- "draft_segments":  [{"id": "S1", "text": "..."}]}
+```sh
+python3 scripts/pg_contract.py verify /input/case.json /app/output/result.json \
+    --report /app/output/contract-check.json
 ```
 
-`case.json` 必须同时有非空的 `source_segments` 与 `draft_segments`；`glossary` 可缺省。
-`output_contract`（若评测给）只影响回填的字段名，不影响机检本身。
+退出码 0=PASS，1=有缺项或空字段，2=结果文件缺失；它同时查 `case_id` 与 `status`。`uncertainties`/`limitations` 可空，其余必填字段不许空。
 
-## 其他旗标
+## 7. 人读产物 `translation.md`
 
-| 旗标 | 作用 |
-|---|---|
-| `--in` / `--case` | 输入 case 路径（两者等价）；`--scaffold` 时可选，用于读 `output_contract` 字段名 |
-| `--out` / `--json` | 报告写到哪里；两个都给时写同一份内容（键排序、无时间戳、逐字节确定） |
-| `--md` | 额外渲染双语对照 markdown（段号 \| 页 \| 章节 \| 原文 \| 译文 \| 核验标记） |
-| `--scaffold` | 只写空骨架 + `_todo`，打印一行 `scaffold: <path> (fields=N todo=M)`，退出 0 |
-| `--validate` | 写盘前用 `schema/result.schema.json` 自验，不合格 → `error: E_SCHEMA: <path>: <detail>`，退出 2 |
-| `--review` | 打印五维表（完成度/正确性/完整性/可核验性/可靠体验）与 `review: k/5 PASS`，只读 |
-| `--strict` | 把 `partial`/`manual_confirm` 当错误（退出 2），适合 CI 门禁 |
-| `--allow-fail` | `fail` 也退出 0，适合"先出报告再人工看" |
-| `--timeout` | 墙钟预算秒数，`0` 关闭；到点 → `error: E_TIMEOUT: exceeded <N>s`，退出 2，不留半截 JSON |
-| `--self-test` | 离线跑内置夹具与错误路径，打印一行 `SELF-TEST OK n/n` |
-| `--build-glossary` | 子命令 `build-glossary`：从原文抽候选术语并与人工术语表合并 |
+```markdown
+# <标题原文> ｜ <标题译文>
+> 来源：<文件名> ｜ 段数：N ｜ 术语：M 条 ｜ 状态：complete/partial
+## 术语表   | 原文术语 | 译名 | 首次出现 | 依据（原文片段） |
+## 双语对照 ### P2（p.3 p03-b012）→ EN：/ ZH：/ 守恒项：12% · 5 min · Eq. (3) · [7]
+## 保真说明 | 检查项 | 结果 | 说明 |
+## 未决项   p.7 图 5：图内数值无法核验 → 标 UNTRANSLATABLE，待人工读图
+```
 
-## 四条质量目标怎么落地
+`translation.md` 与 `result.json` 必须同源：同段号、同 anchor、同术语。两份都写进 `/app/output`。
 
-| 目标 | 机制 | 可核验证据 |
+## 8. 预算与失败处理
+
+预算：64 次请求 / 900 秒 / 单次 16k tokens。先粗后细，每步落盘。
+
+| 情况 | 处置 | status |
 |---|---|---|
-| 术语稳 | 术语表是数据不是提示：`terms.py` 按词形归一建表，`xlate` 按出现次数逐段锁定，禁用变体单独扫描 | `terms.consistency_rate`、`terms.violations[]`（段号/期望译名/源译次数） |
-| 段落全 | `align()` 用译段号集合与源段号集合求差，并检查去重后的顺序 | `alignment.missing / duplicated / extra / out_of_order` |
-| 关系准 | 数字（含 万/亿 与 million 归一到同一数值）、单位、`[n]` 引用、`Eq. (n)`/`式 n` 四组做差；关系词按等价组检查 | `numbers.preservation_rate`、`citations.missing`、`formulas.missing`、`relations.missing` |
-| 可核验 | 每段一条 `evidence`（段号/章节/页码/字符数），每个问题项带 `segment` | `evidence` 与 `bilingual.md` 的段号列一一对应 |
+| 扫描页、无文字层 | 该页标 `[UNTRANSLATABLE: no text layer @ p.N]`，进 `uncertainties` | `partial` |
+| 加密或解析失败的 PDF | 写清文件与报错；有 md/txt 副本就改用 | 全无可读 `blocked`，否则 `partial` |
+| 超长文（> 30 段） | 按 `--section` 分批读译，每批落盘一次 | 视覆盖情况 |
+| 材料已是目标语言 / 语言混杂 | 照录原文，`notes` 写原因；标 `mixed-language`，保留原段号 | `partial` |
+| 公式/表格为图片 | 只译题注与可见文字，图内数值进 `uncertainties` | `partial` |
 
-## 诚实的边界
+任何失败都留痕：哪一步、哪份材料、什么报错、人工何处接管。
 
-- **不判断语义等价**：术语命中、关系词命中、数字一致合起来也不等于译对了。
-- **关系词是提示不是判据**：中文说法比 `CUE_GROUPS` 多，未命中进 `manual_confirm` 而非判错。
-- **数字归一有边界**：只认表内单位（`% mg kg mL L mm cm nm h min s K °C …`），表外单位按"无单位"比较。
-- **术语抽取是候选**：`build-glossary` 抽高频 n-gram 与缩写，未确认条目 `status=todo`、不参与锁定。
-- **不生成译文**：输入必须已含 `draft_segments`；没有草稿就只能给术语表与结构，不能替人译。
+## 9. 最小示例（示意，非正式答案）
 
-## 随包资源
+合成材料 `## 3. Results` 有一句 `At 25 C, the cell lost 12% capacity after 5 min (Eq. 3), as listed in Table 2.`：
 
-- `xlate.py`：CLI 与全部检查逻辑（`--scaffold` / `--validate` / `--review` / `--brief` 都在这里）。
-- `terms.py`：术语抽取与术语表合并（纯函数，可单独引用）。
-- `make_fixtures.py`：重新生成三个夹具（合成示例，非真实论文），用于回归。
-- `fixtures/xlate_case_a.json`（干净）、`_b.json`（埋了 6 类缺陷）、`_c.json`（中文直通 + 未确认术语）。
-- `schema/result.schema.json`：`--validate` 用的报告 schema。
+1. `build` → 锚点 `demo-0006`（`lines 12-12`）；术语表加 `capacity → 容量`，引文取原句；
+2. 段落写 `target_text: "在 25 C 下，电池 5 min 后容量下降 12%（式 3），见表 2。"`，`protected: ["25 C", "5 min", "12%", "Eq. 3", "Table 2"]`；
+3. 同一命题写进 `claims.json`（`claim`=译文，`quote`=原句）→ `check` 输出 `OK ... ok`；`verify` 输出 `contract: PASS`。
+
+完整轨迹见 `examples/minimal_example.md`；示例数字与文献仅为演示，正式案例以 `/input` 真实材料为准。

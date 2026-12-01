@@ -1,2 +1,2 @@
-https://github.com/blz-buct/buct-bohrium-literature-skills
-07-latex-writing-and-build/data/SKILL.md
+https://github.com/blz-buct/buct-bohrium-literature-skills/tree/main/07-latex-writing-and-build
+SKILL.md
