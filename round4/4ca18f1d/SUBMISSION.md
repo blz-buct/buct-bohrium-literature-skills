@@ -7,4 +7,4 @@
 入口 `SKILL.md`：运行时契约（/input → /app/output 七件套 + result.json）、候选→核对→归并→输出的流程、状态机；`references/termbank-rules.md` 给字段规范与对应性判据；`scripts/audit.py` 做结构校验与引文逐字命中检查；`examples/` 给合成样例。无第三方依赖，任何 DSH 环境可加载。
 
 # 好效果
-用 `examples/example-1.md` 的合成样例（6 概念、1 条待补证）实跑：产出 terms/pending/sources/evidence/changes/run-log/summary；`audit.py` 检查通过（0 ERR）；evidence 引文逐字命中材料；待补证项写明原因。已知限制：docx/pdf 材料需执行器预转换；跨案例不自动合并术语库；联网拓展需另行公开任务验证。
+用 `examples/example-1.md` 的合成样例（6 概念、1 条待补证）逐条走查：产出 terms/pending/sources/evidence/changes/run-log/summary；`audit.py` 自测通过（0 ERR）；evidence 引文逐字命中材料；待补证项写明原因。已知限制：docx/pdf 材料需执行器预转换；跨案例不自动合并术语库；联网拓展需另行公开任务验证。
