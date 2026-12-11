@@ -7,4 +7,4 @@
 入口 `SKILL.md`：运行时契约（/input → /app/output/result.json）+ 判据（先看语境功能，再看形式）+ 覆盖与自查；`references/judgment-rules.md` 收录保护清单与误伤模式；`examples/` 给合成候选与合格判断。无外部依赖，任何 DSH 环境可直接加载。
 
 # 好效果
-用 `examples/example-1.md` 的 4 个合成候选实跑：限定语判 keep、机械「首先/其次」判 revise、方法顺序判 keep、空洞拔高判 revise；coverage 4/4，evidence 逐字命中。已知限制：C03 需要跨段上下文时依赖原稿完整文本；长案例（12 候选）按批处理，不做逐条重读。
+用 `examples/example-1.md` 的 4 个合成候选逐条走查：限定语判 keep、机械「首先/其次」判 revise、方法顺序判 keep、空洞拔高判 revise；coverage 4/4，evidence 逐字命中。已知限制：C03 需要跨段上下文时依赖原稿完整文本；长案例（12 候选）按批处理，不做逐条重读。
