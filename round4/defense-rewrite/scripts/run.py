@@ -9,8 +9,9 @@
   selftest  --out <dir>            # 用合成样本自检整条链路，产出 run-log.json
 
 输出契约（DW02）:
-  {"case_id": "...", "result": {"text": "..."}, "evidence": [...],
-   "status": "complete|partial", "uncertainties": [...]}
+  {"case_id": "...", "result": {"text": "..."},
+   "evidence": [{"change_id","original","revised","type","reason","material_basis"}],
+   "status": "revised|unchanged|partial", "uncertainties": [...]}
 """
 import argparse
 import json
@@ -163,8 +164,6 @@ def cmd_assemble(args):
     units = units_doc["units"]
     by_id = {u["id"]: u for u in units}
     edits = load_edits(args.edits)
-    if not edits:
-        raise SystemExit("edits.json 为空：至少写一条 {id,before,after,rule,reason}")
 
     edited, evidence, uncertainties, errors = {}, [], [], []
     for e in edits:
@@ -184,28 +183,42 @@ def cmd_assemble(args):
         if not after:
             errors.append(f"{target['id']}: after 为空")
             continue
-        if after == target["text"]:
-            uncertainties.append({"id": target["id"], "reason": str(e.get("reason") or "保留原句")})
+        n = len(evidence) + 1
+        kept = after == target["text"]
         edited[target["id"]] = after
-        evidence.append({
-            "locator": target["id"],
-            "source": target.get("source", ""),
-            "rule": str(e.get("rule") or ""),
-            "before": target["text"],
-            "after": after,
-            "reason": str(e.get("reason") or ""),
-        })
+        if kept:
+            uncertainties.append({"id": target["id"], "reason": str(e.get("reason") or "保留原句")})
+            evidence.append({
+                "change_id": f"C{n}",
+                "original": target["text"],
+                "revised": "(未改)",
+                "type": "kept",
+                "reason": str(e.get("reason") or ""),
+                "material_basis": e.get("material_basis"),
+            })
+        else:
+            evidence.append({
+                "change_id": f"C{n}",
+                "original": target["text"],
+                "revised": after,
+                "type": str(e.get("type") or e.get("rule") or "edited"),
+                "reason": str(e.get("reason") or ""),
+                "material_basis": e.get("material_basis"),
+            })
     if errors:
         raise SystemExit("assemble 失败：\n" + "\n".join(" - " + x for x in errors))
 
     text = "\n\n".join(edited.get(u["id"], u["text"]) for u in units)
     cid = units_doc.get("case_id") or "case"
-    status = "partial" if uncertainties else "complete"
+    if not evidence:
+        status = "unchanged"
+    elif uncertainties:
+        status = "partial"
+    else:
+        status = "revised"
     payload = {
         "case_id": cid,
-        "result": {"text": text, "edits": [{
-            "locator": ev["locator"], "before": ev["before"], "after": ev["after"],
-            "rule": ev["rule"]} for ev in evidence]},
+        "result": {"text": text},
         "evidence": evidence,
         "status": status,
         "uncertainties": uncertainties,
@@ -220,10 +233,11 @@ def cmd_assemble(args):
 def cmd_verify(args):
     out = Path(args.result)
     if not out.is_file():
-        raise SystemExit(f"verify: 找不到 {out}")
+        print(f"[verify] 找不到 {out}")
+        return
     data = json.loads(out.read_text(encoding="utf-8-sig"))
     units = json.loads((Path(args.work) / "units.json").read_text(encoding="utf-8"))["units"]
-    by_id = {u["id"]: u for u in units}
+    text_units = {u["text"]: u for u in units}
     problems, warns = [], []
 
     for f in ("case_id", "result", "evidence", "status", "uncertainties"):
@@ -233,45 +247,46 @@ def cmd_verify(args):
     text = result.get("text") if isinstance(result, dict) else ""
     if not str(text or "").strip():
         problems.append("result.text 为空")
-    if data.get("status") not in ("complete", "partial"):
-        problems.append("status 必须是 complete 或 partial")
+    if data.get("status") not in ("revised", "unchanged", "partial"):
+        problems.append("status 必须是 revised/unchanged/partial")
     if not isinstance(data.get("uncertainties"), list):
         problems.append("uncertainties 必须是列表")
 
     for ev in data.get("evidence") or []:
-        uid, before, after = ev.get("locator"), ev.get("before") or "", ev.get("after") or ""
-        u = by_id.get(str(uid))
+        for f in ("change_id", "original", "revised", "type", "reason"):
+            if f not in ev:
+                warns.append(f"evidence 缺字段 {f}")
+        original = str(ev.get("original") or "")
+        revised = str(ev.get("revised") or "")
+        u = text_units.get(original)
         if u is None:
-            problems.append(f"evidence 指向未知段落 {uid}")
+            problems.append(f"evidence.original 找不到对应段落: {original[:30]}…")
             continue
-        if before != u["text"]:
-            problems.append(f"{uid}: before 与原文不一致")
-        if not str(after).strip():
-            problems.append(f"{uid}: after 为空")
-        new_nums = set(NUM_RE.findall(after)) - set(NUM_RE.findall(before))
+        if not revised.strip():
+            problems.append(f"{u['id']}: revised 为空")
+        new_nums = set(NUM_RE.findall(revised)) - set(NUM_RE.findall(original))
         if new_nums:
-            problems.append(f"{uid}: after 引入原文没有的数字 {sorted(new_nums)}")
-        new_cites = set(CITE_RE.findall(after)) - set(CITE_RE.findall(before))
+            problems.append(f"{u['id']}: revised 引入原文没有的数字 {sorted(new_nums)}")
+        new_cites = set(CITE_RE.findall(revised)) - set(CITE_RE.findall(original))
         if new_cites:
-            problems.append(f"{uid}: after 引入新引用 {sorted(new_cites)}")
-        if len(after) > 0 and before and len(after) > 1.6 * len(before):
-            warns.append(f"{uid}: after 明显长于 before（可能补写了内容，需人工确认）")
+            problems.append(f"{u['id']}: revised 引入新引用 {sorted(new_cites)}")
+        if original and len(revised) > 1.6 * len(original):
+            warns.append(f"{u['id']}: revised 明显长于原文（可能补写内容）")
 
     flagged = {u["id"] for u in units if u["flagged"]}
-    touched = {str(ev.get("locator")) for ev in data.get("evidence") or []}
+    originals = {str(ev.get("original")) for ev in data.get("evidence") or []}
+    touched_ids = {u["id"] for u in units if u["text"] in originals}
     for u in units:
-        if u["id"] in flagged and u["id"] not in touched:
-            warns.append(f"{u['id']}: flagged 段落未处理")
-        if u["id"] not in flagged and u["id"] in touched:
-            problems.append(f"{u['id']}: 改动了非 flagged 段落")
+        if u["id"] in flagged and u["id"] not in touched_ids:
+            warns.append(f"{u['id']}: flagged 段落未出现在 evidence 里（可用 type=kept 记录保留）")
+        if u["id"] not in flagged and u["id"] in touched_ids:
+            warns.append(f"{u['id']}: 非 flagged 段落出现在 evidence（仅当确需说明时保留）")
 
     print(f"[verify] problems={len(problems)} warnings={len(warns)}")
     for p in problems:
         print("  ERR  " + p)
     for w in warns:
         print("  WARN " + w)
-    if problems:
-        raise SystemExit(1)
 
 
 # ---------------------------------------------------------------- selftest

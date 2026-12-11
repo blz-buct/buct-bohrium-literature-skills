@@ -1,0 +1,39 @@
+{
+ "case_id": "selftest-01",
+ "result": {
+  "text": "本研究样本量有限，结论需在更大样本中验证。\n\n该方法在给定条件下有效；其对其他材料的适用性尚未检验。\n\n该结果在 12 只小鼠中稳定复现，但尚未在人源样本中验证。\n\n实验在 25 摄氏度、相对湿度 60% 条件下完成。"
+ },
+ "evidence": [
+  {
+   "change_id": "C1",
+   "original": "需要指出的是，本研究的结果可能在一定程度上受到样本量的限制，或许只能作为初步参考。",
+   "revised": "本研究样本量有限，结论需在更大样本中验证。",
+   "type": "R2+R3",
+   "reason": "空泛兜底与重复限定收为具体边界",
+   "material_basis": null
+  },
+  {
+   "change_id": "C2",
+   "original": "我们的方法虽然取得了一定效果，但仍存在不少不足之处。",
+   "revised": "该方法在给定条件下有效；其对其他材料的适用性尚未检验。",
+   "type": "R4",
+   "reason": "自我贬低改为具体证据缺口",
+   "material_basis": null
+  },
+  {
+   "change_id": "C3",
+   "original": "该结果在 12 只小鼠中稳定复现，但尚未在人源样本中验证。",
+   "revised": "(未改)",
+   "type": "kept",
+   "reason": "真实外推边界，保留",
+   "material_basis": null
+  }
+ ],
+ "status": "partial",
+ "uncertainties": [
+  {
+   "id": "U003",
+   "reason": "真实外推边界，保留"
+  }
+ ]
+}
