@@ -1,0 +1,7 @@
+{
+  "case_id": "missing",
+  "capacity_unit": "mAh/g",
+  "target_cycles": 5,
+  "retention_baseline": 1,
+  "capacity_type": "discharge"
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "mAh_mass",
+  "active_mass": 2.0,
+  "mass_unit": "mg",
+  "capacity_unit": "mAh",
+  "target_cycles": 5,
+  "retention_baseline": 1,
+  "capacity_type": "discharge",
+  "coulombic_efficiency": "discharge_over_charge",
+  "figure_width_inches": 6.0
+}

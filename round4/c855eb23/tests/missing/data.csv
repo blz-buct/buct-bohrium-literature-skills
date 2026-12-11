@@ -1,0 +1,10 @@
+cycle,step,capacity_mah
+1,charge,121.2
+1,discharge,120.0
+2,charge,118.776
+2,discharge,117.6
+3,charge,116.352
+4,charge,113.928
+4,discharge,112.8
+5,charge,111.504
+5,discharge,110.4
