@@ -5,6 +5,6 @@
   "assemble",
   "verify"
  ],
- "seconds": 0.028,
- "result": "out\\result.json"
+ "seconds": 0.008,
+ "result": "selftest\\result.json"
 }
