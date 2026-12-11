@@ -7,4 +7,4 @@
 入口 `SKILL.md`：运行时契约（/input → /app/output/result.json）+ 每轮四问决策表 + 动作规则；`references/switching-rules.md` 收录典型切换与误判；`examples/` 给三轮合成样例。无外部依赖，任何 DSH 环境可直接加载；主响应与运行元数据分层。
 
 # 好效果
-用 `examples/example-1.md` 三轮样例实跑：T01 起草（保留待核实项）、T02 忠实英译（原文占位句与限定逐句保留，未清理）、T03 只改首句（其余逐字不动）；三轮 action/target/scope 均正确，response_text 为真实交付。已知限制：真正歧义时依赖用户澄清轮，澄清轮不产出改稿；C03 双用途译稿需按 T01 拆 A/B 两份独立文本。
+用 `examples/example-1.md` 三轮样例逐条走查：T01 起草（保留待核实项）、T02 忠实英译（原文占位句与限定逐句保留，未清理）、T03 只改首句（其余逐字不动）；三轮 action/target/scope 均正确，response_text 为真实交付。已知限制：真正歧义时依赖用户澄清轮，澄清轮不产出改稿；C03 双用途译稿需按 T01 拆 A/B 两份独立文本。
