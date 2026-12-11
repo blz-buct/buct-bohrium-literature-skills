@@ -1,0 +1,31 @@
+{
+ "case_id": "selftest-01",
+ "count": 4,
+ "flagged": 3,
+ "units": [
+  {
+   "id": "U001",
+   "text": "需要指出的是，本研究的结果可能在一定程度上受到样本量的限制，或许只能作为初步参考。",
+   "flagged": true,
+   "source": "units"
+  },
+  {
+   "id": "U002",
+   "text": "我们的方法虽然取得了一定效果，但仍存在不少不足之处。",
+   "flagged": true,
+   "source": "units"
+  },
+  {
+   "id": "U003",
+   "text": "该结果在 12 只小鼠中稳定复现，但尚未在人源样本中验证。",
+   "flagged": true,
+   "source": "units"
+  },
+  {
+   "id": "U004",
+   "text": "实验在 25 摄氏度、相对湿度 60% 条件下完成。",
+   "flagged": false,
+   "source": "units"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "steps": [
+  "extract",
+  "assemble",
+  "verify"
+ ],
+ "seconds": 0.028,
+ "result": "out\\result.json"
+}
