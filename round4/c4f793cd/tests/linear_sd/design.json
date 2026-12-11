@@ -1,0 +1,12 @@
+{
+  "case_id": "linear_sd",
+  "groups": [
+    "control",
+    "treated"
+  ],
+  "individual_id": "individual",
+  "technical_replicate_id": "technical_replicate",
+  "paired": false,
+  "error_bar": "sd",
+  "scale": "linear"
+}

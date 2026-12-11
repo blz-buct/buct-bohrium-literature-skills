@@ -1,0 +1,13 @@
+condition,subject,replicate_id,concentration
+ctrl,ctrl1,1,9.8619
+ctrl,ctrl1,2,10.6206
+ctrl,ctrl2,1,11.7464
+ctrl,ctrl2,2,11.9635
+ctrl,ctrl3,1,16.2254
+ctrl,ctrl3,2,17.2114
+exp,exp1,1,20.238
+exp,exp1,2,19.5765
+exp,exp2,1,27.4221
+exp,exp2,2,23.1061
+exp,exp3,1,33.7814
+exp,exp3,2,30.4207

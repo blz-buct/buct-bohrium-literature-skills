@@ -1,0 +1,13 @@
+group,individual,technical_replicate,value
+control,control-1,1,9.894
+control,control-1,2,9.791
+control,control-2,1,11.091
+control,control-2,2,10.743
+control,control-3,1,12.022
+control,control-3,2,11.919
+treated,treated-1,1,11.735
+treated,treated-1,2,12.004
+treated,treated-2,1,12.722
+treated,treated-2,2,12.96
+treated,treated-3,1,13.742
+treated,treated-3,2,13.754

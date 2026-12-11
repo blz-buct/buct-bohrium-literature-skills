@@ -1,0 +1,12 @@
+{
+  "case_id": "paired_drop",
+  "groups": [
+    "before",
+    "after"
+  ],
+  "individual_id": "individual",
+  "technical_replicate_id": "technical_replicate",
+  "paired": true,
+  "error_bar": "sem",
+  "scale": "linear"
+}

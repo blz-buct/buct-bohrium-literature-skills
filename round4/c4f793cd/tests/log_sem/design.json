@@ -1,0 +1,12 @@
+{
+  "case_id": "log_sem",
+  "conditions": [
+    "ctrl",
+    "exp"
+  ],
+  "subject_id": "subject",
+  "replicate_id": "replicate_id",
+  "paired": false,
+  "error_bar": "sem",
+  "scale": "log"
+}

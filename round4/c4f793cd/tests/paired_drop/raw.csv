@@ -1,0 +1,15 @@
+group,individual,technical_replicate,value
+before,p1,1,4.858
+before,p1,2,4.847
+after,p1,1,6.423
+after,p1,2,6.626
+before,p2,1,5.872
+before,p2,2,6.033
+after,p2,1,7.556
+after,p2,2,7.449
+before,p3,1,7.019
+before,p3,2,6.825
+after,p3,1,8.324
+after,p3,2,8.382
+before,p4,1,8.072
+before,p4,2,7.971
