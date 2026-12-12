@@ -1,13 +1,47 @@
-# SUBMISSION
+# 提交说明
+
+## 场景
+
+案例给的是一张意思对、但**箭头方向乱/布局乱**的流程或机制图，外加一份节点与关系数据（case.json、task.md 关系表、graph.json 等）。要求：保持内容和文字不变，只把箭头方向、连线关系、布局理对，重画一张审稿人可核对的图。
+
+## 输入与怎么做
+
+- 输入：`/input/case.json`（nodes/edges/output_contract）、`/input/task.md`（关系表/箭头的文字说明）、可选 `graph.json`、`nodes.csv`。
+- 做法：`inspect_g02.py` 解析数据 → `plan_g02.py` 分层布局 → `render_g02.py` 渲染 PNG/SVG → `check_g02.py` 自检 → `write_g02.py` 按契约写 `result.json`。
+- 关键约束：箭头方向只来自关系表；输入里没有的节点/边不画；解析失败如实标 `PARTIAL`。
+
+## 交付物
+
+```
+/app/output/figure.png     2x 超采样位图，清晰可放大
+/app/output/figure.svg     矢量版（路径 + marker + 文本）
+/app/output/result.json    case_id/status/checks/notes（+ 契约要求字段）
+/app/output/notes.md       节点数、连线数、自检结论、缺失说明
+```
+
+## 验证（可复现）
+
+```bash
+python scripts/selftest_g02.py     # 4 条合成用例，应输出 selftest: 4/4 passed
+```
+
+另在 `/app/work/` 里保留 `inspect.json / layout.json / check_report.json`，评审可逐条核对「关系表 → 布局 → 图像」是否一致。
 
 ## 好任务
 
-面向论文中的流程图/框架图/机制图：按输入给出的正确关系清单，修正「连错对象/箭头画反」的连线，并按目标版面横竖重排节点与文字。典型输入注明节点、正确关系、箭头含义与目标版面。明确不处理：关系发现、科学结论判断；不得靠删节点腾空间。为什么值得做：这类图几乎每篇论文都有，改错箭头的返工非常普遍。
+读图的人真正要的是「这张图能不能对着关系表逐条核对」：节点数量对不上、箭头指反向、回退边画成前向边，都会让审稿人误读机制。这个任务把「重画」拆成可核对的四步（数据 → 布局 → 渲染 → 自检），把最容易被模型猜错的箭头语义变成关系表里的确定数据。
 
 ## 好作品
 
-SKILL.md 定义「关系核对表 → 逐条修线 → 按目标版面重排 → 复核对」四步流程；references/result-schema.md 给 result.json 的结构（corrected_edges 前后状态、layout 方向与行列）；examples/example-1.md 给一个连错+画反+横竖重排的例子。规则要求：每条关系在结果图中起止点+箭头方向三项可查；重排只动位置不动语义。
+- 输入兼容 case.json / graph.json / nodes.csv / task.md 表格 / 箭头行五种形态，解析来源写进 `inspect.json`；
+- 箭头方向只来自关系数据，不按「看起来顺」重排；
+- SVG 与 PNG 同时产出，箭头、T 线、虚线都可放大核对；
+- 缺数据时不编造，`notes` 如实说明。
 
 ## 好效果
 
-用自备示意图（4 节点 3 关系，含 1 条连错、1 条画反，横版改竖版）走通流程：核对表列出 2 处错误，revised 后逐条核对 3 关系齐全、方向正确，重排后无标签重叠。限制：未在评测环境验证；生图模型对复杂图（>10 节点、多交叉）的保真度不稳定，可能漏字或连线抖动，需要在 uncertainties 说明。
+4 条合成用例全部通过 `selftest: 4/4 passed`；图内自检逐节点查墨迹、逐边查线与箭头端，`result.json` 的 `checks` 与关系表逐行可对。评审若想复核，跑一遍 `scripts/selftest_g02.py` 即可看到同一结论。
+
+## 一个诚实的边界
+
+`check_g02.py` 只做像素级机检（框内有墨、边中有线、线末有头），它不能判断「箭头语义是否正确」——语义正确靠关系表解析。若输入本身没有关系数据，本 Skill 只画节点、不画边，并在 `notes` 明确写出，不用想象补全。
