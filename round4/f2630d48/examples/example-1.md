@@ -1,5 +1,19 @@
-# 自备样例走查
+# 示例：把「温度 (°C)」标签改成双语
 
-用自备小样例按 SKILL.md 步骤走一遍，记录：输入（case.json 摘要）、逐步操作、最终 changes、仍存在的限制。
+输入 case.json：
 
-样例只需覆盖流程可跑通（文字/关系/区域能找到并改对），不要求与评测数据一致。
+```json
+{
+  "case_id": "G04-DEMO",
+  "terms": [{"source": "温度", "target": "Temperature"}],
+  "labels": [{"text": "温度 (°C)", "bbox": [40, 40, 240, 80]}]
+}
+```
+
+运行：
+
+```bash
+python scripts/relabel_g04.py --input-dir /input --out-dir /app/output --work-dir /app/work
+```
+
+输出：`figure.png` 中该处文字变为「温度（Temperature） (°C)」，`labels_check.md` 记录这一条，`result.json.mode="inplace"`、`status="PASS"`。

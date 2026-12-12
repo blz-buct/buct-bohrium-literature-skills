@@ -1,13 +1,31 @@
-# SUBMISSION
+# 提交说明
 
 ## 好任务
 
-面向科研图稿的双语化：按输入术语表把图内文字（标题/轴名/刻度/图例/注释）补译或替换为中文+英文，保持图形、数据与版式不变。典型输入注明术语对照、目标字体与排版方式。明确不做：科学内容判断、整图重绘、数据改动。
+科研图里的文字标签常有三类问题：拼写/符号错误、单位写法不统一、更换长标签或做中英双语时文字拥挤。本 Skill 面向「**只改文字、不动图形**」这一类任务：输入是原图 + 术语对照表（有位置时附 bbox），产出是改好文字的图 + 逐条核对表。不处理的情况明确排除：重绘图形、改数据、改配色、改版式。
 
 ## 好作品
 
-SKILL.md 定义「提取全部文字 → 术语对照 → 逐处改字 → 复核」流程；references/result-schema.md 规定 result.json 的 terms/changes 结构；examples/example-1.md 给一个含标题、轴名、图例的中英对照走查。规则强调：未覆盖术语保留原文并说明；中英同字号；不得遮挡图形。
+- 入口 `SKILL.md` 给步骤与判定规则；`scripts/relabel_g04.py` 是确定性管线（Pillow，无模型请求）；
+- 有 bbox → 原位替换（白底覆盖 + 字号自适应 + 双语格式「中文（English）」）；无 bbox → 底部对照栏，绝不乱写图内区域；
+- `scripts/selftest_g04.py` 覆盖两种模式；`references/` 写明术语表与 bbox 格式；`labels_check.md` 逐条可核对；
+- 未拿到的术语、放不下的标签写进 `uncertainties`，不臆造。
 
 ## 好效果
 
-用自备样例（一张含中文标题、轴名、图例的曲线图 + 术语表 8 条）走通：补译 8 条、替换 3 条、保留原文 2 条，字号一致、无截断、无遮挡。限制：未在评测环境验证；生图模型对精确文字排版的控制较弱，长中文串可能挤压或换行错位，需要在 uncertainties 说明；未覆盖俄文/希腊字母等特殊字形。
+本机用合成图验证：原位替换模式（2 个标签）`status=PASS`、输出图标签变为「温度（Temperature）」；对照栏模式 `status=PARTIAL` 且 `uncertainties` 明确说明未做原位替换。局限：没有 OCR，输入不给 bbox 时只能做对照栏；极端小 bbox 会跳过并在核对表中标注。
+
+## 输入与交付
+
+输入：`/input/case.json`（terms、labels[].bbox、语言版本）、`/input/figure.png`。
+交付：`/app/output/figure.png`、`labels_check.md`、`result.json`（case_id/status/mode/terms/changes/uncertainties/summary）。
+
+## 验证
+
+```bash
+python scripts/selftest_g04.py   # 应输出 selftest: 2/2 passed
+```
+
+## 一个诚实的边界
+
+本 Skill 不做 OCR：如果输入没有给文字位置，它不会猜图里字在哪，只追加双语对照栏并在 `uncertainties` 说明。这样宁可少改，也不在图上乱涂。
