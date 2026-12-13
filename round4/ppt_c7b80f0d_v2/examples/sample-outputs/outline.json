@@ -1,0 +1,335 @@
+{
+  "audience": "interdisciplinary researchers",
+  "case_id": "SAMPLE-bic-paper",
+  "duration_minutes": 12,
+  "fixed_slide_count": null,
+  "language": "en",
+  "slides": [
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "One claim per slide; every number traces to the paper"
+        }
+      ],
+      "claim_title": "Cheap biochar–iron composite strips phosphate from farm runoff",
+      "evidence": [
+        {
+          "locator": "sample-paper.md, Abstract",
+          "quote": "removes 92.4% of phosphate from simulated runoff within 30 min",
+          "source_ref": "Title + Abstract"
+        }
+      ],
+      "id": "S01",
+      "kicker": "Title",
+      "kind": "title",
+      "notes": "Open with the outcome, not the material: a farm-affordable adsorbent that actually meets the discharge limit. Tell the audience the talk follows problem, idea, three evidence slides, then limits.",
+      "subtitle": "From the SAMPLE paper: BIC adsorbent, batch + pilot evidence",
+      "timing_seconds": 25
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Agricultural runoff: 2–8 mg/L phosphate"
+        },
+        {
+          "level": 0,
+          "text": "Discharge limit in many regions: 0.5 mg/L"
+        },
+        {
+          "level": 0,
+          "text": "Commercial activated carbon: about 1200 USD per tonne"
+        },
+        {
+          "level": 0,
+          "text": "Cost, not chemistry, blocks farm-scale treatment"
+        }
+      ],
+      "claim_title": "Runoff carries far more phosphate than discharge rules allow",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §1",
+          "quote": "Agricultural runoff typically contains 2–8 mg/L phosphate, while the discharge limit in many regions is 0.5 mg/L. Commercial activated carbon costs about 1200 USD per tonne",
+          "source_ref": "§1 Introduction"
+        }
+      ],
+      "id": "S02",
+      "kicker": "Problem",
+      "kind": "claim",
+      "notes": "Transition: the gap between 2–8 mg/L in runoff and the 0.5 mg/L limit is the whole problem. Emphasise cost: the incumbent works chemically but is priced out of farm use. Likely question: which regions? Answer from the paper only — it says many regions, do not invent a regulation.",
+      "timing_seconds": 80
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Pristine biochar removes under 40% of phosphate"
+        },
+        {
+          "level": 0,
+          "text": "Reason: few surface binding sites for anions"
+        },
+        {
+          "level": 0,
+          "text": "Idea: load iron oxide onto rice-husk biochar (BIC)"
+        }
+      ],
+      "claim_title": "Biochar is cheap but lacks anion sites — iron loading adds them",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §1, §4",
+          "quote": "Biochar alone is cheap but removes under 40% of phosphate because its surface has few binding sites for anions. The iron oxide phase provides anion binding sites",
+          "source_ref": "§1 + §4"
+        }
+      ],
+      "id": "S03",
+      "kicker": "Gap and idea",
+      "kind": "claim",
+      "notes": "This is the mechanism slide in one line: keep biochar's cost, fix its surface chemistry. If asked why rice husk: it is the feedstock used in the paper; other feedstocks were not tested, say so.",
+      "timing_seconds": 65
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Pyrolysis at 500 °C for 2 h"
+        },
+        {
+          "level": 0,
+          "text": "Iron loaded by co-precipitation: 18.6% iron by mass"
+        },
+        {
+          "level": 0,
+          "text": "Batch tests at pH 6.5 and 25 °C unless stated"
+        }
+      ],
+      "claim_title": "BIC is made in two steps from rice husk and scrap iron",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §2",
+          "quote": "Rice husk was pyrolysed at 500 °C for 2 h, then loaded with iron by co-precipitation to give BIC with 18.6% iron by mass. Batch tests used 50 mg/L phosphate solution at pH 6.5 and 25 °C",
+          "source_ref": "Fig. 1 + §2 Methods"
+        }
+      ],
+      "figure": {
+        "caption": "Fig. 1 Synthesis route of BIC; panel a is a schematic, panel b a micrograph.",
+        "placeholder_text": "Insert original Fig. 1. Panel a is a schematic, panel b is a micrograph — do not present the schematic as data.",
+        "ref": "Fig. 1"
+      },
+      "id": "S04",
+      "kicker": "Method",
+      "kind": "figure",
+      "notes": "Point at the schematic first, then the micrograph, and say explicitly which is which — mixing them up is the classic credibility error. Conditions pH 6.5 and 25 °C matter for every result that follows; plant them now.",
+      "timing_seconds": 80
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "BIC: 92.4% removal at 2 g/L within 30 min"
+        },
+        {
+          "level": 0,
+          "text": "Pristine biochar: 38.1%; activated carbon: 67.3%"
+        },
+        {
+          "level": 0,
+          "text": "Capacity reaches 24.8 mg/g"
+        }
+      ],
+      "claim_title": "BIC removes 92.4% of phosphate in 30 min, beating both controls",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.1",
+          "quote": "At a dose of 2 g/L, BIC removed 92.4% of phosphate within 30 min, compared with 38.1% for pristine biochar and 67.3% for commercial activated carbon. The adsorption capacity reached 24.8 mg/g.",
+          "source_ref": "Fig. 2 + §3.1"
+        }
+      ],
+      "figure": {
+        "caption": "Fig. 2 Removal vs time, 2 g/L, 50 mg/L initial phosphate, pH 6.5, 25 °C, n = 3.",
+        "placeholder_text": "Insert original Fig. 2 with axes, units and error bars unchanged.",
+        "ref": "Fig. 2"
+      },
+      "id": "S05",
+      "kicker": "Key evidence",
+      "kind": "figure",
+      "notes": "The headline result. Walk the three curves in order: biochar flat, carbon middle, BIC top. Conditions are in the caption — initial 50 mg/L is far above real runoff, which is why the pilot slide later matters. Backup: pH dependence is on the limitations slide.",
+      "timing_seconds": 95
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Same conditions for all rows: 2 g/L, 30 min, pH 6.5"
+        }
+      ],
+      "claim_title": "BIC outperforms activated carbon at a fraction of its cost",
+      "evidence": [
+        {
+          "locator": "sample-paper.md Table 1",
+          "quote": "BIC (this work) 92.4 24.8 210; Pristine biochar 38.1 9.6 150; Activated carbon 67.3 17.9 1200",
+          "source_ref": "Table 1"
+        }
+      ],
+      "id": "S06",
+      "kicker": "Cost comparison",
+      "kind": "table",
+      "notes": "Read the cost column last for effect: best removal and near-cheapest. Caveat to state aloud: costs are the paper's estimates, not a market quote; if challenged, offer the paper's Table 1 as the source and do not extrapolate.",
+      "table": {
+        "caption": "Table 1 Adsorbent comparison at 2 g/L, 30 min, pH 6.5 (paper values, unrounded).",
+        "headers": [
+          "Material",
+          "Removal (%)",
+          "Capacity (mg/g)",
+          "Cost (USD/tonne)"
+        ],
+        "ref": "Table 1",
+        "rows": [
+          [
+            "BIC (this work)",
+            "92.4",
+            "24.8",
+            "210"
+          ],
+          [
+            "Pristine biochar",
+            "38.1",
+            "9.6",
+            "150"
+          ],
+          [
+            "Activated carbon",
+            "67.3",
+            "17.9",
+            "1200"
+          ]
+        ]
+      },
+      "timing_seconds": 70
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Regeneration: 0.1 mol/L NaOH per cycle"
+        },
+        {
+          "level": 0,
+          "text": "Removal after five cycles: 81.7%"
+        }
+      ],
+      "claim_title": "BIC still removes 81.7% after five regeneration cycles",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.2",
+          "quote": "After five regeneration cycles with 0.1 mol/L NaOH, BIC retained 81.7% removal",
+          "source_ref": "Fig. 3 + §3.2"
+        }
+      ],
+      "figure": {
+        "caption": "Fig. 3 Removal over five regeneration cycles; dashed line is the 80% practical threshold.",
+        "placeholder_text": "Insert original Fig. 3 including the dashed threshold line and its label.",
+        "ref": "Fig. 3"
+      },
+      "id": "S07",
+      "kicker": "Durability",
+      "kind": "figure",
+      "notes": "Durability answers the obvious objection that a cheap adsorbent is single-use. Note the threshold line is the authors' practical criterion, not a regulation. Five cycles is what was tested — do not claim performance beyond that.",
+      "timing_seconds": 65
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Real runoff feed: 3.9 mg/L phosphate"
+        },
+        {
+          "level": 0,
+          "text": "Effluent below 0.5 mg/L for the first 11 days"
+        },
+        {
+          "level": 0,
+          "text": "Rose to 0.8 mg/L on day 14 — breakthrough begins"
+        }
+      ],
+      "claim_title": "Pilot column held effluent under the limit for 11 days",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.2",
+          "quote": "In a 14-day pilot column fed with real runoff containing 3.9 mg/L phosphate, effluent stayed below 0.5 mg/L for the first 11 days and rose to 0.8 mg/L on day 14.",
+          "source_ref": "§3.2 pilot"
+        }
+      ],
+      "id": "S08",
+      "kicker": "Pilot test",
+      "kind": "claim",
+      "notes": "This bridges lab conditions to real water. Be upfront about day 14 breakthrough: it sets the regeneration interval and leads naturally into limitations. Likely question: flow rate and column size are not in this excerpt — say they are in the full methods, do not guess.",
+      "timing_seconds": 80
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "Removal above 85% from pH 5 to pH 8"
+        },
+        {
+          "level": 0,
+          "text": "Falls to 54.2% at pH 10 (hydroxide competition)"
+        },
+        {
+          "level": 0,
+          "text": "Iron leaching below 0.3 mg/L, monitored only 14 days"
+        },
+        {
+          "level": 0,
+          "text": "Competing anions in real water not yet isolated"
+        }
+      ],
+      "claim_title": "Claims hold near neutral pH; alkaline water and time erode them",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.1, §4",
+          "quote": "Removal stayed above 85% between pH 5 and pH 8, but fell to 54.2% at pH 10. Long-term iron leaching was below 0.3 mg/L in our tests but was only monitored for 14 days.",
+          "source_ref": "§3.1 + §4 Discussion"
+        }
+      ],
+      "id": "S09",
+      "kicker": "Limits and conditions",
+      "kind": "limitations",
+      "notes": "Say the limits before the audience finds them: pH window, short leaching record, competing anions. This slide protects the headline claim by bounding it. If asked about long-term safety, the honest answer is untested beyond 14 days.",
+      "timing_seconds": 80
+    },
+    {
+      "bullets": [
+        {
+          "level": 0,
+          "text": "92.4% removal in 30 min at 2 g/L; 210 USD per tonne"
+        },
+        {
+          "level": 0,
+          "text": "Reusable: 81.7% after five cycles"
+        },
+        {
+          "level": 0,
+          "text": "Next step: longer pilot with pH control"
+        }
+      ],
+      "claim_title": "Farm-scale phosphate removal is affordable if pH is controlled",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §5",
+          "quote": "BIC removes 92.4% of phosphate in 30 min at 2 g/L, costs about 210 USD per tonne, and survives five regeneration cycles at 81.7% removal",
+          "source_ref": "§5 Conclusions"
+        }
+      ],
+      "id": "S10",
+      "kicker": "Takeaway",
+      "kind": "closing",
+      "notes": "Close by restating the title-slide promise with its condition attached. Invite questions on the two open points: regeneration interval from the pilot, and alkaline runoff. Backup evidence: Fig. 2 conditions and Table 1 costs.",
+      "timing_seconds": 55
+    }
+  ],
+  "subtitle": "SAMPLE deck built by the paper-to-slides skill from examples/sample-paper.md (fictional paper)",
+  "title": "A Low-Cost Biochar–Iron Composite for Rapid Phosphate Removal"
+}

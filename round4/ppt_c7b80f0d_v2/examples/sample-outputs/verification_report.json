@@ -1,0 +1,102 @@
+{
+  "pptx": "/tmp/ppt-sample/deck.pptx",
+  "slides": 10,
+  "slide_size_in": [
+    13.33,
+    7.5
+  ],
+  "verdict": "PASS",
+  "issues": [],
+  "per_slide": [
+    {
+      "slide": 1,
+      "id": "S01",
+      "title": "Cheap biochar–iron composite strips phosphate from farm runoff",
+      "notes_chars": 195,
+      "min_body_pt": 18.0,
+      "overflow_risk": 0.62,
+      "shapes": 4
+    },
+    {
+      "slide": 2,
+      "id": "S02",
+      "title": "Runoff carries far more phosphate than discharge rules allow",
+      "notes_chars": 280,
+      "min_body_pt": 22.0,
+      "overflow_risk": 0.81,
+      "shapes": 5
+    },
+    {
+      "slide": 3,
+      "id": "S03",
+      "title": "Biochar is cheap but lacks anion sites — iron loading adds them",
+      "notes_chars": 193,
+      "min_body_pt": 22.0,
+      "overflow_risk": 0.51,
+      "shapes": 5
+    },
+    {
+      "slide": 4,
+      "id": "S04",
+      "title": "BIC is made in two steps from rice husk and scrap iron",
+      "notes_chars": 217,
+      "min_body_pt": 20.0,
+      "overflow_risk": 0.53,
+      "shapes": 7
+    },
+    {
+      "slide": 5,
+      "id": "S05",
+      "title": "BIC removes 92.4% of phosphate in 30 min, beating both controls",
+      "notes_chars": 259,
+      "min_body_pt": 20.0,
+      "overflow_risk": 0.53,
+      "shapes": 7
+    },
+    {
+      "slide": 6,
+      "id": "S06",
+      "title": "BIC outperforms activated carbon at a fraction of its cost",
+      "notes_chars": 224,
+      "min_body_pt": 20.0,
+      "overflow_risk": 0.81,
+      "shapes": 7
+    },
+    {
+      "slide": 7,
+      "id": "S07",
+      "title": "BIC still removes 81.7% after five regeneration cycles",
+      "notes_chars": 228,
+      "min_body_pt": 20.0,
+      "overflow_risk": 0.53,
+      "shapes": 7
+    },
+    {
+      "slide": 8,
+      "id": "S08",
+      "title": "Pilot column held effluent under the limit for 11 days",
+      "notes_chars": 269,
+      "min_body_pt": 22.0,
+      "overflow_risk": 0.51,
+      "shapes": 5
+    },
+    {
+      "slide": 9,
+      "id": "S09",
+      "title": "Claims hold near neutral pH; alkaline water and time erode them",
+      "notes_chars": 232,
+      "min_body_pt": 22.0,
+      "overflow_risk": 0.51,
+      "shapes": 5
+    },
+    {
+      "slide": 10,
+      "id": "S10",
+      "title": "Farm-scale phosphate removal is affordable if pH is controlled",
+      "notes_chars": 225,
+      "min_body_pt": 22.0,
+      "overflow_risk": 0.51,
+      "shapes": 5
+    }
+  ]
+}

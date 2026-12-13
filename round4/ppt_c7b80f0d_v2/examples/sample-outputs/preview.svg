@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="980" viewBox="0 0 1264 980">
+<rect width="1264" height="980" fill="#dfe7ec"/>
+<rect x="16" y="16" width="400" height="225" fill="white"/>
+<text x="30" y="40" font-size="11" fill="#0b6e6e">1. Title</text>
+<text x="30" y="64" font-size="15" font-weight="bold" fill="#1a2b3c">Cheap biochar–iron composite strips phosph</text>
+<text x="30" y="82" font-size="15" font-weight="bold" fill="#1a2b3c">ate from farm runoff</text>
+<text x="30" y="112" font-size="12" fill="#1a2b3c">• One claim per slide; every number traces to the pape</text>
+<text x="30" y="231" font-size="10" fill="#5a6b7a">Source: Title + Abstract</text>
+<rect x="432" y="16" width="400" height="225" fill="white"/>
+<text x="446" y="40" font-size="11" fill="#0b6e6e">2. Problem</text>
+<text x="446" y="64" font-size="15" font-weight="bold" fill="#1a2b3c">Runoff carries far more phosphate than dis</text>
+<text x="446" y="82" font-size="15" font-weight="bold" fill="#1a2b3c">charge rules allow</text>
+<text x="446" y="112" font-size="12" fill="#1a2b3c">• Agricultural runoff: 2–8 mg/L phosphate</text>
+<text x="446" y="130" font-size="12" fill="#1a2b3c">• Discharge limit in many regions: 0.5 mg/L</text>
+<text x="446" y="148" font-size="12" fill="#1a2b3c">• Commercial activated carbon: about 1200 USD per tonn</text>
+<text x="446" y="166" font-size="12" fill="#1a2b3c">• Cost, not chemistry, blocks farm-scale treatment</text>
+<text x="446" y="231" font-size="10" fill="#5a6b7a">Source: §1 Introduction</text>
+<rect x="848" y="16" width="400" height="225" fill="white"/>
+<text x="862" y="40" font-size="11" fill="#0b6e6e">3. Gap and idea</text>
+<text x="862" y="64" font-size="15" font-weight="bold" fill="#1a2b3c">Biochar is cheap but lacks anion sites — i</text>
+<text x="862" y="82" font-size="15" font-weight="bold" fill="#1a2b3c">ron loading adds them</text>
+<text x="862" y="112" font-size="12" fill="#1a2b3c">• Pristine biochar removes under 40% of phosphate</text>
+<text x="862" y="130" font-size="12" fill="#1a2b3c">• Reason: few surface binding sites for anions</text>
+<text x="862" y="148" font-size="12" fill="#1a2b3c">• Idea: load iron oxide onto rice-husk biochar (BIC)</text>
+<text x="862" y="231" font-size="10" fill="#5a6b7a">Source: §1 + §4</text>
+<rect x="16" y="257" width="400" height="225" fill="white"/>
+<text x="30" y="281" font-size="11" fill="#0b6e6e">4. Method</text>
+<text x="30" y="305" font-size="15" font-weight="bold" fill="#1a2b3c">BIC is made in two steps from rice husk an</text>
+<text x="30" y="323" font-size="15" font-weight="bold" fill="#1a2b3c">d scrap iron</text>
+<text x="30" y="353" font-size="12" fill="#1a2b3c">• Pyrolysis at 500 °C for 2 h</text>
+<text x="30" y="371" font-size="12" fill="#1a2b3c">• Iron loaded by co-precipitation: 18.6% iron by mass</text>
+<text x="30" y="389" font-size="12" fill="#1a2b3c">• Batch tests at pH 6.5 and 25 °C unless stated</text>
+<rect x="266" y="349" width="136" height="96" fill="#eef3f5" stroke="#0b6e6e" stroke-dasharray="5 4"/><text x="276" y="402" font-size="12" fill="#5a6b7a">Fig. 1</text>
+<text x="30" y="472" font-size="10" fill="#5a6b7a">Source: Fig. 1 + §2 Methods</text>
+<rect x="432" y="257" width="400" height="225" fill="white"/>
+<text x="446" y="281" font-size="11" fill="#0b6e6e">5. Key evidence</text>
+<text x="446" y="305" font-size="15" font-weight="bold" fill="#1a2b3c">BIC removes 92.4% of phosphate in 30 min, </text>
+<text x="446" y="323" font-size="15" font-weight="bold" fill="#1a2b3c">beating both controls</text>
+<text x="446" y="353" font-size="12" fill="#1a2b3c">• BIC: 92.4% removal at 2 g/L within 30 min</text>
+<text x="446" y="371" font-size="12" fill="#1a2b3c">• Pristine biochar: 38.1%; activated carbon: 67.3%</text>
+<text x="446" y="389" font-size="12" fill="#1a2b3c">• Capacity reaches 24.8 mg/g</text>
+<rect x="682" y="349" width="136" height="96" fill="#eef3f5" stroke="#0b6e6e" stroke-dasharray="5 4"/><text x="692" y="402" font-size="12" fill="#5a6b7a">Fig. 2</text>
+<text x="446" y="472" font-size="10" fill="#5a6b7a">Source: Fig. 2 + §3.1</text>
+<rect x="848" y="257" width="400" height="225" fill="white"/>
+<text x="862" y="281" font-size="11" fill="#0b6e6e">6. Cost comparison</text>
+<text x="862" y="305" font-size="15" font-weight="bold" fill="#1a2b3c">BIC outperforms activated carbon at a frac</text>
+<text x="862" y="323" font-size="15" font-weight="bold" fill="#1a2b3c">tion of its cost</text>
+<text x="862" y="353" font-size="12" fill="#1a2b3c">• Same conditions for all rows: 2 g/L, 30 min, pH 6.5</text>
+<text x="862" y="472" font-size="10" fill="#5a6b7a">Source: Table 1</text>
+<rect x="16" y="498" width="400" height="225" fill="white"/>
+<text x="30" y="522" font-size="11" fill="#0b6e6e">7. Durability</text>
+<text x="30" y="546" font-size="15" font-weight="bold" fill="#1a2b3c">BIC still removes 81.7% after five regener</text>
+<text x="30" y="564" font-size="15" font-weight="bold" fill="#1a2b3c">ation cycles</text>
+<text x="30" y="594" font-size="12" fill="#1a2b3c">• Regeneration: 0.1 mol/L NaOH per cycle</text>
+<text x="30" y="612" font-size="12" fill="#1a2b3c">• Removal after five cycles: 81.7%</text>
+<rect x="266" y="590" width="136" height="96" fill="#eef3f5" stroke="#0b6e6e" stroke-dasharray="5 4"/><text x="276" y="643" font-size="12" fill="#5a6b7a">Fig. 3</text>
+<text x="30" y="713" font-size="10" fill="#5a6b7a">Source: Fig. 3 + §3.2</text>
+<rect x="432" y="498" width="400" height="225" fill="white"/>
+<text x="446" y="522" font-size="11" fill="#0b6e6e">8. Pilot test</text>
+<text x="446" y="546" font-size="15" font-weight="bold" fill="#1a2b3c">Pilot column held effluent under the limit</text>
+<text x="446" y="564" font-size="15" font-weight="bold" fill="#1a2b3c"> for 11 days</text>
+<text x="446" y="594" font-size="12" fill="#1a2b3c">• Real runoff feed: 3.9 mg/L phosphate</text>
+<text x="446" y="612" font-size="12" fill="#1a2b3c">• Effluent below 0.5 mg/L for the first 11 days</text>
+<text x="446" y="630" font-size="12" fill="#1a2b3c">• Rose to 0.8 mg/L on day 14 — breakthrough begins</text>
+<text x="446" y="713" font-size="10" fill="#5a6b7a">Source: §3.2 pilot</text>
+<rect x="848" y="498" width="400" height="225" fill="white"/>
+<text x="862" y="522" font-size="11" fill="#0b6e6e">9. Limits and conditions</text>
+<text x="862" y="546" font-size="15" font-weight="bold" fill="#1a2b3c">Claims hold near neutral pH; alkaline wate</text>
+<text x="862" y="564" font-size="15" font-weight="bold" fill="#1a2b3c">r and time erode them</text>
+<text x="862" y="594" font-size="12" fill="#1a2b3c">• Removal above 85% from pH 5 to pH 8</text>
+<text x="862" y="612" font-size="12" fill="#1a2b3c">• Falls to 54.2% at pH 10 (hydroxide competition)</text>
+<text x="862" y="630" font-size="12" fill="#1a2b3c">• Iron leaching below 0.3 mg/L, monitored only 14 days</text>
+<text x="862" y="648" font-size="12" fill="#1a2b3c">• Competing anions in real water not yet isolated</text>
+<text x="862" y="713" font-size="10" fill="#5a6b7a">Source: §3.1 + §4 Discussion</text>
+<rect x="16" y="739" width="400" height="225" fill="white"/>
+<text x="30" y="763" font-size="11" fill="#0b6e6e">10. Takeaway</text>
+<text x="30" y="787" font-size="15" font-weight="bold" fill="#1a2b3c">Farm-scale phosphate removal is affordable</text>
+<text x="30" y="805" font-size="15" font-weight="bold" fill="#1a2b3c"> if pH is controlled</text>
+<text x="30" y="835" font-size="12" fill="#1a2b3c">• 92.4% removal in 30 min at 2 g/L; 210 USD per tonne</text>
+<text x="30" y="853" font-size="12" fill="#1a2b3c">• Reusable: 81.7% after five cycles</text>
+<text x="30" y="871" font-size="12" fill="#1a2b3c">• Next step: longer pilot with pH control</text>
+<text x="30" y="954" font-size="10" fill="#5a6b7a">Source: §5 Conclusions</text>
+</svg>
