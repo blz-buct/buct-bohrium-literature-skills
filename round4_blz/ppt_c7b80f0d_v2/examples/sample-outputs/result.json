@@ -1,0 +1,246 @@
+{
+  "case_id": "SAMPLE-bic-paper",
+  "status": "complete",
+  "task": "paper-to-academic-presentation",
+  "audience": "interdisciplinary researchers",
+  "duration_minutes": 12,
+  "outputs": {
+    "editable_deck": "deck.pptx",
+    "outline": "outline.json",
+    "evidence_map": "evidence_map.csv",
+    "speaker_notes": "in deck notes + outline.json notes fields",
+    "rendered_preview": "/tmp/ppt-sample/render/deck.pdf",
+    "verification_report": "verification_report.json"
+  },
+  "slides": [
+    {
+      "id": "S01",
+      "kind": "title",
+      "claim_title": "Cheap biochar–iron composite strips phosphate from farm runoff",
+      "timing_seconds": 25,
+      "has_notes": true
+    },
+    {
+      "id": "S02",
+      "kind": "claim",
+      "claim_title": "Runoff carries far more phosphate than discharge rules allow",
+      "timing_seconds": 80,
+      "has_notes": true
+    },
+    {
+      "id": "S03",
+      "kind": "claim",
+      "claim_title": "Biochar is cheap but lacks anion sites — iron loading adds them",
+      "timing_seconds": 65,
+      "has_notes": true
+    },
+    {
+      "id": "S04",
+      "kind": "figure",
+      "claim_title": "BIC is made in two steps from rice husk and scrap iron",
+      "timing_seconds": 80,
+      "has_notes": true
+    },
+    {
+      "id": "S05",
+      "kind": "figure",
+      "claim_title": "BIC removes 92.4% of phosphate in 30 min, beating both controls",
+      "timing_seconds": 95,
+      "has_notes": true
+    },
+    {
+      "id": "S06",
+      "kind": "table",
+      "claim_title": "BIC outperforms activated carbon at a fraction of its cost",
+      "timing_seconds": 70,
+      "has_notes": true
+    },
+    {
+      "id": "S07",
+      "kind": "figure",
+      "claim_title": "BIC still removes 81.7% after five regeneration cycles",
+      "timing_seconds": 65,
+      "has_notes": true
+    },
+    {
+      "id": "S08",
+      "kind": "claim",
+      "claim_title": "Pilot column held effluent under the limit for 11 days",
+      "timing_seconds": 80,
+      "has_notes": true
+    },
+    {
+      "id": "S09",
+      "kind": "limitations",
+      "claim_title": "Claims hold near neutral pH; alkaline water and time erode them",
+      "timing_seconds": 80,
+      "has_notes": true
+    },
+    {
+      "id": "S10",
+      "kind": "closing",
+      "claim_title": "Farm-scale phosphate removal is affordable if pH is controlled",
+      "timing_seconds": 55,
+      "has_notes": true
+    }
+  ],
+  "evidence_map": [
+    {
+      "slide_id": "S01",
+      "slide_title": "Cheap biochar–iron composite strips phosphate from farm runoff",
+      "evidence": [
+        {
+          "locator": "sample-paper.md, Abstract",
+          "quote": "removes 92.4% of phosphate from simulated runoff within 30 min",
+          "source_ref": "Title + Abstract"
+        }
+      ],
+      "figure_or_table": null
+    },
+    {
+      "slide_id": "S02",
+      "slide_title": "Runoff carries far more phosphate than discharge rules allow",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §1",
+          "quote": "Agricultural runoff typically contains 2–8 mg/L phosphate, while the discharge limit in many regions is 0.5 mg/L. Commercial activated carbon costs about 1200 USD per tonne",
+          "source_ref": "§1 Introduction"
+        }
+      ],
+      "figure_or_table": null
+    },
+    {
+      "slide_id": "S03",
+      "slide_title": "Biochar is cheap but lacks anion sites — iron loading adds them",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §1, §4",
+          "quote": "Biochar alone is cheap but removes under 40% of phosphate because its surface has few binding sites for anions. The iron oxide phase provides anion binding sites",
+          "source_ref": "§1 + §4"
+        }
+      ],
+      "figure_or_table": null
+    },
+    {
+      "slide_id": "S04",
+      "slide_title": "BIC is made in two steps from rice husk and scrap iron",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §2",
+          "quote": "Rice husk was pyrolysed at 500 °C for 2 h, then loaded with iron by co-precipitation to give BIC with 18.6% iron by mass. Batch tests used 50 mg/L phosphate solution at pH 6.5 and 25 °C",
+          "source_ref": "Fig. 1 + §2 Methods"
+        }
+      ],
+      "figure_or_table": "Fig. 1"
+    },
+    {
+      "slide_id": "S05",
+      "slide_title": "BIC removes 92.4% of phosphate in 30 min, beating both controls",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.1",
+          "quote": "At a dose of 2 g/L, BIC removed 92.4% of phosphate within 30 min, compared with 38.1% for pristine biochar and 67.3% for commercial activated carbon. The adsorption capacity reached 24.8 mg/g.",
+          "source_ref": "Fig. 2 + §3.1"
+        }
+      ],
+      "figure_or_table": "Fig. 2"
+    },
+    {
+      "slide_id": "S06",
+      "slide_title": "BIC outperforms activated carbon at a fraction of its cost",
+      "evidence": [
+        {
+          "locator": "sample-paper.md Table 1",
+          "quote": "BIC (this work) 92.4 24.8 210; Pristine biochar 38.1 9.6 150; Activated carbon 67.3 17.9 1200",
+          "source_ref": "Table 1"
+        }
+      ],
+      "figure_or_table": "Table 1"
+    },
+    {
+      "slide_id": "S07",
+      "slide_title": "BIC still removes 81.7% after five regeneration cycles",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.2",
+          "quote": "After five regeneration cycles with 0.1 mol/L NaOH, BIC retained 81.7% removal",
+          "source_ref": "Fig. 3 + §3.2"
+        }
+      ],
+      "figure_or_table": "Fig. 3"
+    },
+    {
+      "slide_id": "S08",
+      "slide_title": "Pilot column held effluent under the limit for 11 days",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.2",
+          "quote": "In a 14-day pilot column fed with real runoff containing 3.9 mg/L phosphate, effluent stayed below 0.5 mg/L for the first 11 days and rose to 0.8 mg/L on day 14.",
+          "source_ref": "§3.2 pilot"
+        }
+      ],
+      "figure_or_table": null
+    },
+    {
+      "slide_id": "S09",
+      "slide_title": "Claims hold near neutral pH; alkaline water and time erode them",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §3.1, §4",
+          "quote": "Removal stayed above 85% between pH 5 and pH 8, but fell to 54.2% at pH 10. Long-term iron leaching was below 0.3 mg/L in our tests but was only monitored for 14 days.",
+          "source_ref": "§3.1 + §4 Discussion"
+        }
+      ],
+      "figure_or_table": null
+    },
+    {
+      "slide_id": "S10",
+      "slide_title": "Farm-scale phosphate removal is affordable if pH is controlled",
+      "evidence": [
+        {
+          "locator": "sample-paper.md §5",
+          "quote": "BIC removes 92.4% of phosphate in 30 min at 2 g/L, costs about 210 USD per tonne, and survives five regeneration cycles at 81.7% removal",
+          "source_ref": "§5 Conclusions"
+        }
+      ],
+      "figure_or_table": null
+    }
+  ],
+  "sources": [
+    "Fig. 1 + §2 Methods",
+    "Fig. 2 + §3.1",
+    "Fig. 3 + §3.2",
+    "Table 1",
+    "Title + Abstract",
+    "§1 + §4",
+    "§1 Introduction",
+    "§3.1 + §4 Discussion",
+    "§3.2 pilot",
+    "§5 Conclusions"
+  ],
+  "metrics": {
+    "slide_count": 10,
+    "content_slides": 8,
+    "slides_with_evidence": 10,
+    "slides_with_notes": 10,
+    "timing_seconds_total": 695,
+    "outline_check": "PASS",
+    "verification": "PASS",
+    "build_mode": "blank-16:9",
+    "figure_placeholders": [
+      "S04",
+      "S05",
+      "S07"
+    ],
+    "run_log_records": 6
+  },
+  "uncertainty": [
+    "SAMPLE run on a fictional paper; figure artwork not embedded (labelled placeholders)"
+  ],
+  "limitations": [
+    "figure placeholders awaiting original artwork on slides ['S04', 'S05', 'S07']; placeholders are labelled, not data"
+  ],
+  "change_record": [
+    "Deck generated from outline.json by scripts/build_pptx.py; see build_report.json."
+  ]
+}

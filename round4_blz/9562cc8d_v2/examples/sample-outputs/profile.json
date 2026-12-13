@@ -1,0 +1,111 @@
+{
+  "source": "sample-iris-like.csv",
+  "n_rows": 60,
+  "n_columns": 5,
+  "columns": {
+    "sepal_length (cm)": {
+      "type": "numeric",
+      "unit": "cm",
+      "n_missing": 0,
+      "n_unique": 52,
+      "stats": {
+        "n": 60,
+        "mean": 5.865833333333333,
+        "sd": 0.7245227340052177,
+        "sem": 0.09353548275836247,
+        "median": 5.855,
+        "q1": 5.26,
+        "q3": 6.445,
+        "iqr": 1.1850000000000005,
+        "min": 4.08,
+        "max": 7.38,
+        "n_outliers_iqr": 0
+      },
+      "n_non_numeric": 0
+    },
+    "sepal_width (cm)": {
+      "type": "numeric",
+      "unit": "cm",
+      "n_missing": 0,
+      "n_unique": 47,
+      "stats": {
+        "n": 60,
+        "mean": 3.091666666666667,
+        "sd": 0.352223766831405,
+        "sem": 0.045471892769215864,
+        "median": 3.0599999999999996,
+        "q1": 2.8675,
+        "q3": 3.2475,
+        "iqr": 0.3799999999999999,
+        "min": 2.3,
+        "max": 4.1,
+        "n_outliers_iqr": 2
+      },
+      "n_non_numeric": 0
+    },
+    "petal_length (cm)": {
+      "type": "numeric",
+      "unit": "cm",
+      "n_missing": 0,
+      "n_unique": 59,
+      "stats": {
+        "n": 60,
+        "mean": 3.856666666666667,
+        "sd": 1.8035940265008028,
+        "sem": 0.2328429875985596,
+        "median": 4.515,
+        "q1": 1.6875,
+        "q3": 5.234999999999999,
+        "iqr": 3.5474999999999994,
+        "min": 0.93,
+        "max": 6.87,
+        "n_outliers_iqr": 0
+      },
+      "n_non_numeric": 0
+    },
+    "petal_width (cm)": {
+      "type": "numeric",
+      "unit": "cm",
+      "n_missing": 0,
+      "n_unique": 50,
+      "stats": {
+        "n": 60,
+        "mean": 1.1963333333333332,
+        "sd": 0.7811681098324541,
+        "sem": 0.10084836933231403,
+        "median": 1.295,
+        "q1": 0.3975,
+        "q3": 1.8725,
+        "iqr": 1.475,
+        "min": -0.18,
+        "max": 2.54,
+        "n_outliers_iqr": 0
+      },
+      "n_non_numeric": 0
+    },
+    "species": {
+      "type": "categorical",
+      "unit": null,
+      "n_missing": 0,
+      "n_unique": 3,
+      "top_values": [
+        [
+          "setosa",
+          20
+        ],
+        [
+          "versicolor",
+          20
+        ],
+        [
+          "virginica",
+          20
+        ]
+      ]
+    }
+  },
+  "n_duplicate_rows": 0,
+  "warnings": [
+    "Column 'sepal_width (cm)': 2 IQR outlier(s); shown, not deleted, unless the task says otherwise."
+  ]
+}
