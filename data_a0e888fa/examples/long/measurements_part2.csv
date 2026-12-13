@@ -1,0 +1,13 @@
+sample_id,date,site,metric,value,unit,note
+S06,2024-03-09,C,pH,7.35,,
+S06,2024-03-09,C,TSS,9.8,mg/L,
+S07,44700,C,DOC,4.4,mg/L,date stored as spreadsheet serial
+S07,44700,C,NH4-N,0.05,mg/L,
+S08,2024-03-11,C,pH,7.149,,
+S08,2024-03-11,C,NO3-N,2.05,mg/L,
+S09,2024-03-12,D,DOC,49,mg/L,storm event
+S09,2024-03-12,D,NO3-N,12.4,mg/L,
+S10,2024-13-01,D,pH,7.1,,invalid calendar date
+S11,2024-03-13,D,Unlisted,1,mg/L,metric absent from dictionary
+S03,05.03.2024,B,DOC,5400,Âµg/L,
+S04,2024-03-07,B,TSS,"1,234",µg/L,coarse filter

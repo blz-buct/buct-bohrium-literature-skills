@@ -1,0 +1,70 @@
+{
+  "case_id": "<case id from case.json>",
+  "generated_at": "<ISO-8601 timestamp>",
+  "tool": "data-cleaning-forensics 1.0",
+  "counts": {
+    "input_files": 0,
+    "input_rows": 0,
+    "cleaned_rows": 0,
+    "quarantined_rows": 0,
+    "flagged_rows": 0,
+    "conversions": 0
+  },
+  "policy": {
+    "missing": "keep null, never impute unless explicitly requested",
+    "duplicates": "normalized key; exact duplicates quarantined; key conflicts quarantined",
+    "ranges": "dictionary min/max; flag only, never delete or cap unless instructed",
+    "outliers": "IQR fences + MAD z>3.5; diagnostic only",
+    "units": "scale conversion to dictionary target_unit or metric majority unit",
+    "dates": "ISO-8601; ambiguous formats flagged, not guessed",
+    "rounding": "only when the workorder asks, half-up"
+  },
+  "steps": [
+    {
+      "id": 1,
+      "step": "read_table",
+      "rule": "parse with detected encoding and delimiter",
+      "scope": "measurements",
+      "before": "2 source file(s), raw text cells",
+      "after": "27 data rows typed",
+      "affected_rows": 27,
+      "examples": ["measurements_part1.csv:15 rows", "measurements_part2.csv:12 rows"],
+      "notes": []
+    },
+    {
+      "id": 2,
+      "step": "classify_missing",
+      "rule": "ND / -999 / <0.01 / blank kept as null, never imputed",
+      "scope": "measurements",
+      "before": "189 filled cells",
+      "after": "3 null cells",
+      "affected_rows": 3,
+      "examples": ["S02 DOC ND", "S02 NH4-N <0.01"],
+      "notes": []
+    }
+  ],
+  "conversions": [
+    {
+      "field": "value",
+      "raw_value": "120",
+      "from_unit": "ug/L",
+      "to_unit": "mg/L",
+      "factor": 0.001,
+      "converted_value": 0.12,
+      "method": "unit harmonization"
+    }
+  ],
+  "issues": [
+    {
+      "field": "value",
+      "issue": "out_of_range",
+      "rows": 1,
+      "status": "flagged",
+      "detail": "pH 16.2 outside [0, 14]"
+    }
+  ],
+  "limitations": [
+    "list every unresolved ambiguity here, with file and row when possible"
+  ],
+  "outputs": ["cleaned.csv", "quarantine.csv", "field_issues.csv", "evidence.json", "report.md"]
+}
