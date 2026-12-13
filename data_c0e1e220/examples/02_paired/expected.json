@@ -1,0 +1,22 @@
+{
+  "case_id": "example-paired",
+  "status": "ok",
+  "alpha": 0.05,
+  "n_comparisons": 1,
+  "n_significant": 1,
+  "p_tolerance": {"rel": 0.01, "abs": 1e-09},
+  "comparisons": [
+    {
+      "id": "cmp_pre_post",
+      "method": "paired_t",
+      "p": 6.917227834968287e-08,
+      "p_adjusted": 6.917227834968287e-08,
+      "reject": true,
+      "direction": "increase",
+      "effect_name": "cohen_dz",
+      "effect_magnitude": "large",
+      "n_used": 24,
+      "conclusion_contains": ["reject H0", "paired_t", "cohen_dz", "increase"]
+    }
+  ]
+}

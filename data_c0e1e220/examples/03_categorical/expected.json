@@ -1,0 +1,33 @@
+{
+  "case_id": "example-categorical",
+  "status": "ok",
+  "alpha": 0.05,
+  "n_comparisons": 2,
+  "n_significant": 1,
+  "p_tolerance": {"rel": 0.01, "abs": 1e-09},
+  "comparisons": [
+    {
+      "id": "cmp_arm_pass_rate",
+      "method": "chi_square",
+      "p": 0.002842781605500555,
+      "p_adjusted": 0.00568556321100111,
+      "reject": true,
+      "effect_name": "cramers_v",
+      "effect_magnitude": "small",
+      "n_used": 240,
+      "conclusion_contains": ["differed", "chi_square", "cramers_v", "reject H0"]
+    },
+    {
+      "id": "cmp_arm_age",
+      "method": "mann_whitney",
+      "p": 0.22104425288883345,
+      "p_adjusted": 0.22104425288883345,
+      "reject": false,
+      "direction": "higher in treatment",
+      "effect_name": "rank_biserial",
+      "effect_magnitude": "negligible",
+      "n_used": 238,
+      "conclusion_contains": ["do not reject H0", "mann_whitney", "rank_biserial", "absence of evidence"]
+    }
+  ]
+}
