@@ -1,0 +1,14 @@
+{
+  "mapping_version": 1,
+  "note": "SAMPLE asset-to-figure correspondence for the author-made local case. Counts are the designated counts; check_consistency.py verifies the data-asset markers in the SVGs against them.",
+  "assets": {
+    "sun": {"description": "sun / light source", "source": "drawing recipe", "role_color": "#e69f00", "drawing_recipe": "filled circle with 4 short rays, highlight color"},
+    "catalyst-particle": {"description": "catalyst particle", "source": "drawing recipe", "role_color": "#cc79a7", "drawing_recipe": "filled circle, 2-3 white pore dots, same relative size in every figure"},
+    "co2-molecule": {"description": "CO2 / CO molecule", "source": "drawing recipe", "role_color": "#d55e00", "drawing_recipe": "touching circles O-C-O in a row, oxygen in highlight color, carbon in dark gray"}
+  },
+  "figures": [
+    {"figure": "fig01-workflow.svg", "panel": "a", "assets": {"sun": 1, "catalyst-particle": 1, "co2-molecule": 1}, "preserve": ["all stage labels", "3 stages left to right", "values in text"], "changes_allowed": ["palette", "font", "stroke widths", "panel label"]},
+    {"figure": "fig02-rates.svg", "panel": "b", "assets": {"catalyst-particle": 1}, "preserve": ["4 bars", "bar values 12/18/24/28.5", "category order", "axis label"], "changes_allowed": ["palette", "font", "stroke widths", "panel label"]},
+    {"figure": "fig03-mechanism.svg", "panel": "c", "assets": {"sun": 1, "catalyst-particle": 2, "co2-molecule": 2}, "preserve": ["e-/h+ arrow directions", "core/shell labels", "CO2 in / CO out"], "changes_allowed": ["palette", "font", "stroke widths", "panel label"]}
+  ]
+}

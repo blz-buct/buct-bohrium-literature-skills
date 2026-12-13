@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect x="0" y="0" width="640" height="480" fill="#ffffff" />
+<text class="panel-label" x="16" y="32" font-family="Arial" font-size="14" fill="#009e73" font-weight="bold">b</text>
+<text x="320" y="42" font-family="Arial" font-size="16" text-anchor="middle" fill="#009e73">CO production rate by catalyst</text>
+<line x1="90" y1="400" x2="580" y2="400" stroke="#1a1a1a" stroke-width="0.8" />
+<line x1="90" y1="400" x2="90" y2="80" stroke="#1a1a1a" stroke-width="0.8" />
+<rect x="130" y="280" width="70" height="120" fill="#009e73" stroke="#009e73" stroke-width="0.8" />
+<rect x="240" y="220" width="70" height="180" fill="#e69f00" stroke="#d55e00" stroke-width="0.8" />
+<rect x="350" y="160" width="70" height="240" fill="#cc79a7" stroke="#cc79a7" stroke-width="0.8" />
+<rect x="460" y="115" width="70" height="285" fill="#56b4e9" stroke="#0072b2" stroke-width="0.8" />
+<text x="165" y="268" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a">12</text>
+<text x="275" y="208" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a">18</text>
+<text x="385" y="148" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a">24</text>
+<text x="495" y="103" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a">28.5</text>
+<text x="165" y="424" font-family="Arial" font-size="12" text-anchor="middle" fill="#1a1a1a">bare</text>
+<text x="275" y="424" font-family="Arial" font-size="12" text-anchor="middle" fill="#1a1a1a">doped</text>
+<text x="385" y="424" font-family="Arial" font-size="12" text-anchor="middle" fill="#1a1a1a">core-shell</text>
+<text x="495" y="424" font-family="Arial" font-size="12" text-anchor="middle" fill="#1a1a1a">core-shell + Au</text>
+<text x="335" y="456" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a">catalyst variant</text>
+<text x="34" y="240" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 34 240)">rate (umol g-1 h-1)</text>
+<g data-asset="catalyst-particle">
+<circle cx="548" cy="76" r="14" fill="#cc79a7" stroke="#cc79a7" stroke-width="0.8" />
+<circle cx="542" cy="71" r="3" fill="#ffffff" />
+<circle cx="553" cy="80" r="2.2" fill="#ffffff" />
+</g>
+<text x="548" y="106" font-family="Arial" font-size="10" text-anchor="middle" fill="#333333">catalyst</text>
+</svg>

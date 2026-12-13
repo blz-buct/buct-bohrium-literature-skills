@@ -1,0 +1,76 @@
+{
+  "input": "examples/input",
+  "file_count": 5,
+  "roles": {
+    "figure": 3,
+    "reference": 0,
+    "asset": 0,
+    "config": 2,
+    "other": 0
+  },
+  "warnings": [],
+  "files": [
+    {
+      "path": "case.json",
+      "role_guess": "config",
+      "format": "json",
+      "bytes": 623,
+      "sha256": "41731e22796f8809b727eba41783ab65126896a583fa4970e4d6c5aefe851f5d"
+    },
+    {
+      "path": "fig01-workflow.svg",
+      "role_guess": "figure",
+      "format": "svg",
+      "bytes": 3518,
+      "sha256": "6c66c4bab80b036c5433c208c5ea3f341f905796528cc6954e60d12ff135e672",
+      "width_px": 640.0,
+      "height_px": 480.0,
+      "viewBox": [
+        0.0,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "vector": true
+    },
+    {
+      "path": "fig02-rates.svg",
+      "role_guess": "figure",
+      "format": "svg",
+      "bytes": 2491,
+      "sha256": "89331c475f051ae9de3c770713ca7cab9a8756d18c9b73f22869cc3d2d7ac9fc",
+      "width_px": 640.0,
+      "height_px": 480.0,
+      "viewBox": [
+        0.0,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "vector": true
+    },
+    {
+      "path": "fig03-mechanism.svg",
+      "role_guess": "figure",
+      "format": "svg",
+      "bytes": 2931,
+      "sha256": "0722f74ddf662a00e60f691614b2ef92f51c9f23210906bf1fac45f5e5832e8f",
+      "width_px": 640.0,
+      "height_px": 480.0,
+      "viewBox": [
+        0.0,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "vector": true
+    },
+    {
+      "path": "style-brief.json",
+      "role_guess": "config",
+      "format": "json",
+      "bytes": 1846,
+      "sha256": "5190e8d7f53adaf60aec8c757d5fa500a03ebb6eaadb60dc7d67176e44d7853c"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "note": "Colorblind-safe categorical palettes (published sets). Pick ONE per series, record it in style_spec.json, never mix sets. Verify with check_consistency.py (CVD simulation + grayscale) on the colors actually used.",
+  "palettes": [
+    {
+      "name": "okabe-ito",
+      "source": "Okabe & Ito (2008), colorblind-safe qualitative palette",
+      "colors": [
+        "#e69f00",
+        "#56b4e9",
+        "#009e73",
+        "#f0e442",
+        "#0072b2",
+        "#d55e00",
+        "#cc79a7",
+        "#000000"
+      ],
+      "note": "Drop #f0e442 (yellow) when elements are thin lines on white; keep it for filled areas with dark outline."
+    },
+    {
+      "name": "tol-bright",
+      "source": "Paul Tol qualitative schemes (SRON)",
+      "colors": [
+        "#4477aa",
+        "#ee6677",
+        "#228833",
+        "#ccbb44",
+        "#66ccee",
+        "#aa3377",
+        "#bbbbbb"
+      ],
+      "note": "Good default for <=6 categories plus a gray for de-emphasized series."
+    },
+    {
+      "name": "tol-muted",
+      "source": "Paul Tol qualitative schemes (SRON)",
+      "colors": [
+        "#332288",
+        "#88ccee",
+        "#44aa99",
+        "#117733",
+        "#999933",
+        "#ddcc77",
+        "#cc6677",
+        "#882255",
+        "#aa4499"
+      ],
+      "note": "Up to 9 categories; pair with direct labels."
+    },
+    {
+      "name": "grays",
+      "source": "neutral ramp for axes/grids/de-emphasis",
+      "colors": [
+        "#1a1a1a",
+        "#333333",
+        "#777777",
+        "#bbbbbb",
+        "#eeeeee"
+      ]
+    }
+  ],
+  "rules": [
+    "Same category = same color in every figure of the series, recorded as palette.roles in style_spec.json.",
+    "Color is never the only encoding: add direct labels, marker shapes or line styles so the series survives grayscale printing.",
+    "Check contrast of text on colored fills (dark text on light fills, white text only on dark fills).",
+    "Sequential data uses a single-hue ramp (light->dark), diverging data a two-hue ramp with neutral midpoint; do not use rainbow/jet."
+  ]
+}

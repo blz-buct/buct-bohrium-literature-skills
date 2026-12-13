@@ -1,0 +1,292 @@
+{
+  "spec": "style_spec.json",
+  "figures_checked": 3,
+  "verdict": "WARN",
+  "fails": [],
+  "warnings": [
+    "tritanopia: closest used pair ['#0072b2', '#009e73'] only DeltaE 6.7 apart; add a redundant encoding (marker shape / label / hatching)",
+    "grayscale: closest pair ['#56b4e9', '#e69f00'] DeltaE 0.7; series may not survive B/W printing without labels/shapes"
+  ],
+  "panel_label_sequence": [
+    "a",
+    "b",
+    "c"
+  ],
+  "color_vision": {
+    "chromatic_colors": [
+      "#0072b2",
+      "#009e73",
+      "#56b4e9",
+      "#cc79a7",
+      "#d55e00",
+      "#e69f00"
+    ],
+    "protanopia": {
+      "min_delta_e": 17.1,
+      "closest_pair": [
+        "#d55e00",
+        "#e69f00"
+      ]
+    },
+    "deuteranopia": {
+      "min_delta_e": 13.1,
+      "closest_pair": [
+        "#d55e00",
+        "#e69f00"
+      ]
+    },
+    "tritanopia": {
+      "min_delta_e": 6.7,
+      "closest_pair": [
+        "#0072b2",
+        "#009e73"
+      ]
+    },
+    "grayscale": {
+      "luminances": {
+        "#0072b2": 0.152,
+        "#009e73": 0.257,
+        "#56b4e9": 0.405,
+        "#cc79a7": 0.293,
+        "#d55e00": 0.222,
+        "#e69f00": 0.416
+      },
+      "min_delta_e": 0.7,
+      "closest_pair": [
+        "#56b4e9",
+        "#e69f00"
+      ]
+    }
+  },
+  "asset_check": {
+    "per_figure": {
+      "fig01-workflow.svg": {
+        "sun": {
+          "declared": 1,
+          "found": 1
+        },
+        "catalyst-particle": {
+          "declared": 1,
+          "found": 1
+        },
+        "co2-molecule": {
+          "declared": 1,
+          "found": 1
+        }
+      },
+      "fig02-rates.svg": {
+        "catalyst-particle": {
+          "declared": 1,
+          "found": 1
+        }
+      },
+      "fig03-mechanism.svg": {
+        "sun": {
+          "declared": 1,
+          "found": 1
+        },
+        "catalyst-particle": {
+          "declared": 2,
+          "found": 2
+        },
+        "co2-molecule": {
+          "declared": 2,
+          "found": 2
+        }
+      }
+    },
+    "problems": []
+  },
+  "figures": [
+    {
+      "figure": "fig01-workflow.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#0072b2": 11,
+        "#e69f00": 8,
+        "#d55e00": 7,
+        "#333333": 5,
+        "#ffffff": 4,
+        "#009e73": 4,
+        "#1a1a1a": 2,
+        "#cc79a7": 2,
+        "#56b4e9": 1
+      },
+      "off_palette": [],
+      "fonts_used": {
+        "Arial": 12
+      },
+      "off_spec_fonts": {},
+      "font_sizes_used": {
+        "12.0": 4,
+        "14.0": 7,
+        "16.0": 1
+      },
+      "off_tier_font_sizes": {},
+      "stroke_widths_used": {
+        "2.0": 16
+      },
+      "off_tier_stroke_widths": {},
+      "panel_labels": [
+        {
+          "label": "a",
+          "bold": true
+        }
+      ],
+      "assets_found": {
+        "sun": 1,
+        "catalyst-particle": 1,
+        "co2-molecule": 1
+      },
+      "texts": [
+        "a",
+        "Photocatalytic CO2 reduction workflow",
+        "sunlight",
+        "catalyst",
+        "CO2 feed",
+        "1. absorption",
+        "light harvesting",
+        "2. charge separation",
+        "e- / h+ pairs",
+        "3. reaction",
+        "CO + O2",
+        "Sample figure (invented values) - three stages, left to right"
+      ]
+    },
+    {
+      "figure": "fig02-rates.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#1a1a1a": 12,
+        "#009e73": 4,
+        "#cc79a7": 4,
+        "#ffffff": 3,
+        "#e69f00": 1,
+        "#d55e00": 1,
+        "#56b4e9": 1,
+        "#0072b2": 1,
+        "#333333": 1
+      },
+      "off_palette": [],
+      "fonts_used": {
+        "Arial": 13
+      },
+      "off_spec_fonts": {},
+      "font_sizes_used": {
+        "10.0": 1,
+        "12.0": 4,
+        "14.0": 7,
+        "16.0": 1
+      },
+      "off_tier_font_sizes": {},
+      "stroke_widths_used": {
+        "0.8": 7
+      },
+      "off_tier_stroke_widths": {},
+      "panel_labels": [
+        {
+          "label": "b",
+          "bold": true
+        }
+      ],
+      "assets_found": {
+        "catalyst-particle": 1
+      },
+      "texts": [
+        "b",
+        "CO production rate by catalyst",
+        "12",
+        "18",
+        "24",
+        "28.5",
+        "bare",
+        "doped",
+        "core-shell",
+        "core-shell + Au",
+        "catalyst variant",
+        "rate (umol g-1 h-1)",
+        "catalyst"
+      ]
+    },
+    {
+      "figure": "fig03-mechanism.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#0072b2": 9,
+        "#009e73": 7,
+        "#d55e00": 6,
+        "#ffffff": 5,
+        "#cc79a7": 5,
+        "#e69f00": 4,
+        "#777777": 2,
+        "#56b4e9": 1
+      },
+      "off_palette": [],
+      "fonts_used": {
+        "Arial": 10
+      },
+      "off_spec_fonts": {},
+      "font_sizes_used": {
+        "10.0": 2,
+        "12.0": 6,
+        "14.0": 1,
+        "16.0": 1
+      },
+      "off_tier_font_sizes": {},
+      "stroke_widths_used": {
+        "2.0": 12
+      },
+      "off_tier_stroke_widths": {},
+      "panel_labels": [
+        {
+          "label": "c",
+          "bold": true
+        }
+      ],
+      "assets_found": {
+        "sun": 1,
+        "catalyst-particle": 2,
+        "co2-molecule": 2
+      },
+      "texts": [
+        "c",
+        "Charge-transfer mechanism",
+        "hv",
+        "semiconductor core",
+        "co-catalyst shell",
+        "e-",
+        "h+",
+        "CO2 in",
+        "CO out",
+        "Sample figure (invented) - electron and hole paths"
+      ]
+    }
+  ]
+}

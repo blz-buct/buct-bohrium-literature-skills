@@ -1,0 +1,85 @@
+{
+  "spec_version": 1,
+  "name": "sample-journal-style",
+  "source": {
+    "note": "Target style brief supplied with the sample case (stands in for a journal spec / reference figure)."
+  },
+  "canvas": {
+    "width_px": 640,
+    "height_px": 480
+  },
+  "palette": {
+    "categorical": [
+      "#0072b2",
+      "#e69f00",
+      "#009e73",
+      "#d55e00",
+      "#56b4e9",
+      "#cc79a7"
+    ],
+    "grays": [
+      "#333333",
+      "#777777",
+      "#bbbbbb",
+      "#eeeeee"
+    ],
+    "background": "#ffffff",
+    "text": "#1a1a1a",
+    "axis": "#333333",
+    "roles": {
+      "primary": "#0072b2",
+      "highlight": "#d55e00",
+      "positive": "#009e73",
+      "secondary": "#56b4e9"
+    },
+    "color_map": {
+      "#ff0000": "#d55e00",
+      "#ffd700": "#e69f00",
+      "#0000ff": "#0072b2",
+      "#9370db": "#cc79a7"
+    }
+  },
+  "typography": {
+    "font_family": "Arial",
+    "sizes_pt": {
+      "title": 16,
+      "panel_label": 14,
+      "axis_label": 12,
+      "tick": 10,
+      "annotation": 10
+    },
+    "size_tiers_pt": [
+      16,
+      14,
+      12,
+      10
+    ]
+  },
+  "strokes": {
+    "widths": {
+      "emphasis": 2.0,
+      "line": 1.2,
+      "axis": 0.8
+    },
+    "width_tiers": [
+      2.0,
+      1.2,
+      0.8
+    ],
+    "linejoin": "round"
+  },
+  "panel_labels": {
+    "convention": "lowercase-letter",
+    "position": "top-left inside panel",
+    "weight": "bold"
+  },
+  "iconography": {
+    "sun": "filled circle with 4 short rays, highlight color",
+    "catalyst-particle": "filled circle, 2-3 white pore dots, same relative size in every figure",
+    "co2-molecule": "three touching circles O-C-O in a row, oxygen in highlight color, carbon in dark gray"
+  },
+  "accessibility": {
+    "colorblind_safe_palette": "Okabe-Ito subset",
+    "redundant_encoding": "direct text labels on every colored element"
+  }
+}

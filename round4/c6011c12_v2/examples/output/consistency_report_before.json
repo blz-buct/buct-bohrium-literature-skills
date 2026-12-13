@@ -1,0 +1,660 @@
+{
+  "spec": "style_spec.json",
+  "figures_checked": 3,
+  "verdict": "FAIL",
+  "fails": [
+    "fig01-workflow.svg: 17 off-palette color(s): #0000ff, #ff8c00, #8b0000, #000000, #ff0000, #000080, #8b4513, #006400, #ffd700, #9370db, #4b0082, #add8e6, #f0e68c, #b8860b, #90ee90, #228b22, #555555",
+    "fig01-workflow.svg: off-spec font(s) ['Times New Roman']",
+    "fig02-rates.svg: 12 off-palette color(s): #000000, #006400, #32cd32, #ff8c00, #8b4513, #ff1493, #8b008b, #00bfff, #00008b, #9370db, #4b0082, #555555",
+    "fig02-rates.svg: off-spec font(s) ['Comic Sans MS']",
+    "fig03-mechanism.svg: 12 off-palette color(s): #2f4f4f, #008080, #daa520, #c71585, #008b8b, #ff6347, #b22222, #ffe4b5, #40e0d0, #ffb6c1, #db7093, #708090",
+    "fig03-mechanism.svg: off-spec font(s) ['Verdana']",
+    "panel label sequence ['A', '2', 'C'] != expected ['a', 'b', 'c']"
+  ],
+  "warnings": [
+    "fig01-workflow.svg: off-tier font sizes {'20.0': 1, '19.0': 1, '13.0': 3, '11.0': 3}",
+    "fig01-workflow.svg: off-tier stroke widths {'3.0': 13, '2.5': 3}",
+    "fig02-rates.svg: off-tier font sizes {'22.0': 1, '17.0': 1, '13.0': 6}",
+    "fig02-rates.svg: off-tier stroke widths {'0.6': 7}",
+    "fig03-mechanism.svg: off-tier font sizes {'15.0': 2, '10.5': 2, '11.0': 6}",
+    "fig03-mechanism.svg: off-tier stroke widths {'2.2': 12}",
+    "protanopia: closest used pair ['#8b4513', '#b22222'] only DeltaE 2.8 apart; add a redundant encoding (marker shape / label / hatching)",
+    "deuteranopia: closest used pair ['#000080', '#00008b'] only DeltaE 3.8 apart; add a redundant encoding (marker shape / label / hatching)",
+    "tritanopia: closest used pair ['#000080', '#00008b'] only DeltaE 2.6 apart; add a redundant encoding (marker shape / label / hatching)",
+    "grayscale: closest pair ['#00bfff', '#32cd32'] DeltaE 0.0; series may not survive B/W printing without labels/shapes"
+  ],
+  "panel_label_sequence": [
+    "A",
+    "2",
+    "C"
+  ],
+  "color_vision": {
+    "chromatic_colors": [
+      "#000080",
+      "#00008b",
+      "#0000ff",
+      "#006400",
+      "#008080",
+      "#008b8b",
+      "#00bfff",
+      "#228b22",
+      "#2f4f4f",
+      "#32cd32",
+      "#40e0d0",
+      "#4b0082",
+      "#708090",
+      "#8b0000",
+      "#8b008b",
+      "#8b4513",
+      "#90ee90",
+      "#9370db",
+      "#add8e6",
+      "#b22222",
+      "#b8860b",
+      "#c71585",
+      "#daa520",
+      "#db7093",
+      "#f0e68c",
+      "#ff0000",
+      "#ff1493",
+      "#ff6347",
+      "#ff8c00",
+      "#ffb6c1",
+      "#ffd700",
+      "#ffe4b5"
+    ],
+    "protanopia": {
+      "min_delta_e": 2.8,
+      "closest_pair": [
+        "#8b4513",
+        "#b22222"
+      ]
+    },
+    "deuteranopia": {
+      "min_delta_e": 3.8,
+      "closest_pair": [
+        "#000080",
+        "#00008b"
+      ]
+    },
+    "tritanopia": {
+      "min_delta_e": 2.6,
+      "closest_pair": [
+        "#000080",
+        "#00008b"
+      ]
+    },
+    "grayscale": {
+      "luminances": {
+        "#000080": 0.016,
+        "#00008b": 0.019,
+        "#0000ff": 0.072,
+        "#006400": 0.091,
+        "#008080": 0.17,
+        "#008b8b": 0.203,
+        "#00bfff": 0.445,
+        "#228b22": 0.189,
+        "#2f4f4f": 0.068,
+        "#32cd32": 0.446,
+        "#40e0d0": 0.59,
+        "#4b0082": 0.031,
+        "#708090": 0.209,
+        "#8b0000": 0.055,
+        "#8b008b": 0.074,
+        "#8b4513": 0.098,
+        "#90ee90": 0.691,
+        "#9370db": 0.229,
+        "#add8e6": 0.637,
+        "#b22222": 0.107,
+        "#b8860b": 0.273,
+        "#c71585": 0.144,
+        "#daa520": 0.419,
+        "#db7093": 0.288,
+        "#f0e68c": 0.77,
+        "#ff0000": 0.213,
+        "#ff1493": 0.239,
+        "#ff6347": 0.306,
+        "#ff8c00": 0.4,
+        "#ffb6c1": 0.586,
+        "#ffd700": 0.699,
+        "#ffe4b5": 0.801
+      },
+      "min_delta_e": 0.0,
+      "closest_pair": [
+        "#00bfff",
+        "#32cd32"
+      ]
+    }
+  },
+  "asset_check": {
+    "per_figure": {
+      "fig01-workflow.svg": {
+        "sun": {
+          "declared": 1,
+          "found": 1
+        },
+        "catalyst-particle": {
+          "declared": 1,
+          "found": 1
+        },
+        "co2-molecule": {
+          "declared": 1,
+          "found": 1
+        }
+      },
+      "fig02-rates.svg": {
+        "catalyst-particle": {
+          "declared": 1,
+          "found": 1
+        }
+      },
+      "fig03-mechanism.svg": {
+        "sun": {
+          "declared": 1,
+          "found": 1
+        },
+        "catalyst-particle": {
+          "declared": 2,
+          "found": 2
+        },
+        "co2-molecule": {
+          "declared": 2,
+          "found": 2
+        }
+      }
+    },
+    "problems": []
+  },
+  "figures": [
+    {
+      "figure": "fig01-workflow.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#0000ff": 9,
+        "#ff8c00": 5,
+        "#ffffff": 4,
+        "#8b0000": 3,
+        "#333333": 3,
+        "#000000": 2,
+        "#ff0000": 2,
+        "#000080": 2,
+        "#8b4513": 2,
+        "#006400": 2,
+        "#ffd700": 1,
+        "#9370db": 1,
+        "#4b0082": 1,
+        "#404040": 1,
+        "#add8e6": 1,
+        "#f0e68c": 1,
+        "#b8860b": 1,
+        "#90ee90": 1,
+        "#228b22": 1,
+        "#555555": 1
+      },
+      "off_palette": [
+        {
+          "color": "#0000ff",
+          "uses": 9,
+          "nearest_spec_color": "#0072b2",
+          "delta_e": 106.4
+        },
+        {
+          "color": "#ff8c00",
+          "uses": 5,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 20.4
+        },
+        {
+          "color": "#8b0000",
+          "uses": 3,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 35.0
+        },
+        {
+          "color": "#000000",
+          "uses": 2,
+          "nearest_spec_color": "#1a1a1a",
+          "delta_e": 9.3
+        },
+        {
+          "color": "#ff0000",
+          "uses": 2,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 37.1
+        },
+        {
+          "color": "#000080",
+          "uses": 2,
+          "nearest_spec_color": "#0072b2",
+          "delta_e": 64.5
+        },
+        {
+          "color": "#8b4513",
+          "uses": 2,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 32.6
+        },
+        {
+          "color": "#006400",
+          "uses": 2,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 36.3
+        },
+        {
+          "color": "#ffd700",
+          "uses": 1,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 27.6
+        },
+        {
+          "color": "#9370db",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 40.0
+        },
+        {
+          "color": "#4b0082",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 60.4
+        },
+        {
+          "color": "#add8e6",
+          "uses": 1,
+          "nearest_spec_color": "#bbbbbb",
+          "delta_e": 17.7
+        },
+        {
+          "color": "#f0e68c",
+          "uses": 1,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 43.8
+        },
+        {
+          "color": "#b8860b",
+          "uses": 1,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 17.8
+        },
+        {
+          "color": "#90ee90",
+          "uses": 1,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 37.6
+        },
+        {
+          "color": "#228b22",
+          "uses": 1,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 33.3
+        },
+        {
+          "color": "#555555",
+          "uses": 1,
+          "nearest_spec_color": "#777777",
+          "delta_e": 13.9
+        }
+      ],
+      "fonts_used": {
+        "Times New Roman": 12
+      },
+      "off_spec_fonts": {
+        "Times New Roman": 12
+      },
+      "font_sizes_used": {
+        "11.0": 3,
+        "12.0": 1,
+        "13.0": 3,
+        "14.0": 3,
+        "19.0": 1,
+        "20.0": 1
+      },
+      "off_tier_font_sizes": {
+        "20.0": 1,
+        "19.0": 1,
+        "13.0": 3,
+        "11.0": 3
+      },
+      "stroke_widths_used": {
+        "2.5": 3,
+        "3.0": 13
+      },
+      "off_tier_stroke_widths": {
+        "3.0": 13,
+        "2.5": 3
+      },
+      "panel_labels": [
+        {
+          "label": "A",
+          "bold": true
+        }
+      ],
+      "assets_found": {
+        "sun": 1,
+        "catalyst-particle": 1,
+        "co2-molecule": 1
+      },
+      "texts": [
+        "A",
+        "Photocatalytic CO2 reduction workflow",
+        "sunlight",
+        "catalyst",
+        "CO2 feed",
+        "1. absorption",
+        "light harvesting",
+        "2. charge separation",
+        "e- / h+ pairs",
+        "3. reaction",
+        "CO + O2",
+        "Sample figure (invented values) - three stages, left to right"
+      ]
+    },
+    {
+      "figure": "fig02-rates.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#000000": 12,
+        "#ffffff": 3,
+        "#006400": 3,
+        "#32cd32": 1,
+        "#ff8c00": 1,
+        "#8b4513": 1,
+        "#ff1493": 1,
+        "#8b008b": 1,
+        "#00bfff": 1,
+        "#00008b": 1,
+        "#9370db": 1,
+        "#4b0082": 1,
+        "#555555": 1
+      },
+      "off_palette": [
+        {
+          "color": "#000000",
+          "uses": 12,
+          "nearest_spec_color": "#1a1a1a",
+          "delta_e": 9.3
+        },
+        {
+          "color": "#006400",
+          "uses": 3,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 36.3
+        },
+        {
+          "color": "#32cd32",
+          "uses": 1,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 55.2
+        },
+        {
+          "color": "#ff8c00",
+          "uses": 1,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 20.4
+        },
+        {
+          "color": "#8b4513",
+          "uses": 1,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 32.6
+        },
+        {
+          "color": "#ff1493",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 46.6
+        },
+        {
+          "color": "#8b008b",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 46.7
+        },
+        {
+          "color": "#00bfff",
+          "uses": 1,
+          "nearest_spec_color": "#56b4e9",
+          "delta_e": 10.0
+        },
+        {
+          "color": "#00008b",
+          "uses": 1,
+          "nearest_spec_color": "#0072b2",
+          "delta_e": 67.4
+        },
+        {
+          "color": "#9370db",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 40.0
+        },
+        {
+          "color": "#4b0082",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 60.4
+        },
+        {
+          "color": "#555555",
+          "uses": 1,
+          "nearest_spec_color": "#777777",
+          "delta_e": 13.9
+        }
+      ],
+      "fonts_used": {
+        "Comic Sans MS": 13
+      },
+      "off_spec_fonts": {
+        "Comic Sans MS": 13
+      },
+      "font_sizes_used": {
+        "10.0": 1,
+        "12.0": 4,
+        "13.0": 6,
+        "17.0": 1,
+        "22.0": 1
+      },
+      "off_tier_font_sizes": {
+        "22.0": 1,
+        "17.0": 1,
+        "13.0": 6
+      },
+      "stroke_widths_used": {
+        "0.6": 7
+      },
+      "off_tier_stroke_widths": {
+        "0.6": 7
+      },
+      "panel_labels": [
+        {
+          "label": "2",
+          "bold": false
+        }
+      ],
+      "assets_found": {
+        "catalyst-particle": 1
+      },
+      "texts": [
+        "2",
+        "CO production rate by catalyst",
+        "12",
+        "18",
+        "24",
+        "28.5",
+        "bare",
+        "doped",
+        "core-shell",
+        "core-shell + Au",
+        "catalyst variant",
+        "rate (umol g-1 h-1)",
+        "catalyst"
+      ]
+    },
+    {
+      "figure": "fig03-mechanism.svg",
+      "canvas": {
+        "width_px": 640.0,
+        "height_px": 480.0,
+        "viewBox": [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      },
+      "colors_used": {
+        "#2f4f4f": 9,
+        "#ffffff": 5,
+        "#008080": 3,
+        "#daa520": 3,
+        "#c71585": 3,
+        "#008b8b": 3,
+        "#ff6347": 3,
+        "#b22222": 3,
+        "#696969": 2,
+        "#ffe4b5": 1,
+        "#40e0d0": 1,
+        "#ffb6c1": 1,
+        "#db7093": 1,
+        "#708090": 1
+      },
+      "off_palette": [
+        {
+          "color": "#2f4f4f",
+          "uses": 9,
+          "nearest_spec_color": "#333333",
+          "delta_e": 15.9
+        },
+        {
+          "color": "#008080",
+          "uses": 3,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 28.7
+        },
+        {
+          "color": "#daa520",
+          "uses": 3,
+          "nearest_spec_color": "#e69f00",
+          "delta_e": 9.9
+        },
+        {
+          "color": "#c71585",
+          "uses": 3,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 36.6
+        },
+        {
+          "color": "#008b8b",
+          "uses": 3,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 27.1
+        },
+        {
+          "color": "#ff6347",
+          "uses": 3,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 23.7
+        },
+        {
+          "color": "#b22222",
+          "uses": 3,
+          "nearest_spec_color": "#d55e00",
+          "delta_e": 32.3
+        },
+        {
+          "color": "#ffe4b5",
+          "uses": 1,
+          "nearest_spec_color": "#eeeeee",
+          "delta_e": 26.6
+        },
+        {
+          "color": "#40e0d0",
+          "uses": 1,
+          "nearest_spec_color": "#009e73",
+          "delta_e": 28.9
+        },
+        {
+          "color": "#ffb6c1",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 27.5
+        },
+        {
+          "color": "#db7093",
+          "uses": 1,
+          "nearest_spec_color": "#cc79a7",
+          "delta_e": 13.0
+        },
+        {
+          "color": "#708090",
+          "uses": 1,
+          "nearest_spec_color": "#777777",
+          "delta_e": 11.1
+        }
+      ],
+      "fonts_used": {
+        "Verdana": 10
+      },
+      "off_spec_fonts": {
+        "Verdana": 10
+      },
+      "font_sizes_used": {
+        "10.5": 2,
+        "11.0": 6,
+        "15.0": 2
+      },
+      "off_tier_font_sizes": {
+        "15.0": 2,
+        "10.5": 2,
+        "11.0": 6
+      },
+      "stroke_widths_used": {
+        "2.2": 12
+      },
+      "off_tier_stroke_widths": {
+        "2.2": 12
+      },
+      "panel_labels": [
+        {
+          "label": "(C)",
+          "bold": false
+        }
+      ],
+      "assets_found": {
+        "sun": 1,
+        "catalyst-particle": 2,
+        "co2-molecule": 2
+      },
+      "texts": [
+        "(C)",
+        "Charge-transfer mechanism",
+        "hv",
+        "semiconductor core",
+        "co-catalyst shell",
+        "e-",
+        "h+",
+        "CO2 in",
+        "CO out",
+        "Sample figure (invented) - electron and hole paths"
+      ]
+    }
+  ]
+}
