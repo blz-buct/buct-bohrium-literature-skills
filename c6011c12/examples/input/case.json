@@ -1,0 +1,70 @@
+{
+  "case_id": "c6011c12-example",
+  "title": "G01 figure series: photocatalytic CO2 reduction",
+  "task": "Unify the three existing figure drafts into one G01 series. Keep every scientific value, label, node and connection; use the declared icons; deliver editable SVGs, a reusable style_spec.json, an asset_mapping.json and result.json.",
+  "series": "G01",
+  "figure_files": [
+    "fig1_overview.svg",
+    "fig2_yield.svg",
+    "fig3_stability.svg"
+  ],
+  "style_brief": "style-brief.json",
+  "objects": [
+    {
+      "id": "S1",
+      "label": "S1 catalyst",
+      "required": true,
+      "appears_in": ["fig1_overview.svg", "fig2_yield.svg", "fig3_stability.svg"]
+    },
+    {
+      "id": "reactor",
+      "label": "300 W Xe lamp reactor",
+      "required": true,
+      "appears_in": ["fig1_overview.svg"]
+    }
+  ],
+  "assets": [
+    {
+      "id": "icon-flask",
+      "name": "round-bottom flask",
+      "path": "assets/icon-flask.svg",
+      "required": true,
+      "used_in": ["fig1_overview.svg", "fig2_yield.svg"]
+    },
+    {
+      "id": "icon-light",
+      "name": "light source",
+      "path": "assets/icon-light.svg",
+      "required": true,
+      "used_in": ["fig1_overview.svg"]
+    }
+  ],
+  "asset_counts": {
+    "icon-flask": 2,
+    "icon-light": 1
+  },
+  "style_requirements": {
+    "palette": "colour-blind-safe; one family of blues/oranges/greens",
+    "font": "Arial with a CJK fallback",
+    "strokes": "axis 1 px, outline 2 px, connector 3 px",
+    "canvas": "720 x 480 for every figure",
+    "panel_labels": "lowercase a, b, c at top-left"
+  },
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "figures",
+      "style_config",
+      "asset_mapping",
+      "consistency",
+      "limitations"
+    ],
+    "required_files": [
+      "style_spec.json",
+      "asset_mapping.json",
+      "consistency_report.json"
+    ],
+    "notes": "result.json is written by assemble_result.py and is not listed as an input file."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "description": "Reusable scientific palettes. okabe_ito is the default colour-blind-safe choice for a figure series.",
+  "default": "okabe_ito",
+  "palettes": {
+    "okabe_ito": {
+      "name": "Okabe-Ito (colour-blind safe)",
+      "source": "Okabe & Ito, 2008",
+      "background": "#FFFFFF",
+      "colors": [
+        {"name": "black", "hex": "#000000", "roles": ["text", "axis"]},
+        {"name": "orange", "hex": "#E69F00", "roles": ["series-1", "highlight"]},
+        {"name": "sky-blue", "hex": "#56B4E9", "roles": ["series-2"]},
+        {"name": "bluish-green", "hex": "#009E73", "roles": ["series-3", "positive"]},
+        {"name": "yellow", "hex": "#F0E442", "roles": ["series-4"]},
+        {"name": "blue", "hex": "#0072B2", "roles": ["series-5", "primary"]},
+        {"name": "vermillion", "hex": "#D55E00", "roles": ["series-6", "alert"]},
+        {"name": "reddish-purple", "hex": "#CC79A7", "roles": ["series-7"]}
+      ],
+      "grays": [
+        {"name": "gray-80", "hex": "#333333"},
+        {"name": "gray-50", "hex": "#7F7F7F"},
+        {"name": "gray-20", "hex": "#CCCCCC"}
+      ]
+    },
+    "tol_bright": {
+      "name": "Paul Tol bright",
+      "source": "Paul Tol, SRON",
+      "background": "#FFFFFF",
+      "colors": [
+        {"name": "blue", "hex": "#4477AA", "roles": ["series-1"]},
+        {"name": "cyan", "hex": "#66CCEE", "roles": ["series-2"]},
+        {"name": "green", "hex": "#228833", "roles": ["series-3"]},
+        {"name": "yellow", "hex": "#CCBB44", "roles": ["series-4"]},
+        {"name": "red", "hex": "#EE6677", "roles": ["series-5"]},
+        {"name": "purple", "hex": "#AA3377", "roles": ["series-6"]},
+        {"name": "grey", "hex": "#BBBBBB", "roles": ["series-7"]}
+      ]
+    },
+    "grayscale_print": {
+      "name": "Grayscale for print",
+      "background": "#FFFFFF",
+      "colors": [
+        {"name": "black", "hex": "#000000", "roles": ["text", "axis"]},
+        {"name": "gray-70", "hex": "#4D4D4D", "roles": ["series-1"]},
+        {"name": "gray-50", "hex": "#808080", "roles": ["series-2"]},
+        {"name": "gray-30", "hex": "#B3B3B3", "roles": ["series-3"]}
+      ]
+    }
+  },
+  "notes": [
+    "Never use red/green as the only distinction; pair colour with shape, dash or direct labels.",
+    "Keep the background out of the data palette.",
+    "Six to eight colours is the practical maximum for a readable series."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "name": "series-asset-mapping-template",
+  "objects": [
+    {
+      "id": "object-1",
+      "label": "Exact object label from the brief",
+      "required": true,
+      "evidence": "Where the object appears in the source figures (file + element id)."
+    }
+  ],
+  "items": [
+    {
+      "id": "asset-1",
+      "name": "Exact asset or icon name",
+      "role": "icon | texture | logo | reference-image | data-series",
+      "source": "assets/icon-example.svg",
+      "used_in": ["fig1.svg"],
+      "count": 1,
+      "status": "USED",
+      "notes": "Correspondence between the case asset and the figure element."
+    }
+  ],
+  "counts": {
+    "asset-1": 1
+  },
+  "unused_assets": [],
+  "missing_assets": [],
+  "notes": [
+    "status is USED, UNUSED, or MISSING; an UNUSED declared asset must be explained in notes.",
+    "The assembler copies this file to /app/output/asset_mapping.json and records items/figure correspondence in result.json.",
+    "check_consistency.py compares counts with data-asset attributes when the figures mark them."
+  ]
+}
