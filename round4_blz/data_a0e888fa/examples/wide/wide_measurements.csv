@@ -1,9 +1,0 @@
-sample_id,date,temperature (F),turbidity_NTU,notes
-W01,2024-04-01,68.5,4.2,
-W02,2024-04-02,70.1,5.0,field duplicate
-W02,2024-04-02,70.1,5.0,field duplicate
-W03,2024-04-03,,3.8,sensor offline
-W04,2024/04/04,75.2,6.1,
-W05,2024-04-05,120,2.2,sensor spike
-W06,2024-04-06,72.0,9.9,
-W07,2024-04-07,66.4,,

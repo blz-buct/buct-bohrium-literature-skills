@@ -1,7 +1,0 @@
-{
-  "name": "Okabe-Ito (Wong 2011, Nature Methods) - colourblind-safe",
-  "colors": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"],
-  "markers": ["o", "s", "^", "D", "v", "P", "X", "*"],
-  "linestyles": ["-", "--", "-.", ":", "-", "--", "-.", ":"],
-  "note": "Colour is never the only encoding: marker shape / line style differ per series for grayscale printing."
-}
