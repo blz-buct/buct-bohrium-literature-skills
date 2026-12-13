@@ -1,4 +1,4 @@
-# SUBMISSION — research-data-viz (challenge-9562cc8d)
+﻿# SUBMISSION — research-data-viz (challenge-9562cc8d)
 
 This directory is the local submission package for the Playground case
 **Research Data Visualization** (`challenge-9562cc8d`). Nothing here has been
@@ -71,6 +71,23 @@ exit 0 with the four tamper scenarios rejected (checker exit 3 each).
 * No file uses machine-specific absolute paths at runtime; the only `/input`,
   `/app/work`, `/app/output` defaults are the platform contract paths.
 
+
+## 好任务
+
+把"研究数据可视化"从一次性的画图动作，变成可复跑、可审计的交付流程：
+模型/Agent 只负责判断与解释，数字、坐标、单位、图例与矢量性由脚本机检。
+
+## 好作品
+
+- 输入是数据与任务 JSON，输出是 SVG 图 + 结构化 result.json（含 manifest 与 evidence），
+  每个 mark 带精确源值与行 id，审查者无需重画就能逐点核对。
+- 审计器独立于渲染器重算统计量并按轴变换反推像素，找不到图注或单位冲突时拒绝交付（exit 3）。
+
+## 好效果
+
+- 示例四面板（Anscombe）一次跑通：48/48 检查通过、exit 0、耗时约 2 秒；
+  负测试 4 种篡改全部被拒绝（改点值/假单位/藏 mark/塞位图）。
+- 好处：出图可重复、可验收、可追溯；代价：只覆盖六类图，其余明确拒绝而不是画错。
 ## Known limits
 
 * The skill does not use a model at runtime: chart choice is rule-based. It
