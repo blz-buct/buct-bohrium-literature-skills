@@ -1,2 +1,0 @@
-https://github.com/blz-buct/buct-bohrium-literature-skills/tree/main/04-introduction-and-related-work
-SKILL.md

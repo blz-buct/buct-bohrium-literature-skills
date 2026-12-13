@@ -1,0 +1,99 @@
+{
+  "case_id": "example-illustrative",
+  "status": "completed",
+  "question": "Do score and biomarker differ by arm, and is responder rate associated with arm? (illustrative example data)",
+  "sources": [
+    {
+      "path": "/home/hatch/workspace/bohrium/challenge-c0e1e220-submission/examples/sample-data.csv",
+      "sha256": "8661ed8b310215afd457caaf04c97888a763c0525a8b638a9ae2ccb22e610049",
+      "n_rows": 180
+    }
+  ],
+  "alpha": 0.05,
+  "seed": 20261211,
+  "headline_comparisons": [
+    {
+      "value": "score",
+      "design": "independent_k_group",
+      "status": "ok",
+      "primary_test": "kruskal_wallis",
+      "p_value": 0.1321881634210822,
+      "p_holm_adjusted": 0.2643763268421644,
+      "effect_size": {
+        "epsilon_squared": 0.011631010124611424,
+        "note": "epsilon2 = (H-k+1)/(N-k), proportion-of-variance analogue"
+      }
+    },
+    {
+      "value": "biomarker_mg",
+      "design": "independent_k_group",
+      "status": "ok",
+      "primary_test": "kruskal_wallis",
+      "p_value": 0.0004946004935021397,
+      "p_holm_adjusted": 0.0014838014805064192,
+      "effect_size": {
+        "epsilon_squared": 0.07556297377253794,
+        "note": "epsilon2 = (H-k+1)/(N-k), proportion-of-variance analogue"
+      }
+    },
+    {
+      "value": "age_years",
+      "design": "independent_two_group",
+      "status": "ok",
+      "primary_test": "welch_t_unequal_variance",
+      "p_value": 0.5689339270582612,
+      "p_holm_adjusted": 0.5689339270582612,
+      "effect_size": {
+        "cohens_d": 0.0853502314327793,
+        "hedges_g": 0.08499010387399121,
+        "hedges_J": 0.9957805907172996,
+        "pooled_sd": 8.769495258738687,
+        "d_se_approx": 0.1495925588233702,
+        "d_ci95_approx": [
+          -0.20784579621582527,
+          0.3785462590813839
+        ],
+        "g_ci95_approx": [
+          -0.20696880973390197,
+          0.37694901748188436
+        ],
+        "direction": "group_a minus group_b",
+        "magnitude_label": "negligible (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+      }
+    }
+  ],
+  "n_correlations": 2,
+  "n_regressions": 1,
+  "n_categorical": 1,
+  "outputs": [
+    "report.md",
+    "analysis.json",
+    "profile.json",
+    "cleaned.csv",
+    "cleaning_log.json",
+    "charts/box_score_by_arm.svg",
+    "charts/box_biomarker_mg_by_arm.svg",
+    "charts/box_age_years_by_sex.svg",
+    "charts/hist_age_years.svg",
+    "charts/hist_biomarker_mg.svg",
+    "charts/hist_score.svg",
+    "charts/scatter_score_vs_age_years.svg",
+    "charts/scatter_score_vs_biomarker_mg.svg",
+    "charts/prop_responder.svg"
+  ],
+  "uncertainty": "Every estimate is reported with a confidence interval and n; p-values are accompanied by effect sizes and multiplicity-adjusted counterparts. See report.md sections 3-7.",
+  "limitations": [
+    "Unit of 'age_years' was not confirmed by a data dictionary; magnitudes are reported in raw data units.",
+    "Unit of 'biomarker_mg' was not confirmed by a data dictionary; magnitudes are reported in raw data units.",
+    "Unit of 'score' was not confirmed by a data dictionary; magnitudes are reported in raw data units.",
+    "Outliers flagged in age_years, biomarker_mg, score were retained; a sensitivity analysis excluding them (with justification) is recommended before publication if conclusions are borderline.",
+    "No causal claim is made: group differences/associations from observational data may reflect confounding, selection, or reverse causation.",
+    "No equivalence/non-inferiority test, no imputation, no outlier deletion, and no post-hoc subgroup hunting were performed.",
+    "Effect-size magnitude labels (small/medium/large) follow generic Cohen conventions and must be re-judged against domain thresholds.",
+    "Normality verdicts combine Anderson-Darling, Jarque-Bera, skew and kurtosis; with large n formal tests reject trivial departures, so magnitude criteria dominate there (recorded per test)."
+  ],
+  "change_record": [
+    "profile -> clean (logged) -> assumption checks -> primary+sensitivity tests -> multiplicity correction -> report assembled from analysis.json only"
+  ],
+  "reproduction": "scripts/profile_data.py, analyze.py, make_charts.py, report.py, verify.py; stdlib only; plan in analysis.json:plan_used"
+}

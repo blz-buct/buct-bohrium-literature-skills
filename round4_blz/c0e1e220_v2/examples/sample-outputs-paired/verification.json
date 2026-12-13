@@ -1,0 +1,112 @@
+{
+  "verdict": "PASS",
+  "n_checks": 21,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "analysis_json_no_nan_infinity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "analysis_n_rows_matches_data",
+      "pass": true,
+      "detail": "analysis n_rows=79 vs data rows=79"
+    },
+    {
+      "check": "desc_sbp_mmhg_n",
+      "pass": true,
+      "detail": "79 vs 79"
+    },
+    {
+      "check": "desc_sbp_mmhg_mean",
+      "pass": true,
+      "detail": "115.73037974683545 vs 115.73037974683545"
+    },
+    {
+      "check": "desc_sbp_mmhg_sd",
+      "pass": true,
+      "detail": "12.307568595207519 vs 12.307568595207519"
+    },
+    {
+      "check": "desc_sbp_mmhg_median",
+      "pass": true,
+      "detail": "116.8 vs 116.8"
+    },
+    {
+      "check": "desc_sbp_mmhg_n_plus_missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_sbp_mmhg_p_in_range",
+      "pass": true,
+      "detail": "p=5.144265912500978e-10"
+    },
+    {
+      "check": "comp_sbp_mmhg_adj_holm_ge_raw",
+      "pass": true,
+      "detail": "adj=5.144265912500978e-10 raw=5.144265912500978e-10"
+    },
+    {
+      "check": "comp_sbp_mmhg_adj_bh_ge_raw",
+      "pass": true,
+      "detail": "adj=5.144265912500978e-10 raw=5.144265912500978e-10"
+    },
+    {
+      "check": "comp_sbp_mmhg_adj_bonferroni_ge_raw",
+      "pass": true,
+      "detail": "adj=5.144265912500978e-10 raw=5.144265912500978e-10"
+    },
+    {
+      "check": "comp_sbp_mmhg_ci_contains_estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_case_id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_uncertainty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_nonempty",
+      "pass": true,
+      "detail": "3883 chars"
+    },
+    {
+      "check": "report_mentions_sbp_mmhg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_has_limitations_section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_no_overclaim_phrases",
+      "pass": true,
+      "detail": "found []"
+    }
+  ]
+}

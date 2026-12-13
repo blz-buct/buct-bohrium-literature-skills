@@ -1,0 +1,2880 @@
+{
+  "alpha": 0.05,
+  "seed": 20261211,
+  "correction_family_method": "holm",
+  "n_rows": 180,
+  "columns": [
+    "subject_id",
+    "arm",
+    "age_years",
+    "sex",
+    "biomarker_mg",
+    "score",
+    "responder"
+  ],
+  "missing_policy": "complete-case per analysis; n and missing counts reported; missing never treated as 0",
+  "descriptives": {
+    "age_years": {
+      "overall": {
+        "n": 180,
+        "mean": 52.21111111111111,
+        "sd_ddof1": 8.752965268591664,
+        "variance_ddof1": 76.61440099317194,
+        "min": 26.0,
+        "q1": 46.0,
+        "median": 52.0,
+        "q3": 58.0,
+        "max": 74.0,
+        "iqr": 12.0,
+        "range": 48.0,
+        "p5": 38.0,
+        "p95": 65.04999999999998,
+        "skewness_adj": -0.10824563168978736,
+        "kurtosis_excess_adj": -0.23240959640421938,
+        "cv": 0.1676456425139923,
+        "sum": 9398.0,
+        "n_distinct": 37,
+        "n_zero": 0,
+        "mean_se": 0.6524075115088555,
+        "mean_ci": [
+          50.92371182357192,
+          53.498510398650296
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 6.0,
+        "mad_scaled_1.4826": 8.8956
+      },
+      "n_missing": 0,
+      "n_coercion_failed": 0,
+      "outliers_flagged": [
+        {
+          "index": 173,
+          "id": 173,
+          "value": 26.0,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": -2.922833333333333
+        }
+      ],
+      "by_group": {
+        "control": {
+          "n": 60,
+          "mean": 52.766666666666666,
+          "sd_ddof1": 9.392327677899635,
+          "variance_ddof1": 88.21581920903955,
+          "min": 34.0,
+          "q1": 45.0,
+          "median": 54.0,
+          "q3": 58.0,
+          "max": 74.0,
+          "iqr": 13.0,
+          "range": 40.0,
+          "p5": 39.85,
+          "p95": 65.14999999999999,
+          "skewness_adj": 0.06221713793903342,
+          "kurtosis_excess_adj": -0.593305164815953,
+          "cv": 0.1779973659740929,
+          "sum": 3166.0,
+          "n_distinct": 28,
+          "n_zero": 0,
+          "mean_se": 1.2125442892876088,
+          "mean_ci": [
+            50.34037114807458,
+            55.19296218525875
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 7.5,
+          "mad_scaled_1.4826": 11.119499999999999
+        },
+        "high_dose": {
+          "n": 60,
+          "mean": 52.45,
+          "sd_ddof1": 8.45611803390834,
+          "variance_ddof1": 71.50593220338983,
+          "min": 34.0,
+          "q1": 47.0,
+          "median": 51.5,
+          "q3": 59.0,
+          "max": 68.0,
+          "iqr": 12.0,
+          "range": 34.0,
+          "p5": 38.95,
+          "p95": 67.0,
+          "skewness_adj": -0.17009592195120235,
+          "kurtosis_excess_adj": -0.5447714784152293,
+          "cv": 0.16122246013171285,
+          "sum": 3147.0,
+          "n_distinct": 25,
+          "n_zero": 0,
+          "mean_se": 1.0916801439630401,
+          "mean_ci": [
+            50.265553077579,
+            54.634446922421006
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 6.5,
+          "mad_scaled_1.4826": 9.636899999999999
+        },
+        "low_dose": {
+          "n": 60,
+          "mean": 51.416666666666664,
+          "sd_ddof1": 8.467868814518031,
+          "variance_ddof1": 71.704802259887,
+          "min": 26.0,
+          "q1": 46.0,
+          "median": 52.0,
+          "q3": 57.25,
+          "max": 73.0,
+          "iqr": 11.25,
+          "range": 47.0,
+          "p5": 37.95,
+          "p95": 64.0,
+          "skewness_adj": -0.3326481623697544,
+          "kurtosis_excess_adj": 0.5739030317163885,
+          "cv": 0.1646911276729601,
+          "sum": 3085.0,
+          "n_distinct": 29,
+          "n_zero": 0,
+          "mean_se": 1.0931971632165824,
+          "mean_ci": [
+            49.22918419573085,
+            53.60414913760248
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 6.0,
+          "mad_scaled_1.4826": 8.8956
+        }
+      },
+      "missing_info": {
+        "n_missing_value_total": 0,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {}
+      }
+    },
+    "biomarker_mg": {
+      "overall": {
+        "n": 178,
+        "mean": 12.953707865168541,
+        "sd_ddof1": 9.897206748790255,
+        "variance_ddof1": 97.95470142829937,
+        "min": 2.21,
+        "q1": 7.4725,
+        "median": 10.695,
+        "q3": 15.71,
+        "max": 96.4,
+        "iqr": 8.2375,
+        "range": 94.19000000000001,
+        "p5": 3.7239999999999998,
+        "p95": 25.5895,
+        "skewness_adj": 4.20413683195688,
+        "kurtosis_excess_adj": 29.661910494125326,
+        "cv": 0.764044306989741,
+        "sum": 2305.76,
+        "n_distinct": 174,
+        "n_zero": 0,
+        "mean_se": 0.7418270090761998,
+        "mean_ci": [
+          11.489744011770524,
+          14.417671718566558
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 3.76,
+        "mad_scaled_1.4826": 5.5745759999999995
+      },
+      "n_missing": 2,
+      "n_coercion_failed": 0,
+      "outliers_flagged": [
+        {
+          "index": 10,
+          "id": 10,
+          "value": 33.25,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 4.046103058510639
+        },
+        {
+          "index": 30,
+          "id": 30,
+          "value": 56.35,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 8.189972739361702
+        },
+        {
+          "index": 33,
+          "id": 33,
+          "value": 35.7,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 4.485604388297873
+        },
+        {
+          "index": 110,
+          "id": 110,
+          "value": 96.4,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 15.374474069148938
+        },
+        {
+          "index": 122,
+          "id": 122,
+          "value": 38.82,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 5.045295877659575
+        },
+        {
+          "index": 176,
+          "id": 176,
+          "value": 35.0,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 4.360032579787234
+        }
+      ],
+      "by_group": {
+        "control": {
+          "n": 58,
+          "mean": 15.211379310344828,
+          "sd_ddof1": 8.89303304056704,
+          "variance_ddof1": 79.08603666061705,
+          "min": 3.76,
+          "q1": 9.5625,
+          "median": 13.58,
+          "q3": 20.052500000000002,
+          "max": 56.35,
+          "iqr": 10.490000000000002,
+          "range": 52.59,
+          "p5": 4.9079999999999995,
+          "p95": 26.133999999999997,
+          "skewness_adj": 1.8660520080948437,
+          "kurtosis_excess_adj": 6.728158292075306,
+          "cv": 0.5846302862567592,
+          "sum": 882.26,
+          "n_distinct": 58,
+          "n_zero": 0,
+          "mean_se": 1.1677124458605104,
+          "mean_ci": [
+            12.873075471124626,
+            17.54968314956503
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.455,
+          "mad_scaled_1.4826": 8.087583
+        },
+        "high_dose": {
+          "n": 60,
+          "mean": 9.669666666666666,
+          "sd_ddof1": 4.861095282406298,
+          "variance_ddof1": 23.63024734463277,
+          "min": 2.21,
+          "q1": 6.0225,
+          "median": 9.445,
+          "q3": 12.754999999999999,
+          "max": 25.06,
+          "iqr": 6.732499999999999,
+          "range": 22.849999999999998,
+          "p5": 3.1955,
+          "p95": 18.089,
+          "skewness_adj": 0.8114099622269972,
+          "kurtosis_excess_adj": 0.7493391507519886,
+          "cv": 0.5027159104836049,
+          "sum": 580.18,
+          "n_distinct": 60,
+          "n_zero": 0,
+          "mean_se": 0.6275647024362344,
+          "mean_ci": [
+            8.41391259764029,
+            10.925420735693042
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 3.34,
+          "mad_scaled_1.4826": 4.951884
+        },
+        "low_dose": {
+          "n": 60,
+          "mean": 14.055333333333333,
+          "sd_ddof1": 13.289700672129612,
+          "variance_ddof1": 176.61614395480225,
+          "min": 3.36,
+          "q1": 7.705,
+          "median": 11.725,
+          "q3": 14.6825,
+          "max": 96.4,
+          "iqr": 6.977499999999999,
+          "range": 93.04,
+          "p5": 4.0375,
+          "p95": 35.035,
+          "skewness_adj": 4.376818498689383,
+          "kurtosis_excess_adj": 25.07700083567932,
+          "cv": 0.9455272498313532,
+          "sum": 843.32,
+          "n_distinct": 60,
+          "n_zero": 0,
+          "mean_se": 1.7156929793079834,
+          "mean_ci": [
+            10.622239611519213,
+            17.488427055147454
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 3.8949999999999996,
+          "mad_scaled_1.4826": 5.774726999999999
+        }
+      },
+      "missing_info": {
+        "n_missing_value_total": 2,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {
+          "control": 2
+        }
+      }
+    },
+    "score": {
+      "overall": {
+        "n": 179,
+        "mean": 53.886592178770954,
+        "sd_ddof1": 10.692118230458162,
+        "variance_ddof1": 114.32139225409578,
+        "min": 25.2,
+        "q1": 48.650000000000006,
+        "median": 54.1,
+        "q3": 58.4,
+        "max": 148.0,
+        "iqr": 9.749999999999993,
+        "range": 122.8,
+        "p5": 39.68,
+        "p95": 65.32,
+        "skewness_adj": 3.6575629541434145,
+        "kurtosis_excess_adj": 33.12756562685202,
+        "cv": 0.19841889787698258,
+        "sum": 9645.7,
+        "n_distinct": 138,
+        "n_zero": 0,
+        "mean_se": 0.799166438129716,
+        "mean_ci": [
+          52.30953240299631,
+          55.4636519545456
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 4.899999999999999,
+        "mad_scaled_1.4826": 7.264739999999997
+      },
+      "n_missing": 1,
+      "n_coercion_failed": 0,
+      "outliers_flagged": [
+        {
+          "index": 56,
+          "id": 56,
+          "value": 32.2,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": -3.014602040816327
+        },
+        {
+          "index": 64,
+          "id": 64,
+          "value": 25.2,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": -3.978173469387756
+        },
+        {
+          "index": 68,
+          "id": 68,
+          "value": 33.0,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": -2.904479591836736
+        },
+        {
+          "index": 114,
+          "id": 114,
+          "value": 76.8,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": 3.1247244897959185
+        },
+        {
+          "index": 130,
+          "id": 130,
+          "value": 33.1,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": -2.8907142857142865
+        },
+        {
+          "index": 175,
+          "id": 175,
+          "value": 148.0,
+          "rules": [
+            "iqr_1.5_fence",
+            "mad_robust_z>3.5"
+          ],
+          "robust_z": 12.925622448979597
+        },
+        {
+          "index": 178,
+          "id": 178,
+          "value": 74.9,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": 2.863183673469389
+        }
+      ],
+      "by_group": {
+        "control": {
+          "n": 59,
+          "mean": 53.34576271186441,
+          "sd_ddof1": 15.087907032865054,
+          "variance_ddof1": 227.64493863237874,
+          "min": 25.2,
+          "q1": 47.95,
+          "median": 52.3,
+          "q3": 57.05,
+          "max": 148.0,
+          "iqr": 9.099999999999994,
+          "range": 122.8,
+          "p5": 37.669999999999995,
+          "p95": 64.13,
+          "skewness_adj": 4.170362089400313,
+          "kurtosis_excess_adj": 26.92241311273617,
+          "cv": 0.2828323425491003,
+          "sum": 3147.4,
+          "n_distinct": 55,
+          "n_zero": 0,
+          "mean_se": 1.9642781855886149,
+          "mean_ci": [
+            49.41383272404708,
+            57.27769269968174
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 4.799999999999997,
+          "mad_scaled_1.4826": 7.116479999999996
+        },
+        "high_dose": {
+          "n": 60,
+          "mean": 55.55166666666666,
+          "sd_ddof1": 7.913097738509808,
+          "variance_ddof1": 62.61711581920903,
+          "min": 33.1,
+          "q1": 49.650000000000006,
+          "median": 55.65,
+          "q3": 59.875,
+          "max": 76.8,
+          "iqr": 10.224999999999994,
+          "range": 43.699999999999996,
+          "p5": 43.6,
+          "p95": 69.43999999999998,
+          "skewness_adj": 0.2836092556866049,
+          "kurtosis_excess_adj": 0.9666866438665487,
+          "cv": 0.14244573049431114,
+          "sum": 3333.1,
+          "n_distinct": 52,
+          "n_zero": 0,
+          "mean_se": 1.021576525272002,
+          "mean_ci": [
+            53.5074967612337,
+            57.59583657209962
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.549999999999997,
+          "mad_scaled_1.4826": 8.228429999999996
+        },
+        "low_dose": {
+          "n": 60,
+          "mean": 52.75333333333333,
+          "sd_ddof1": 7.353921279976445,
+          "variance_ddof1": 54.080158192090394,
+          "min": 33.0,
+          "q1": 48.325,
+          "median": 52.849999999999994,
+          "q3": 58.05,
+          "max": 65.7,
+          "iqr": 9.724999999999994,
+          "range": 32.7,
+          "p5": 40.07,
+          "p95": 65.205,
+          "skewness_adj": -0.44508416101982035,
+          "kurtosis_excess_adj": 0.08638233340245954,
+          "cv": 0.13940202097769075,
+          "sum": 3165.2,
+          "n_distinct": 57,
+          "n_zero": 0,
+          "mean_se": 0.9493871548889701,
+          "mean_ci": [
+            50.85361402438393,
+            54.65305264228273
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.150000000000006,
+          "mad_scaled_1.4826": 7.635390000000008
+        }
+      },
+      "missing_info": {
+        "n_missing_value_total": 1,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {
+          "control": 1
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "design": "independent_k_group",
+      "groups": [
+        "control",
+        "high_dose",
+        "low_dose"
+      ],
+      "n_per_group": {
+        "control": 59,
+        "high_dose": 60,
+        "low_dose": 60
+      },
+      "descriptives": {
+        "control": {
+          "n": 59,
+          "mean": 53.34576271186441,
+          "sd_ddof1": 15.087907032865054,
+          "variance_ddof1": 227.64493863237874,
+          "min": 25.2,
+          "q1": 47.95,
+          "median": 52.3,
+          "q3": 57.05,
+          "max": 148.0,
+          "iqr": 9.099999999999994,
+          "range": 122.8,
+          "p5": 37.669999999999995,
+          "p95": 64.13,
+          "skewness_adj": 4.170362089400313,
+          "kurtosis_excess_adj": 26.92241311273617,
+          "cv": 0.2828323425491003,
+          "sum": 3147.4,
+          "n_distinct": 55,
+          "n_zero": 0,
+          "mean_se": 1.9642781855886149,
+          "mean_ci": [
+            49.41383272404708,
+            57.27769269968174
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 4.799999999999997,
+          "mad_scaled_1.4826": 7.116479999999996
+        },
+        "high_dose": {
+          "n": 60,
+          "mean": 55.55166666666666,
+          "sd_ddof1": 7.913097738509808,
+          "variance_ddof1": 62.61711581920903,
+          "min": 33.1,
+          "q1": 49.650000000000006,
+          "median": 55.65,
+          "q3": 59.875,
+          "max": 76.8,
+          "iqr": 10.224999999999994,
+          "range": 43.699999999999996,
+          "p5": 43.6,
+          "p95": 69.43999999999998,
+          "skewness_adj": 0.2836092556866049,
+          "kurtosis_excess_adj": 0.9666866438665487,
+          "cv": 0.14244573049431114,
+          "sum": 3333.1,
+          "n_distinct": 52,
+          "n_zero": 0,
+          "mean_se": 1.021576525272002,
+          "mean_ci": [
+            53.5074967612337,
+            57.59583657209962
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.549999999999997,
+          "mad_scaled_1.4826": 8.228429999999996
+        },
+        "low_dose": {
+          "n": 60,
+          "mean": 52.75333333333333,
+          "sd_ddof1": 7.353921279976445,
+          "variance_ddof1": 54.080158192090394,
+          "min": 33.0,
+          "q1": 48.325,
+          "median": 52.849999999999994,
+          "q3": 58.05,
+          "max": 65.7,
+          "iqr": 9.724999999999994,
+          "range": 32.7,
+          "p5": 40.07,
+          "p95": 65.205,
+          "skewness_adj": -0.44508416101982035,
+          "kurtosis_excess_adj": 0.08638233340245954,
+          "cv": 0.13940202097769075,
+          "sum": 3165.2,
+          "n_distinct": 57,
+          "n_zero": 0,
+          "mean_se": 0.9493871548889701,
+          "mean_ci": [
+            50.85361402438393,
+            54.65305264228273
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.150000000000006,
+          "mad_scaled_1.4826": 7.635390000000008
+        }
+      },
+      "assumption_checks": {
+        "normality_by_group": {
+          "control": {
+            "n": 59,
+            "verdict": "non_normal",
+            "reasons": [
+              "Anderson-Darling p=1.822e-10 < 0.05",
+              "Jarque-Bera p=0 < 0.05",
+              "|skew|=4.170 or |excess kurtosis|=26.922 large"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 59,
+              "statistic": 4.157076898190972,
+              "statistic_adj": 4.212608089160774,
+              "p_value": 1.8218422119088825e-10,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 59,
+              "statistic": 1649.376435800751,
+              "df": 2,
+              "p_value": 0.0,
+              "skewness_moment": 4.0635781557898225,
+              "kurtosis_excess_moment": 24.59435133788904,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": 4.170362089400313,
+            "kurtosis_excess_adj": 26.92241311273617
+          },
+          "high_dose": {
+            "n": 60,
+            "verdict": "approximately_normal",
+            "reasons": [
+              "AD and JB do not reject; skew/kurtosis modest"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 60,
+              "statistic": 0.5062474966275801,
+              "statistic_adj": 0.5128919950208171,
+              "p_value": 0.19398292083991203,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 60,
+              "statistic": 2.3231275306173633,
+              "df": 2,
+              "p_value": 0.3129963451620621,
+              "skewness_moment": 0.2764692043316541,
+              "kurtosis_excess_moment": 0.7896265753328175,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": 0.2836092556866049,
+            "kurtosis_excess_adj": 0.9666866438665487
+          },
+          "low_dose": {
+            "n": 60,
+            "verdict": "approximately_normal",
+            "reasons": [
+              "AD and JB do not reject; skew/kurtosis modest"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 60,
+              "statistic": 0.33783934577873254,
+              "statistic_adj": 0.3422734871920784,
+              "p_value": 0.49235423833721786,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 60,
+              "statistic": 1.8834122828770792,
+              "df": 2,
+              "p_value": 0.389961937241286,
+              "skewness_moment": -0.43387887168868405,
+              "kurtosis_excess_moment": -0.019010837947059933,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": -0.44508416101982035,
+            "kurtosis_excess_adj": 0.08638233340245954
+          }
+        },
+        "variance_homogeneity_brown_forsythe": {
+          "test": "levene_median",
+          "statistic_F": 1.0680263355851072,
+          "df": [
+            2,
+            176
+          ],
+          "p_value": 0.3459029050225435,
+          "ss_between": 149.40457218382102,
+          "ss_within": 12310.185539548022,
+          "ss_total": 12459.590111731843,
+          "ms_between": 74.70228609191051,
+          "ms_within": 69.94423602015921,
+          "eta_squared": 0.011991130594508318,
+          "omega_squared": 0.000759493519821823,
+          "group_means": [
+            7.859322033898305,
+            5.908333333333333,
+            5.923333333333333
+          ],
+          "group_ns": [
+            59,
+            60,
+            60
+          ],
+          "grand_mean": 6.556424581005586
+        }
+      },
+      "primary": {
+        "test": "kruskal_wallis",
+        "statistic_H": 4.047057781931611,
+        "H_uncorrected": 4.046752937958331,
+        "tie_correction": 0.9999246751616345,
+        "df": 2,
+        "p_value": 0.1321881634210822,
+        "group_ns": [
+          59,
+          60,
+          60
+        ],
+        "group_rank_sums": [
+          4914.0,
+          6053.0,
+          5143.0
+        ],
+        "group_medians": [
+          52.3,
+          55.65,
+          52.849999999999994
+        ],
+        "effect_size": {
+          "epsilon_squared": 0.011631010124611424,
+          "note": "epsilon2 = (H-k+1)/(N-k), proportion-of-variance analogue"
+        }
+      },
+      "sensitivity": {
+        "test": "one_way_anova",
+        "statistic_F": 1.1418584137540626,
+        "df": [
+          2,
+          176
+        ],
+        "p_value": 0.3215784684829638,
+        "ss_between": 260.6622138844169,
+        "ss_within": 20088.545607344633,
+        "ss_total": 20349.20782122905,
+        "ms_between": 130.33110694220844,
+        "ms_within": 114.1394636780945,
+        "eta_squared": 0.012809452641811657,
+        "omega_squared": 0.0015825019278303675,
+        "group_means": [
+          53.34576271186441,
+          55.55166666666666,
+          52.75333333333333
+        ],
+        "group_ns": [
+          59,
+          60,
+          60
+        ],
+        "grand_mean": 53.886592178770954,
+        "effect_size": {
+          "eta_squared": 0.012809452641811657,
+          "omega_squared": 0.0015825019278303675,
+          "note": "eta2 = SS_between/SS_total (descriptive, biased up); omega2 is the less-biased population estimate"
+        }
+      },
+      "method_rationale": [
+        "normality not established for ['control'] -> Kruskal-Wallis primary; ANOVA as sensitivity"
+      ],
+      "pairwise_followups": {
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "high_dose"
+            ],
+            "n": [
+              59,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 1423.0,
+              "U_b": 2117.0,
+              "n_a": 59,
+              "n_b": 60,
+              "median_a": 52.3,
+              "median_b": 55.65,
+              "median_diff_a_minus_b": -3.3500000000000014,
+              "effect_size": {
+                "rank_biserial_r": -0.19604519774011298,
+                "prob_a_greater_than_b_CLES": 0.4019774011299435,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": -1.8417349313324756,
+              "p_value": 0.06551393200970401,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": -0.9963217669912012,
+              "df": 87.33769091165772,
+              "p_value": 0.32184624360732317,
+              "mean_a": 53.34576271186441,
+              "mean_b": 55.55166666666666,
+              "mean_diff_a_minus_b": -2.2059039548022525,
+              "se_diff": 2.2140477382762365,
+              "diff_ci": [
+                -6.6063236765134725,
+                2.1945157669089674
+              ],
+              "ci_level": 0.95,
+              "n_a": 59,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": -0.1835541628053169,
+                "hedges_g": -0.18237501400785233,
+                "hedges_J": 0.9935760171306209,
+                "pooled_sd": 12.017727743619202,
+                "d_se_approx": 0.18373840826973956,
+                "d_ci95_approx": [
+                  -0.5436748255902433,
+                  0.1765664999796095
+                ],
+                "g_ci95_approx": [
+                  -0.5401822678241389,
+                  0.17543223980843425
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "negligible (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": -3.3500000000000014,
+            "mean_diff": -2.2059039548022525,
+            "mann_whitney_p_holm_adjusted": 0.19654179602911204,
+            "welch_t_p_holm_adjusted": 0.6436924872146463
+          },
+          {
+            "pair": [
+              "control",
+              "low_dose"
+            ],
+            "n": [
+              59,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 1721.0,
+              "U_b": 1819.0,
+              "n_a": 59,
+              "n_b": 60,
+              "median_a": 52.3,
+              "median_b": 52.849999999999994,
+              "median_diff_a_minus_b": -0.5499999999999972,
+              "effect_size": {
+                "rank_biserial_r": -0.027683615819209084,
+                "prob_a_greater_than_b_CLES": 0.48615819209039546,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": -0.2577837708641693,
+              "p_value": 0.7965737902620809,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": 0.2715474114687018,
+              "df": 83.76931654159114,
+              "p_value": 0.7866381258094883,
+              "mean_a": 53.34576271186441,
+              "mean_b": 52.75333333333333,
+              "mean_diff_a_minus_b": 0.5924293785310795,
+              "se_diff": 2.181679344048404,
+              "diff_ci": [
+                -3.7462538180357265,
+                4.9311125750978855
+              ],
+              "ci_level": 0.95,
+              "n_a": 59,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": 0.050047830261136766,
+                "hedges_g": 0.04972632385688963,
+                "hedges_J": 0.9935760171306209,
+                "pooled_sd": 11.837263982073441,
+                "d_se_approx": 0.18337536208493901,
+                "d_ci95_approx": [
+                  -0.30936127507685685,
+                  0.4094569355991303
+                ],
+                "g_ci95_approx": [
+                  -0.30737394354531383,
+                  0.4068265912590931
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "negligible (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": -0.5499999999999972,
+            "mean_diff": 0.5924293785310795,
+            "mann_whitney_p_holm_adjusted": 0.7965737902620809,
+            "welch_t_p_holm_adjusted": 0.7866381258094883
+          },
+          {
+            "pair": [
+              "high_dose",
+              "low_dose"
+            ],
+            "n": [
+              60,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 2106.0,
+              "U_b": 1494.0,
+              "n_a": 60,
+              "n_b": 60,
+              "median_a": 55.65,
+              "median_b": 52.849999999999994,
+              "median_diff_a_minus_b": 2.8000000000000043,
+              "effect_size": {
+                "rank_biserial_r": 0.16999999999999993,
+                "prob_a_greater_than_b_CLES": 0.585,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": 1.6035454669465017,
+              "p_value": 0.10881427942084632,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": 2.006525647667262,
+              "df": 117.37187098274185,
+              "p_value": 0.0470989198919545,
+              "mean_a": 55.55166666666666,
+              "mean_b": 52.75333333333333,
+              "mean_diff_a_minus_b": 2.798333333333332,
+              "se_diff": 1.3946162794313677,
+              "diff_ci": [
+                0.03646030251061827,
+                5.560206364156046
+              ],
+              "ci_level": 0.95,
+              "n_a": 60,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": 0.3663397864800075,
+                "hedges_g": 0.3640064120438291,
+                "hedges_J": 0.9936305732484076,
+                "pooled_sd": 7.638627953084881,
+                "d_se_approx": 0.18412495188332745,
+                "d_ci95_approx": [
+                  0.005461512133995872,
+                  0.727218060826019
+                ],
+                "g_ci95_approx": [
+                  0.005426725432505497,
+                  0.7225860986551527
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "small (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": 2.8000000000000043,
+            "mean_diff": 2.798333333333332,
+            "mann_whitney_p_holm_adjusted": 0.21762855884169263,
+            "welch_t_p_holm_adjusted": 0.1412967596758635
+          }
+        ],
+        "correction": "holm within this value's pairwise family",
+        "note": "pairwise p-values are Holm-adjusted; unadjusted values remain visible inside each test object. Interpret pairwise claims in light of the omnibus result."
+      },
+      "status": "ok",
+      "value": "score",
+      "group_column": "arm",
+      "missing_info": {
+        "n_missing_value_total": 1,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {
+          "control": 1
+        }
+      },
+      "p_adjusted_across_comparisons_family": {
+        "holm": 0.2643763268421644,
+        "bh": 0.1982822451316233,
+        "bonferroni": 0.3965644902632466
+      }
+    },
+    {
+      "design": "independent_k_group",
+      "groups": [
+        "control",
+        "high_dose",
+        "low_dose"
+      ],
+      "n_per_group": {
+        "control": 58,
+        "high_dose": 60,
+        "low_dose": 60
+      },
+      "descriptives": {
+        "control": {
+          "n": 58,
+          "mean": 15.211379310344828,
+          "sd_ddof1": 8.89303304056704,
+          "variance_ddof1": 79.08603666061705,
+          "min": 3.76,
+          "q1": 9.5625,
+          "median": 13.58,
+          "q3": 20.052500000000002,
+          "max": 56.35,
+          "iqr": 10.490000000000002,
+          "range": 52.59,
+          "p5": 4.9079999999999995,
+          "p95": 26.133999999999997,
+          "skewness_adj": 1.8660520080948437,
+          "kurtosis_excess_adj": 6.728158292075306,
+          "cv": 0.5846302862567592,
+          "sum": 882.26,
+          "n_distinct": 58,
+          "n_zero": 0,
+          "mean_se": 1.1677124458605104,
+          "mean_ci": [
+            12.873075471124626,
+            17.54968314956503
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 5.455,
+          "mad_scaled_1.4826": 8.087583
+        },
+        "high_dose": {
+          "n": 60,
+          "mean": 9.669666666666666,
+          "sd_ddof1": 4.861095282406298,
+          "variance_ddof1": 23.63024734463277,
+          "min": 2.21,
+          "q1": 6.0225,
+          "median": 9.445,
+          "q3": 12.754999999999999,
+          "max": 25.06,
+          "iqr": 6.732499999999999,
+          "range": 22.849999999999998,
+          "p5": 3.1955,
+          "p95": 18.089,
+          "skewness_adj": 0.8114099622269972,
+          "kurtosis_excess_adj": 0.7493391507519886,
+          "cv": 0.5027159104836049,
+          "sum": 580.18,
+          "n_distinct": 60,
+          "n_zero": 0,
+          "mean_se": 0.6275647024362344,
+          "mean_ci": [
+            8.41391259764029,
+            10.925420735693042
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 3.34,
+          "mad_scaled_1.4826": 4.951884
+        },
+        "low_dose": {
+          "n": 60,
+          "mean": 14.055333333333333,
+          "sd_ddof1": 13.289700672129612,
+          "variance_ddof1": 176.61614395480225,
+          "min": 3.36,
+          "q1": 7.705,
+          "median": 11.725,
+          "q3": 14.6825,
+          "max": 96.4,
+          "iqr": 6.977499999999999,
+          "range": 93.04,
+          "p5": 4.0375,
+          "p95": 35.035,
+          "skewness_adj": 4.376818498689383,
+          "kurtosis_excess_adj": 25.07700083567932,
+          "cv": 0.9455272498313532,
+          "sum": 843.32,
+          "n_distinct": 60,
+          "n_zero": 0,
+          "mean_se": 1.7156929793079834,
+          "mean_ci": [
+            10.622239611519213,
+            17.488427055147454
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 3.8949999999999996,
+          "mad_scaled_1.4826": 5.774726999999999
+        }
+      },
+      "assumption_checks": {
+        "normality_by_group": {
+          "control": {
+            "n": 58,
+            "verdict": "non_normal",
+            "reasons": [
+              "Anderson-Darling p=0.004537 < 0.05",
+              "Jarque-Bera p=0 < 0.05",
+              "|skew|=1.866 or |excess kurtosis|=6.728 large"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 58,
+              "statistic": 1.1604355384653573,
+              "statistic_adj": 1.1762173238056637,
+              "p_value": 0.0045365347022460764,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 58,
+              "statistic": 120.68684372140768,
+              "df": 2,
+              "p_value": 0.0,
+              "skewness_moment": 1.8174411041204062,
+              "kurtosis_excess_moment": 6.0602817542646275,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": 1.8660520080948437,
+            "kurtosis_excess_adj": 6.728158292075306
+          },
+          "high_dose": {
+            "n": 60,
+            "verdict": "non_normal",
+            "reasons": [
+              "Jarque-Bera p=0.02834 < 0.05"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 60,
+              "statistic": 0.6136856253544991,
+              "statistic_adj": 0.621740249187277,
+              "p_value": 0.10554424298655186,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 60,
+              "statistic": 7.126700375788705,
+              "df": 2,
+              "p_value": 0.028343708725078298,
+              "skewness_moment": 0.7909821775759164,
+              "kurtosis_excess_moment": 0.5899736683484509,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": 0.8114099622269972,
+            "kurtosis_excess_adj": 0.7493391507519886
+          },
+          "low_dose": {
+            "n": 60,
+            "verdict": "non_normal",
+            "reasons": [
+              "Anderson-Darling p=1.281e-14 < 0.05",
+              "Jarque-Bera p=0 < 0.05",
+              "|skew|=4.377 or |excess kurtosis|=25.077 large"
+            ],
+            "anderson_darling": {
+              "test": "anderson_darling_normal",
+              "n": 60,
+              "statistic": 5.867849172108137,
+              "statistic_adj": 5.9448646924920565,
+              "p_value": 1.2814716115030643e-14,
+              "note": "H0: data from a normal distribution (mean/SD estimated)"
+            },
+            "jarque_bera": {
+              "test": "jarque_bera",
+              "n": 60,
+              "statistic": 1497.3157845677265,
+              "df": 2,
+              "p_value": 0.0,
+              "skewness_moment": 4.266629186368516,
+              "kurtosis_excess_moment": 22.937083846278366,
+              "note": "H0: skewness=0 and excess kurtosis=0"
+            },
+            "skewness_adj": 4.376818498689383,
+            "kurtosis_excess_adj": 25.07700083567932
+          }
+        },
+        "variance_homogeneity_brown_forsythe": {
+          "test": "levene_median",
+          "statistic_F": 2.693694190765702,
+          "df": [
+            2,
+            175
+          ],
+          "p_value": 0.0704351267354355,
+          "ss_between": 333.05191982435747,
+          "ss_within": 10818.615967816095,
+          "ss_total": 11151.667887640453,
+          "ms_between": 166.52595991217873,
+          "ms_within": 61.82066267323483,
+          "eta_squared": 0.029865659843895054,
+          "omega_squared": 0.018674883693712757,
+          "group_means": [
+            6.51448275862069,
+            3.720666666666667,
+            6.702
+          ],
+          "group_ns": [
+            58,
+            60,
+            60
+          ],
+          "grand_mean": 5.6359550561797755
+        }
+      },
+      "primary": {
+        "test": "kruskal_wallis",
+        "statistic_H": 15.22352041019414,
+        "H_uncorrected": 15.223455624362828,
+        "tie_correction": 0.9999957443594144,
+        "df": 2,
+        "p_value": 0.0004946004935021397,
+        "group_ns": [
+          58,
+          60,
+          60
+        ],
+        "group_rank_sums": [
+          6232.5,
+          4232.5,
+          5466.0
+        ],
+        "group_medians": [
+          13.58,
+          9.445,
+          11.725
+        ],
+        "effect_size": {
+          "epsilon_squared": 0.07556297377253794,
+          "note": "epsilon2 = (H-k+1)/(N-k), proportion-of-variance analogue"
+        }
+      },
+      "sensitivity": {
+        "test": "one_way_anova",
+        "statistic_F": 5.444028529968311,
+        "df": [
+          2,
+          175
+        ],
+        "p_value": 0.005085387494419282,
+        "ss_between": 1015.5409764871499,
+        "ss_within": 16322.44117632184,
+        "ss_total": 17337.98215280899,
+        "ms_between": 507.77048824357496,
+        "ms_within": 93.2710924361248,
+        "eta_squared": 0.05857319309344303,
+        "omega_squared": 0.04755818643395787,
+        "group_means": [
+          15.211379310344828,
+          9.669666666666666,
+          14.055333333333333
+        ],
+        "group_ns": [
+          58,
+          60,
+          60
+        ],
+        "grand_mean": 12.953707865168541,
+        "effect_size": {
+          "eta_squared": 0.05857319309344303,
+          "omega_squared": 0.04755818643395787,
+          "note": "eta2 = SS_between/SS_total (descriptive, biased up); omega2 is the less-biased population estimate"
+        }
+      },
+      "method_rationale": [
+        "normality not established for ['control', 'high_dose', 'low_dose'] -> Kruskal-Wallis primary; ANOVA as sensitivity"
+      ],
+      "pairwise_followups": {
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "high_dose"
+            ],
+            "n": [
+              58,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 2460.0,
+              "U_b": 1020.0,
+              "n_a": 58,
+              "n_b": 60,
+              "median_a": 13.58,
+              "median_b": 9.445,
+              "median_diff_a_minus_b": 4.135,
+              "effect_size": {
+                "rank_biserial_r": 0.4137931034482758,
+                "prob_a_greater_than_b_CLES": 0.7068965517241379,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": 3.8731106524533905,
+              "p_value": 0.0001074550106517913,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": 4.1803240649131626,
+              "df": 87.62016986943765,
+              "p_value": 6.874882057182123e-05,
+              "mean_a": 15.211379310344828,
+              "mean_b": 9.669666666666666,
+              "mean_diff_a_minus_b": 5.541712643678162,
+              "se_diff": 1.3256657994990346,
+              "diff_ci": [
+                2.907071254771113,
+                8.17635403258521
+              ],
+              "ci_level": 0.95,
+              "n_a": 58,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": 0.7769089626545845,
+                "hedges_g": 0.7718749952939716,
+                "hedges_J": 0.9935205183585313,
+                "pooled_sd": 7.133027047008106,
+                "d_se_approx": 0.19107515901313601,
+                "d_ci95_approx": [
+                  0.4024085326490728,
+                  1.1514093926600963
+                ],
+                "g_ci95_approx": [
+                  0.39980113394940275,
+                  1.1439488566385405
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "medium (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": 4.135,
+            "mean_diff": 5.541712643678162,
+            "mann_whitney_p_holm_adjusted": 0.0003223650319553739,
+            "welch_t_p_holm_adjusted": 0.00020624646171546368
+          },
+          {
+            "pair": [
+              "control",
+              "low_dose"
+            ],
+            "n": [
+              58,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 2061.5,
+              "U_b": 1418.5,
+              "n_a": 58,
+              "n_b": 60,
+              "median_a": 13.58,
+              "median_b": 11.725,
+              "median_diff_a_minus_b": 1.8550000000000004,
+              "effect_size": {
+                "rank_biserial_r": 0.1847701149425287,
+                "prob_a_greater_than_b_CLES": 0.5923850574712644,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": 1.727958650714827,
+              "p_value": 0.08399563791355869,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": 0.5570316455878978,
+              "df": 103.3630677657063,
+              "p_value": 0.5787099871835808,
+              "mean_a": 15.211379310344828,
+              "mean_b": 14.055333333333333,
+              "mean_diff_a_minus_b": 1.1560459770114946,
+              "se_diff": 2.0753685830387427,
+              "diff_ci": [
+                -2.9597862997971616,
+                5.271878253820151
+              ],
+              "ci_level": 0.95,
+              "n_a": 58,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": 0.10190595325137096,
+                "hedges_g": 0.10124565549812233,
+                "hedges_J": 0.9935205183585313,
+                "pooled_sd": 11.344243786816666,
+                "d_se_approx": 0.18426287783067657,
+                "d_ci95_approx": [
+                  -0.25924265098397814,
+                  0.4630545574867201
+                ],
+                "g_ci95_approx": [
+                  -0.2575628929862418,
+                  0.4600542039824864
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "negligible (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": 1.8550000000000004,
+            "mean_diff": 1.1560459770114946,
+            "mann_whitney_p_holm_adjusted": 0.08399563791355869,
+            "welch_t_p_holm_adjusted": 0.5787099871835808
+          },
+          {
+            "pair": [
+              "high_dose",
+              "low_dose"
+            ],
+            "n": [
+              60,
+              60
+            ],
+            "mann_whitney": {
+              "test": "mann_whitney_u",
+              "U_a": 1382.5,
+              "U_b": 2217.5,
+              "n_a": 60,
+              "n_b": 60,
+              "median_a": 9.445,
+              "median_b": 11.725,
+              "median_diff_a_minus_b": -2.2799999999999994,
+              "effect_size": {
+                "rank_biserial_r": -0.2319444444444444,
+                "prob_a_greater_than_b_CLES": 0.3840277777777778,
+                "note": "CLES includes 0.5 credit for ties via average ranks"
+              },
+              "statistic_z": -2.1886861841793586,
+              "p_value": 0.028619656836120333,
+              "p_method": "normal approximation, tie + continuity correction"
+            },
+            "welch_t": {
+              "test": "welch_t_unequal_variance",
+              "statistic_t": -2.4006502698412207,
+              "df": 74.51009159490695,
+              "p_value": 0.01886255672415163,
+              "mean_a": 9.669666666666666,
+              "mean_b": 14.055333333333333,
+              "mean_diff_a_minus_b": -4.385666666666667,
+              "se_diff": 1.8268661294661368,
+              "diff_ci": [
+                -8.025362869802267,
+                -0.7459704635310676
+              ],
+              "ci_level": 0.95,
+              "n_a": 60,
+              "n_b": 60,
+              "effect_size": {
+                "cohens_d": -0.43829676849096677,
+                "hedges_g": -0.43550506932860394,
+                "hedges_J": 0.9936305732484076,
+                "pooled_sd": 10.006157886507564,
+                "d_se_approx": 0.1847899715244343,
+                "d_ci95_approx": [
+                  -0.8004784573825579,
+                  -0.07611507959937575
+                ],
+                "g_ci95_approx": [
+                  -0.7953798684820319,
+                  -0.07563027017517593
+                ],
+                "direction": "group_a minus group_b",
+                "magnitude_label": "small (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+              }
+            },
+            "median_diff": -2.2799999999999994,
+            "mean_diff": -4.385666666666667,
+            "mann_whitney_p_holm_adjusted": 0.057239313672240666,
+            "welch_t_p_holm_adjusted": 0.03772511344830326
+          }
+        ],
+        "correction": "holm within this value's pairwise family",
+        "note": "pairwise p-values are Holm-adjusted; unadjusted values remain visible inside each test object. Interpret pairwise claims in light of the omnibus result."
+      },
+      "status": "ok",
+      "value": "biomarker_mg",
+      "group_column": "arm",
+      "missing_info": {
+        "n_missing_value_total": 2,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {
+          "control": 2
+        }
+      },
+      "p_adjusted_across_comparisons_family": {
+        "holm": 0.0014838014805064192,
+        "bh": 0.0014838014805064192,
+        "bonferroni": 0.0014838014805064192
+      }
+    },
+    {
+      "design": "independent_two_group",
+      "group_a": "F",
+      "group_b": "M",
+      "n_a": 83,
+      "n_b": 97,
+      "descriptives": {
+        "F": {
+          "n": 83,
+          "mean": 52.6144578313253,
+          "sd_ddof1": 8.78028740751497,
+          "variance_ddof1": 77.09344695856596,
+          "min": 34.0,
+          "q1": 45.5,
+          "median": 53.0,
+          "q3": 59.5,
+          "max": 73.0,
+          "iqr": 14.0,
+          "range": 39.0,
+          "p5": 39.0,
+          "p95": 64.89999999999999,
+          "skewness_adj": -0.02613032128788427,
+          "kurtosis_excess_adj": -0.8564814368720352,
+          "cv": 0.16687974692551924,
+          "sum": 4367.0,
+          "n_distinct": 32,
+          "n_zero": 0,
+          "mean_se": 0.9637617497826775,
+          "mean_ci": [
+            50.69722869782409,
+            54.53168696482652
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 7.0,
+          "mad_scaled_1.4826": 10.3782
+        },
+        "M": {
+          "n": 97,
+          "mean": 51.865979381443296,
+          "sd_ddof1": 8.760266436658027,
+          "variance_ddof1": 76.74226804123711,
+          "min": 26.0,
+          "q1": 47.0,
+          "median": 52.0,
+          "q3": 58.0,
+          "max": 74.0,
+          "iqr": 11.0,
+          "range": 48.0,
+          "p5": 36.8,
+          "p95": 65.39999999999998,
+          "skewness_adj": -0.18125227867971178,
+          "kurtosis_excess_adj": 0.3244026248711973,
+          "cv": 0.16890197661614562,
+          "sum": 5031.0,
+          "n_distinct": 33,
+          "n_zero": 0,
+          "mean_se": 0.8894702932009482,
+          "mean_ci": [
+            50.10039480387393,
+            53.63156395901266
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 6.0,
+          "mad_scaled_1.4826": 8.8956
+        }
+      },
+      "assumption_checks": {
+        "normality_F": {
+          "n": 83,
+          "verdict": "approximately_normal",
+          "reasons": [
+            "AD and JB do not reject; skew/kurtosis modest"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 83,
+            "statistic": 0.6206977637708917,
+            "statistic_adj": 0.62650920313266,
+            "p_value": 0.10272083765359082,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 83,
+            "statistic": 2.6700875320902555,
+            "df": 2,
+            "p_value": 0.2631466583154777,
+            "skewness_moment": -0.025655695720507,
+            "kurtosis_excess_moment": -0.8771776583813571,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": -0.02613032128788427,
+          "kurtosis_excess_adj": -0.8564814368720352
+        },
+        "normality_M": {
+          "n": 97,
+          "verdict": "approximately_normal",
+          "reasons": [
+            "AD and JB do not reject; skew/kurtosis modest"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 97,
+            "statistic": 0.4734803334524287,
+            "statistic_adj": 0.47725448851767815,
+            "p_value": 0.23721292938744568,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 97,
+            "statistic": 0.7607157976005546,
+            "df": 2,
+            "p_value": 0.6836166998276525,
+            "skewness_moment": -0.17843728095853087,
+            "kurtosis_excess_moment": 0.2466959438881582,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": -0.18125227867971178,
+          "kurtosis_excess_adj": 0.3244026248711973
+        },
+        "variance_homogeneity_brown_forsythe": {
+          "test": "levene_median",
+          "statistic_F": 0.6345232801914497,
+          "df": [
+            1,
+            178
+          ],
+          "p_value": 0.4267621337756382,
+          "ss_between": 16.493686774589776,
+          "ss_within": 4626.900757669855,
+          "ss_total": 4643.394444444445,
+          "ms_between": 16.493686774589776,
+          "ms_within": 25.99382448129132,
+          "eta_squared": 0.003552075312990807,
+          "omega_squared": 0.0,
+          "group_means": [
+            7.421686746987952,
+            6.814432989690721
+          ],
+          "group_ns": [
+            83,
+            97
+          ],
+          "grand_mean": 7.094444444444444
+        },
+        "variance_ratio_larger_over_smaller": 1.0045760820769611,
+        "note": "Welch t does not assume equal variances and is the default parametric choice; Student t is reported only inside sensitivity when variances look homogeneous"
+      },
+      "median_difference_bootstrap": {
+        "estimate_diff": 1.0,
+        "ci": [
+          -3.0,
+          4.0
+        ],
+        "ci_level": 0.95,
+        "n_boot": 2000,
+        "seed": 20261211,
+        "method": "two-sample percentile bootstrap"
+      },
+      "precision_context": {
+        "power_approx": 0.0880838430043418,
+        "alpha": 0.05,
+        "effect_d": 0.0853502314327793,
+        "n_a": 83,
+        "n_b": 97,
+        "min_detectable_d_at_80pct_power": 0.4189046454711296,
+        "note": "normal approximation; post-hoc power at the observed effect is reported only to contextualize precision — prefer the CI and MDE"
+      },
+      "primary": {
+        "test": "welch_t_unequal_variance",
+        "statistic_t": 0.5707104443657194,
+        "df": 173.60063969798549,
+        "p_value": 0.5689339270582612,
+        "mean_a": 52.6144578313253,
+        "mean_b": 51.865979381443296,
+        "mean_diff_a_minus_b": 0.7484784498820076,
+        "se_diff": 1.3114854603963968,
+        "diff_ci": [
+          -1.8400308774281413,
+          3.3369877771921566
+        ],
+        "ci_level": 0.95,
+        "n_a": 83,
+        "n_b": 97,
+        "effect_size": {
+          "cohens_d": 0.0853502314327793,
+          "hedges_g": 0.08499010387399121,
+          "hedges_J": 0.9957805907172996,
+          "pooled_sd": 8.769495258738687,
+          "d_se_approx": 0.1495925588233702,
+          "d_ci95_approx": [
+            -0.20784579621582527,
+            0.3785462590813839
+          ],
+          "g_ci95_approx": [
+            -0.20696880973390197,
+            0.37694901748188436
+          ],
+          "direction": "group_a minus group_b",
+          "magnitude_label": "negligible (Cohen conventions 0.2/0.5/0.8; judge against domain, not the label)"
+        }
+      },
+      "sensitivity": {
+        "test": "mann_whitney_u",
+        "U_a": 4216.0,
+        "U_b": 3835.0,
+        "n_a": 83,
+        "n_b": 97,
+        "median_a": 53.0,
+        "median_b": 52.0,
+        "median_diff_a_minus_b": 1.0,
+        "effect_size": {
+          "rank_biserial_r": 0.047323313874052975,
+          "prob_a_greater_than_b_CLES": 0.5236616569370265,
+          "note": "CLES includes 0.5 credit for ties via average ranks"
+        },
+        "statistic_z": 0.5456546461542275,
+        "p_value": 0.5853033533431073,
+        "p_method": "normal approximation, tie + continuity correction"
+      },
+      "method_rationale": [
+        "both groups approximately normal -> Welch t primary (robust to unequal variances); Mann-Whitney U as sensitivity"
+      ],
+      "sensitivity_concordance": {
+        "primary_significant_at_alpha": false,
+        "sensitivity_significant_at_alpha": false,
+        "agree": true,
+        "note": "disagreement => conclusion is method-sensitive; report both, examine skew/outliers, do not cherry-pick the smaller p"
+      },
+      "status": "ok",
+      "value": "age_years",
+      "group_column": "sex",
+      "missing_info": {
+        "n_missing_value_total": 0,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {}
+      },
+      "p_adjusted_across_comparisons_family": {
+        "holm": 0.5689339270582612,
+        "bh": 0.5689339270582612,
+        "bonferroni": 1.0
+      }
+    }
+  ],
+  "categorical": [
+    {
+      "row_column": "arm",
+      "col_column": "responder",
+      "row_levels": [
+        "control",
+        "high_dose",
+        "low_dose"
+      ],
+      "col_levels": [
+        "no",
+        "yes"
+      ],
+      "n_used": 180,
+      "n_excluded_missing": 0,
+      "row_proportions": {
+        "control": {
+          "no": 0.65,
+          "yes": 0.35
+        },
+        "high_dose": {
+          "no": 0.3,
+          "yes": 0.7
+        },
+        "low_dose": {
+          "no": 0.4666666666666667,
+          "yes": 0.5333333333333333
+        }
+      },
+      "primary": {
+        "test": "chi_square_independence",
+        "statistic_chi2": 14.756656346749226,
+        "df": 2,
+        "p_value": 0.0006246443105336619,
+        "n": 180,
+        "table": [
+          [
+            39,
+            21
+          ],
+          [
+            18,
+            42
+          ],
+          [
+            28,
+            32
+          ]
+        ],
+        "expected": [
+          [
+            28.333333333333332,
+            31.666666666666668
+          ],
+          [
+            28.333333333333332,
+            31.666666666666668
+          ],
+          [
+            28.333333333333332,
+            31.666666666666668
+          ]
+        ],
+        "min_expected": 28.333333333333332,
+        "cells_expected_below_5": 0,
+        "standardized_residuals": [
+          [
+            2.003917731472479,
+            -1.895516408829096
+          ],
+          [
+            -1.9412953023639634,
+            1.8362815210531862
+          ],
+          [
+            -0.06262242910851473,
+            0.059234887775909024
+          ]
+        ],
+        "effect_size": {
+          "cramers_v": 0.2863239845849572,
+          "note": "V in [0,1]; 0.1/0.3/0.5 small/medium/large for df*=1"
+        }
+      },
+      "method_rationale": [
+        "chi-square test of independence; Fisher exact added for 2x2 and preferred when any expected count <5"
+      ],
+      "status": "ok"
+    }
+  ],
+  "correlations": [
+    {
+      "x": "age_years",
+      "y": "score",
+      "n_pairs": 179,
+      "n_excluded_missing_either": 1,
+      "primary": {
+        "test": "spearman_rho",
+        "r_squared": 0.003462035785145484,
+        "n": 179,
+        "statistic_t": 0.7841614448104369,
+        "df": 177,
+        "p_value": 0.43399353918749595,
+        "r_ci_fisher_z": [
+          -0.08859781854201756,
+          0.20375294750554457
+        ],
+        "ci_level": 0.95,
+        "note": "rho = Pearson r on average ranks (tie-corrected); p via t approximation, adequate for n>=10",
+        "rho": 0.058839066827622986
+      },
+      "sensitivity": {
+        "test": "pearson_r",
+        "r": -0.008067381032482833,
+        "r_squared": 6.508263672326378e-05,
+        "n": 179,
+        "statistic_t": -0.107333016711983,
+        "df": 177,
+        "p_value": 0.9146463553823344,
+        "r_ci_fisher_z": [
+          -0.1545567808618269,
+          0.13876909992370529
+        ],
+        "ci_level": 0.95,
+        "note": "r measures linear association only; check scatter for curvature/outliers"
+      },
+      "assumption_checks": {
+        "normality_x": {
+          "n": 179,
+          "verdict": "approximately_normal",
+          "reasons": [
+            "AD and JB do not reject; skew/kurtosis modest"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 179,
+            "statistic": 0.4462406421079095,
+            "statistic_adj": 0.4481417016144083,
+            "p_value": 0.2788600878647636,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 179,
+            "statistic": 0.8096357992906398,
+            "df": 2,
+            "p_value": 0.6670982786316217,
+            "skewness_moment": -0.11691253488347775,
+            "kurtosis_excess_moment": -0.23212142797199853,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": -0.11790285652552056,
+          "kurtosis_excess_adj": -0.2044546273826025
+        },
+        "normality_y": {
+          "n": 179,
+          "verdict": "non_normal",
+          "reasons": [
+            "Anderson-Darling p=1.479e-11 < 0.05",
+            "Jarque-Bera p=0 < 0.05",
+            "|skew|=3.658 or |excess kurtosis|=33.128 large"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 179,
+            "statistic": 4.64570273328286,
+            "statistic_adj": 4.665494201186268,
+            "p_value": 1.4794831156461402e-11,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 179,
+            "statistic": 8114.045255501854,
+            "df": 2,
+            "p_value": 0.0,
+            "skewness_moment": 3.6268413596259954,
+            "kurtosis_excess_moment": 32.17609002520893,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": 3.6575629541434145,
+          "kurtosis_excess_adj": 33.12756562685202
+        }
+      },
+      "method_rationale": [
+        "normality x: approximately_normal, y: non_normal -> Spearman (rank, monotone) primary; Pearson sensitivity. Inspect scatter: Spearman does not capture non-monotone structure either"
+      ],
+      "status": "ok",
+      "interpretation_guardrail": "correlation is not causation; report r/rho with CI, not p alone"
+    },
+    {
+      "x": "biomarker_mg",
+      "y": "score",
+      "n_pairs": 177,
+      "n_excluded_missing_either": 3,
+      "primary": {
+        "test": "spearman_rho",
+        "r_squared": 0.0076610405184202,
+        "n": 177,
+        "statistic_t": -1.162339195208428,
+        "df": 175,
+        "p_value": 0.24668039494746252,
+        "r_ci_fisher_z": [
+          -0.232032359759585,
+          0.060757638006481214
+        ],
+        "ci_level": 0.95,
+        "note": "rho = Pearson r on average ranks (tie-corrected); p via t approximation, adequate for n>=10",
+        "rho": -0.08752737011027008
+      },
+      "sensitivity": {
+        "test": "pearson_r",
+        "r": -0.04541843178405147,
+        "r_squared": 0.0020628339457225368,
+        "n": 177,
+        "statistic_t": -0.6014500432266506,
+        "df": 175,
+        "p_value": 0.5483185981500025,
+        "r_ci_fisher_z": [
+          -0.1916352265581156,
+          0.10277066051829761
+        ],
+        "ci_level": 0.95,
+        "note": "r measures linear association only; check scatter for curvature/outliers"
+      },
+      "assumption_checks": {
+        "normality_x": {
+          "n": 177,
+          "verdict": "non_normal",
+          "reasons": [
+            "Anderson-Darling p=2.344e-22 < 0.05",
+            "Jarque-Bera p=0 < 0.05",
+            "|skew|=4.215 or |excess kurtosis|=29.684 large"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 177,
+            "statistic": 9.18836872667461,
+            "statistic_adj": 9.227962386801046,
+            "p_value": 2.344385147121708e-22,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 177,
+            "statistic": 6640.224806307026,
+            "df": 2,
+            "p_value": 0.0,
+            "skewness_moment": 4.179613702214872,
+            "kurtosis_excess_moment": 28.818271677236307,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": 4.215422047820713,
+          "kurtosis_excess_adj": 29.68390197387386
+        },
+        "normality_y": {
+          "n": 177,
+          "verdict": "non_normal",
+          "reasons": [
+            "Anderson-Darling p=2.77e-11 < 0.05",
+            "Jarque-Bera p=0 < 0.05",
+            "|skew|=3.638 or |excess kurtosis|=32.752 large"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 177,
+            "statistic": 4.532714088184292,
+            "statistic_adj": 4.5522460362804615,
+            "p_value": 2.7698970674437572e-11,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 177,
+            "statistic": 7841.91561712815,
+            "df": 2,
+            "p_value": 0.0,
+            "skewness_moment": 3.6075035409027145,
+            "kurtosis_excess_moment": 31.800224291071707,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": 3.6384104004286284,
+          "kurtosis_excess_adj": 32.75183666964514
+        }
+      },
+      "method_rationale": [
+        "normality x: non_normal, y: non_normal -> Spearman (rank, monotone) primary; Pearson sensitivity. Inspect scatter: Spearman does not capture non-monotone structure either"
+      ],
+      "status": "ok",
+      "interpretation_guardrail": "correlation is not causation; report r/rho with CI, not p alone"
+    }
+  ],
+  "regressions": [
+    {
+      "y": "score",
+      "x": [
+        "age_years",
+        "biomarker_mg"
+      ],
+      "n_used": 177,
+      "n_excluded_missing": 3,
+      "primary": {
+        "test": "ols_regression",
+        "n": 177,
+        "n_parameters": 3,
+        "df_residual": 174,
+        "coefficients": [
+          {
+            "term": "(intercept)",
+            "estimate": 54.788199250846766,
+            "se": 4.97120503889685,
+            "statistic_t": 11.021110338873632,
+            "p_value": 9.212502308049116e-22,
+            "ci": [
+              44.976574420303265,
+              64.59982408139027
+            ]
+          },
+          {
+            "term": "age_years",
+            "estimate": -0.005166123781242323,
+            "se": 0.09398016126276028,
+            "statistic_t": -0.05497036514757934,
+            "p_value": 0.9562251397576385,
+            "ci": [
+              -0.19065396357245767,
+              0.18032171600997304
+            ]
+          },
+          {
+            "term": "biomarker_mg",
+            "estimate": -0.04869584276419148,
+            "se": 0.08274037658022686,
+            "statistic_t": -0.5885378430321131,
+            "p_value": 0.5569345338924171,
+            "ci": [
+              -0.21199981574278798,
+              0.11460813021440502
+            ]
+          }
+        ],
+        "r_squared": 0.002080164148751784,
+        "adjusted_r_squared": -0.009390178792067161,
+        "residual_sd": 10.801511143321747,
+        "overall_F": 0.1813515218755326,
+        "overall_F_df": [
+          2,
+          174
+        ],
+        "overall_F_p": 0.834299548300959,
+        "vif": {
+          "age_years": 1.0151287672904163,
+          "biomarker_mg": 1.0151287672904163
+        },
+        "residual_normality": {
+          "n": 177,
+          "verdict": "non_normal",
+          "reasons": [
+            "Anderson-Darling p=2.57e-11 < 0.05",
+            "Jarque-Bera p=0 < 0.05",
+            "|skew|=3.692 or |excess kurtosis|=33.321 large"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 177,
+            "statistic": 4.5461576531161825,
+            "statistic_adj": 4.565747530966439,
+            "p_value": 2.5702930207259564e-11,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 177,
+            "statistic": 8115.111255679411,
+            "df": 2,
+            "p_value": 0.0,
+            "skewness_moment": 3.6602877227988184,
+            "kurtosis_excess_moment": 32.35372070893876,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": 3.69164680455447,
+          "kurtosis_excess_adj": 33.32129268865791
+        },
+        "heteroscedasticity_screen": {
+          "corr_abs_resid_vs_fitted_r": -0.03462875453447003,
+          "p_value": 0.647255147453514,
+          "note": "screen only: |r| large with small p suggests non-constant variance; consider log transform or robust SE (not implemented here)"
+        },
+        "note": "OLS assumes linearity, independent errors, constant variance, approximately normal residuals; coefficients are associations, not causal effects without a design that supports causality"
+      },
+      "residual_summary": {
+        "n": 177,
+        "mean": 1.826536411134721e-15,
+        "sd_ddof1": 10.739963570278192,
+        "variance_ddof1": 115.3468174909027,
+        "min": -28.057639287037954,
+        "q1": -5.06528403204603,
+        "median": 0.1845254567280321,
+        "q3": 4.513395733113484,
+        "max": 94.42441751357032,
+        "iqr": 9.578679765159514,
+        "range": 122.48205680060828,
+        "p5": -14.49639035016424,
+        "p95": 11.27883243995751,
+        "skewness_adj": 3.69164680455447,
+        "kurtosis_excess_adj": 33.32129268865791,
+        "cv": 5879961387468907.0,
+        "sum": 3.232969447708456e-13,
+        "n_distinct": 177,
+        "n_zero": 0,
+        "mean_se": 0.8072650958494684,
+        "mean_ci": [
+          -1.5931654266539534,
+          1.593165426653957
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 5.07789645183329,
+        "mad_scaled_1.4826": 7.528489279488035
+      },
+      "status": "ok",
+      "method_rationale": [
+        "OLS with intercept; coefficients reported with SE/CI/p, R2 and adjusted R2, VIF for collinearity, residual normality and a heteroscedasticity screen; associations, not causal effects"
+      ],
+      "_fitted": [
+        54.029998997760416,
+        53.85570853452304,
+        54.266913688616825,
+        53.76024286046403,
+        54.44044247616292,
+        53.43741124517864,
+        54.28660426688651,
+        54.052970342200396,
+        54.04564414354458,
+        54.310274810918145,
+        52.89009179475031,
+        54.013398766738206,
+        54.14094122092195,
+        54.26962319801867,
+        53.98570461246224,
+        53.106935069491406,
+        54.309766030249314,
+        54.3726273118975,
+        53.80008915318986,
+        53.99836553158093,
+        53.92070507818067,
+        54.31338698040682,
+        53.76528403204603,
+        54.05332935780484,
+        54.27559464197357,
+        54.083330361395824,
+        54.00277297029484,
+        53.228971215906704,
+        53.98458392116652,
+        51.71872271286631,
+        54.30428154472206,
+        54.29016274094439,
+        52.812115970227985,
+        54.12510266559102,
+        53.808835573270166,
+        53.70873437833994,
+        53.40440419268099,
+        53.30768988450307,
+        53.24946711435005,
+        53.40751636216966,
+        54.18419622264127,
+        53.62641658182727,
+        53.75666555478892,
+        53.796258952492295,
+        53.9726846777391,
+        53.25520449489974,
+        53.977345011475464,
+        53.697596810603805,
+        54.17475359359326,
+        53.97410190853965,
+        54.24648325689706,
+        53.90772878793991,
+        54.27771107236576,
+        54.166515954181776,
+        53.7179617756,
+        53.58817793882481,
+        54.00190218339762,
+        54.23240510697782,
+        54.11915304387732,
+        53.22175113783289,
+        54.2759754798192,
+        53.782265100913875,
+        54.04339977032919,
+        53.257639287037954,
+        54.010773555677176,
+        53.89578889065406,
+        54.32865128834534,
+        53.69469688227914,
+        53.78166903128028,
+        54.247413529269956,
+        54.16729945211424,
+        54.15847172431706,
+        53.907878553004295,
+        54.068256472380114,
+        53.94221853796167,
+        54.10090450927331,
+        53.78836149706802,
+        53.87563317619792,
+        54.03499353423608,
+        53.92502821855377,
+        53.34355621146694,
+        53.24862114031796,
+        54.06258156793004,
+        53.81510056610594,
+        53.69062962755243,
+        54.30729058425267,
+        54.05783992647682,
+        54.37406636493924,
+        54.33792532071173,
+        53.95242284270096,
+        54.14032631967112,
+        54.28143814310527,
+        54.235345689160916,
+        54.127515635488045,
+        53.30019508916562,
+        54.14547062121117,
+        54.01547454327197,
+        53.793949112553335,
+        53.82837339585152,
+        54.2202936223864,
+        54.09654071504178,
+        54.02760485948064,
+        53.60744403476648,
+        54.02034412754839,
+        53.78171267576266,
+        53.815056921623565,
+        53.922846321438,
+        53.8939471775255,
+        53.6512732838782,
+        49.794284829066655,
+        54.17053956442611,
+        54.002220545143636,
+        54.242459646652726,
+        53.438257219210726,
+        53.91846070496528,
+        53.84615978489302,
+        54.29085894991209,
+        53.959705396874405,
+        54.352153235695354,
+        53.757704938367766,
+        54.03307051339065,
+        52.58269308408507,
+        54.19200638910078,
+        54.25514238801261,
+        54.20278494123248,
+        53.638400123595495,
+        54.1258643412823,
+        54.17790641694036,
+        53.97719524641108,
+        53.766364069483316,
+        53.64727149587506,
+        53.916219322373834,
+        53.985791901427,
+        54.2934216848735,
+        54.06063373421947,
+        54.36932472348601,
+        53.953674467443825,
+        53.85795290773843,
+        53.86673998167718,
+        54.479611391538285,
+        53.929685561666176,
+        54.111171290112225,
+        54.14149065544922,
+        54.243436554131954,
+        54.27637813990603,
+        53.96061683763006,
+        53.775550812884944,
+        54.204498711537845,
+        53.97990475581292,
+        53.562815446729,
+        53.699860015436435,
+        54.037578091438675,
+        54.06108003878868,
+        53.76761270360223,
+        54.29854416417236,
+        54.014881464262324,
+        54.46360423952572,
+        54.00126845052954,
+        53.947450128466485,
+        54.16848561013354,
+        53.684533231398284,
+        54.36297244168548,
+        53.98881678195091,
+        53.49019317428678,
+        53.55258632912457,
+        53.968174109067135,
+        54.158237660911865,
+        54.01221260871891,
+        53.378342500993526,
+        53.75895357248668,
+        54.084138672193426,
+        53.468089626120076,
+        54.175156253680086,
+        53.57558248642969,
+        53.42202198504086,
+        52.779043451006764,
+        54.22389275030271
+      ],
+      "_residuals": [
+        0.27000100223958157,
+        7.744291465476962,
+        -4.566913688616822,
+        -5.260242860464032,
+        -2.34044247616292,
+        4.062588754821363,
+        4.513395733113484,
+        -2.6529703422003976,
+        -3.3456441435445754,
+        1.5897251890818538,
+        11.209908205249683,
+        -1.5133987667382058,
+        -0.6409412209219525,
+        6.730376801981329,
+        -2.28570461246224,
+        10.893064930508594,
+        -1.5097660302493168,
+        -6.872627311897503,
+        1.7999108468101426,
+        2.301634468419067,
+        0.07929492181933284,
+        13.586613019593187,
+        -5.06528403204603,
+        -4.353329357804839,
+        -9.175594641973568,
+        1.9166696386041764,
+        -16.40277297029484,
+        2.2710287840932963,
+        10.415416078833488,
+        2.7812772871336904,
+        -4.9042815447220605,
+        1.0098372590556082,
+        9.987884029772012,
+        -7.125102665591022,
+        -2.8088355732701658,
+        -5.408734378339943,
+        -2.304404192680991,
+        8.392310115496933,
+        -1.049467114350044,
+        -2.3075163621696575,
+        5.315803777358731,
+        -13.626416581827272,
+        7.743334445211083,
+        4.703741047507705,
+        -4.472684677739103,
+        2.144795505100255,
+        -7.877345011475462,
+        -1.9975968106038025,
+        3.025246406406744,
+        8.725898091460351,
+        -5.846483256897059,
+        5.692271212060092,
+        -3.2777110723657614,
+        4.733484045818223,
+        -10.117961775600001,
+        -21.38817793882481,
+        -1.7019021833976211,
+        -7.132405106977821,
+        -4.6191530438773185,
+        4.178248862167109,
+        1.6240245201807966,
+        4.217734899086125,
+        9.85660022967081,
+        -28.057639287037954,
+        2.7892264443228214,
+        -15.295788890654059,
+        1.6713487116546588,
+        -20.69469688227914,
+        18.318330968719714,
+        2.3525864707300457,
+        1.2327005478857558,
+        2.5415282756829427,
+        4.292121446995708,
+        -2.8682564723801107,
+        5.857781462038325,
+        7.799095490726685,
+        -13.188361497068016,
+        -5.075633176197925,
+        7.565006465763922,
+        2.8749717814462272,
+        -10.84355621146694,
+        -7.448621140317961,
+        3.9374184320699612,
+        5.5848994338940585,
+        2.50937037244757,
+        -6.107290584252667,
+        -6.257839926476819,
+        5.425933635060758,
+        1.662074679288267,
+        1.9475771572990368,
+        -6.5403263196711166,
+        -2.881438143105271,
+        1.7646543108390844,
+        -3.627515635488045,
+        -4.900195089165621,
+        11.554529378788835,
+        0.1845254567280321,
+        9.106050887446663,
+        5.971626604148476,
+        -1.0202936223863972,
+        -14.296540715041786,
+        -2.4276048594806383,
+        -12.60744403476648,
+        3.279655872451606,
+        4.91828732423734,
+        -8.415056921623567,
+        13.577153678561999,
+        -0.39394717752549724,
+        9.748726716121801,
+        0.005715170933342506,
+        -4.37053956442611,
+        8.79777945485636,
+        22.55754035334727,
+        -6.138257219210729,
+        0.3815392950347203,
+        4.453840215106979,
+        -1.3908589499120936,
+        5.6402946031255965,
+        14.947846764304643,
+        -10.257704938367766,
+        -11.833070513390645,
+        -12.38269308408507,
+        -16.392006389100786,
+        -10.655142388012607,
+        1.8972150587675216,
+        -6.838400123595498,
+        8.4741356587177,
+        -3.777906416940361,
+        -20.877195246411077,
+        3.333635930516685,
+        2.7527285041249385,
+        -7.616219322373837,
+        -3.085791901427001,
+        0.9065783151265023,
+        11.13936626578053,
+        10.930675276513988,
+        3.0463255325561747,
+        -0.9579529077384308,
+        0.8332600183228251,
+        2.920388608461714,
+        -6.529685561666177,
+        -3.8111712901122274,
+        -5.041490655449216,
+        1.0565634458680435,
+        -8.676378139906028,
+        0.7393831623699398,
+        11.724449187115056,
+        -5.004498711537842,
+        -9.779904755812915,
+        2.2371845532709997,
+        -2.099860015436434,
+        5.262421908561322,
+        2.438919961211319,
+        -5.967612703602235,
+        -5.898544164172364,
+        -11.014881464262324,
+        -1.163604239525725,
+        -10.601268450529538,
+        7.7525498715335175,
+        5.931514389866464,
+        2.3154667686017163,
+        -18.662972441685476,
+        7.411183218049089,
+        -1.2901931742867774,
+        0.5474136708754287,
+        -17.468174109067135,
+        5.241762339088133,
+        10.387787391281094,
+        -2.978342500993527,
+        -5.3589535724866835,
+        6.815861327806573,
+        -1.8680896261200743,
+        2.824843746319914,
+        94.42441751357032,
+        -1.9220219850408569,
+        -4.179043451006763,
+        20.676107249697296
+      ],
+      "_y_used": [
+        54.3,
+        61.6,
+        49.7,
+        48.5,
+        52.1,
+        57.5,
+        58.8,
+        51.4,
+        50.7,
+        55.9,
+        64.1,
+        52.5,
+        53.5,
+        61.0,
+        51.7,
+        64.0,
+        52.8,
+        47.5,
+        55.6,
+        56.3,
+        54.0,
+        67.9,
+        48.7,
+        49.7,
+        45.1,
+        56.0,
+        37.6,
+        55.5,
+        64.4,
+        54.5,
+        49.4,
+        55.3,
+        62.8,
+        47.0,
+        51.0,
+        48.3,
+        51.1,
+        61.7,
+        52.2,
+        51.1,
+        59.5,
+        40.0,
+        61.5,
+        58.5,
+        49.5,
+        55.4,
+        46.1,
+        51.7,
+        57.2,
+        62.7,
+        48.4,
+        59.6,
+        51.0,
+        58.9,
+        43.6,
+        32.2,
+        52.3,
+        47.1,
+        49.5,
+        57.4,
+        55.9,
+        58.0,
+        63.9,
+        25.2,
+        56.8,
+        38.6,
+        56.0,
+        33.0,
+        72.1,
+        56.6,
+        55.4,
+        56.7,
+        58.2,
+        51.2,
+        59.8,
+        61.9,
+        40.6,
+        48.8,
+        61.6,
+        56.8,
+        42.5,
+        45.8,
+        58.0,
+        59.4,
+        56.2,
+        48.2,
+        47.8,
+        59.8,
+        56.0,
+        55.9,
+        47.6,
+        51.4,
+        56.0,
+        50.5,
+        48.4,
+        65.7,
+        54.2,
+        62.9,
+        59.8,
+        53.2,
+        39.8,
+        51.6,
+        41.0,
+        57.3,
+        58.7,
+        45.4,
+        67.5,
+        53.5,
+        63.4,
+        49.8,
+        49.8,
+        62.8,
+        76.8,
+        47.3,
+        54.3,
+        58.3,
+        52.9,
+        59.6,
+        69.3,
+        43.5,
+        42.2,
+        40.2,
+        37.8,
+        43.6,
+        56.1,
+        46.8,
+        62.6,
+        50.4,
+        33.1,
+        57.1,
+        56.4,
+        46.3,
+        50.9,
+        55.2,
+        65.2,
+        65.3,
+        57.0,
+        52.9,
+        54.7,
+        57.4,
+        47.4,
+        50.3,
+        49.1,
+        55.3,
+        45.6,
+        54.7,
+        65.5,
+        49.2,
+        44.2,
+        55.8,
+        51.6,
+        59.3,
+        56.5,
+        47.8,
+        48.4,
+        43.0,
+        53.3,
+        43.4,
+        61.7,
+        60.1,
+        56.0,
+        35.7,
+        61.4,
+        52.2,
+        54.1,
+        36.5,
+        59.4,
+        64.4,
+        50.4,
+        48.4,
+        60.9,
+        51.6,
+        57.0,
+        148.0,
+        51.5,
+        48.6,
+        74.9
+      ]
+    }
+  ],
+  "proportions": [
+    {
+      "column": "responder",
+      "success_value": "yes",
+      "by_group": {
+        "control": {
+          "k": 21,
+          "n": 60,
+          "proportion": 0.35,
+          "wilson_ci": [
+            0.24167774406030074,
+            0.476373811582281
+          ],
+          "ci_level": 0.95,
+          "method": "Wilson score interval"
+        },
+        "high_dose": {
+          "k": 42,
+          "n": 60,
+          "proportion": 0.7,
+          "wilson_ci": [
+            0.5749129205310284,
+            0.8010183386121958
+          ],
+          "ci_level": 0.95,
+          "method": "Wilson score interval"
+        },
+        "low_dose": {
+          "k": 32,
+          "n": 60,
+          "proportion": 0.5333333333333333,
+          "wilson_ci": [
+            0.4089342702717372,
+            0.6537209395854668
+          ],
+          "ci_level": 0.95,
+          "method": "Wilson score interval"
+        }
+      },
+      "status": "ok"
+    }
+  ],
+  "limitations": [],
+  "multiplicity": {
+    "family": "primary test of each planned comparison",
+    "family_size": 3,
+    "headline_method": "holm",
+    "note": "raw p, Holm (FWER), BH (FDR) and Bonferroni are all reported; headline claims use the headline method. Choosing the correction after seeing p-values would invalidate it — it is fixed in the plan."
+  },
+  "source": {
+    "source_path": "/tmp/stat-example-work/cleaned.csv",
+    "format": "csv",
+    "size_bytes": 6525,
+    "sha256": "365de4f666c699a1808b7c1455889ed92a800953bfe5c59eda4f0b7f522f7251",
+    "header_row": "present",
+    "delimiter": ",",
+    "n_rows_raw": 180,
+    "n_columns": 7,
+    "ragged_rows_padded_or_truncated": 0
+  },
+  "plan_used": {
+    "alpha": 0.05,
+    "categorical": [
+      {
+        "col": "responder",
+        "row": "arm"
+      }
+    ],
+    "comparisons": [
+      {
+        "group": "arm",
+        "value": "score"
+      },
+      {
+        "group": "arm",
+        "value": "biomarker_mg"
+      },
+      {
+        "group": "sex",
+        "value": "age_years"
+      }
+    ],
+    "correction": "holm",
+    "correlations": [
+      {
+        "method": "auto",
+        "x": "age_years",
+        "y": "score"
+      },
+      {
+        "method": "auto",
+        "x": "biomarker_mg",
+        "y": "score"
+      }
+    ],
+    "descriptives": {
+      "by_group": "arm",
+      "columns": [
+        "age_years",
+        "biomarker_mg",
+        "score"
+      ]
+    },
+    "proportions": [
+      {
+        "by_group": "arm",
+        "column": "responder",
+        "success": "yes"
+      }
+    ],
+    "regressions": [
+      {
+        "x": [
+          "age_years",
+          "biomarker_mg"
+        ],
+        "y": "score"
+      }
+    ],
+    "seed": 20261211
+  },
+  "tool": {
+    "name": "analyze.py",
+    "version": "1.0.0",
+    "statlib_version": "1.0.0",
+    "dependencies": "python3 standard library only"
+  }
+}

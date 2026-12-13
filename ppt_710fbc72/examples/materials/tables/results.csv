@@ -1,4 +1,0 @@
-method,evidence_hit,delta_pp
-BM25,68.1,0.0
-RAG-window,71.4,3.3
-Ours,74.9,6.8

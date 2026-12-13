@@ -1,0 +1,1 @@
+{"alpha":0.05,"comparisons":[{"group":"timepoint","paired_id":"subject_id","value":"sbp_mmhg"}],"correction":"holm","descriptives":{"by_group":"timepoint","columns":["sbp_mmhg"]},"seed":20261211}
