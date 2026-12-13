@@ -1,0 +1,16 @@
+sample_id,date,site,metric,value,unit,note
+S01,2024-03-05,A,pH,7.2,,baseline
+S01,2024-03-05,A,DOC,5.4,mg/L,
+S01,2024-03-05,A,NO3-N,3.1,mg/L,
+S01,2024-03-05,A,NH4-N,120,µg/L,
+S02,2024/03/06,A,pH,16.2,,sensor spike
+S02,2024/03/06,A,DOC,ND,mg/L,
+S02,2024/03/06,A,NH4-N,<0.01,mg/L,
+S02,2024/03/06,A,NO3-N,-999,mg/L,
+S03,05.03.2024,B,pH,7.0,,
+S03,05.03.2024,B,DOC,5400,Âµg/L,
+S03,05.03.2024,B,NH4-N,0.11,mg l-1,
+S04,2024-03-07,B,TSS,"1,234",µg/L,coarse filter
+S05,2024-03-08,B,DOC,7.1,mg/L,
+S05,2024-03-08,B,DOC,7.3,mg/L,re-analysis
+S12 , 2024-03-14 ,A, pH , 7.1 , ,spaced header values

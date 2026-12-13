@@ -1,0 +1,912 @@
+{
+  "descriptive": {
+    "temperature_c": {
+      "n": 58,
+      "mean": 24.906896551724138,
+      "sd": 1.5924010414559535,
+      "median": 24.65,
+      "min": 21.9,
+      "max": 28.7,
+      "q1": 23.725,
+      "q3": 26.225,
+      "iqr": 2.5,
+      "skewness": 0.1563649615131858,
+      "kurtosis_excess": -0.7637797553572483,
+      "se": 0.20909250043568842,
+      "ci95_mean": [
+        24.49707525087019,
+        25.316717852578087
+      ]
+    },
+    "ph": {
+      "n": 57,
+      "mean": 6.9456140350877185,
+      "sd": 0.28932814751136104,
+      "median": 6.96,
+      "min": 6.29,
+      "max": 7.75,
+      "q1": 6.73,
+      "q3": 7.14,
+      "iqr": 0.40999999999999925,
+      "skewness": 0.2243764150751087,
+      "kurtosis_excess": 0.19522246864920056,
+      "se": 0.038322449318848574,
+      "ci95_mean": [
+        6.870502034422775,
+        7.020726035752662
+      ]
+    },
+    "yield_mg": {
+      "n": 58,
+      "mean": 56.22034482758621,
+      "sd": 14.746239480843116,
+      "median": 54.355000000000004,
+      "min": 34.07,
+      "max": 148.0,
+      "q1": 48.295,
+      "q3": 61.9525,
+      "iqr": 13.657499999999999,
+      "skewness": 4.1307083891888405,
+      "kurtosis_excess": 24.04542414978085,
+      "se": 1.9362761043247165,
+      "ci95_mean": [
+        52.42524366310977,
+        60.01544599206265
+      ]
+    }
+  },
+  "categorical_counts": {
+    "treatment": {
+      "control": 20,
+      "low_dose": 19,
+      "high_dose": 19
+    }
+  },
+  "group_comparisons": [
+    {
+      "value_column": "yield_mg",
+      "group_column": "treatment",
+      "groups": {
+        "control": {
+          "n": 20,
+          "mean": 48.037,
+          "sd": 5.303492493779826,
+          "median": 48.46,
+          "min": 34.07,
+          "max": 56.28,
+          "q1": 46.1225,
+          "q3": 51.435,
+          "iqr": 5.3125,
+          "skewness": -0.8381521276062436,
+          "kurtosis_excess": 0.7192187952548648,
+          "se": 1.1858969734251572,
+          "ci95_mean": [
+            45.71264193208669,
+            50.36135806791331
+          ]
+        },
+        "high_dose": {
+          "n": 19,
+          "mean": 67.42894736842106,
+          "sd": 19.82781713058053,
+          "median": 63.29,
+          "min": 57.57,
+          "max": 148.0,
+          "q1": 60.045,
+          "q3": 66.92500000000001,
+          "iqr": 6.88000000000001,
+          "skewness": 3.796303946186593,
+          "kurtosis_excess": 13.00362838227047,
+          "se": 4.548813218063429,
+          "ci95_mean": [
+            58.513273461016745,
+            76.34462127582539
+          ]
+        },
+        "low_dose": {
+          "n": 19,
+          "mean": 53.62578947368421,
+          "sd": 7.186006707320891,
+          "median": 53.55,
+          "min": 40.19,
+          "max": 64.79,
+          "q1": 49.364999999999995,
+          "q3": 58.955,
+          "iqr": 9.590000000000003,
+          "skewness": -0.1160037468239386,
+          "kurtosis_excess": -0.8327429734714156,
+          "se": 1.648583002358801,
+          "ci95_mean": [
+            50.39456678906096,
+            56.857012158307455
+          ]
+        }
+      },
+      "assumptions": {
+        "notes": [
+          "group 'high_dose' skewness=3.80 (|skew|>1): distribution clearly non-normal",
+          "largest/smallest group SD ratio = 3.74 (>2): variances unequal, Welch/ANOVA results need caution"
+        ],
+        "recommended_family": "rank"
+      },
+      "tests": [
+        {
+          "test": "one_way_anova",
+          "statistic": 12.410598305537064,
+          "df": [
+            2,
+            55
+          ],
+          "p_value": 3.562234654019836e-05,
+          "eta_squared": 0.3109599663359409,
+          "n": 58,
+          "k": 3,
+          "effect_name": "eta_squared",
+          "effect_value": 0.3109599663359409
+        },
+        {
+          "test": "kruskal_wallis",
+          "statistic": 33.628616690762556,
+          "df": 2,
+          "p_value": 4.984695900489555e-08,
+          "n": 58,
+          "k": 3
+        }
+      ],
+      "interpretation": "Mean yield_mg ranges from 48 (control) to 67.4 (high_dose) across treatment groups; the primary test (kruskal_wallis) rejects equal group distributions at the 5% level (p < 0.001); check the effect size before calling the difference practically important. Both parametric and rank tests are reported so the conclusion does not hinge on one set of assumptions."
+    },
+    {
+      "value_column": "temperature_c",
+      "group_column": "treatment",
+      "groups": {
+        "control": {
+          "n": 20,
+          "mean": 24.855,
+          "sd": 1.4247714498159085,
+          "median": 24.700000000000003,
+          "min": 22.6,
+          "max": 27.4,
+          "q1": 23.875,
+          "q3": 26.0,
+          "iqr": 2.125,
+          "skewness": 0.12262036991914717,
+          "kurtosis_excess": -1.0338940149854898,
+          "se": 0.31858858141893015,
+          "ci95_mean": [
+            24.230566380418896,
+            25.479433619581105
+          ]
+        },
+        "high_dose": {
+          "n": 19,
+          "mean": 25.294736842105266,
+          "sd": 1.6843969195104045,
+          "median": 24.9,
+          "min": 22.2,
+          "max": 28.7,
+          "q1": 24.2,
+          "q3": 26.549999999999997,
+          "iqr": 2.349999999999998,
+          "skewness": 0.2375741957255125,
+          "kurtosis_excess": -0.6456458621900496,
+          "se": 0.38642715541879297,
+          "ci95_mean": [
+            24.53733961748443,
+            26.0521340667261
+          ]
+        },
+        "low_dose": {
+          "n": 19,
+          "mean": 24.573684210526313,
+          "sd": 1.6646127695396968,
+          "median": 24.6,
+          "min": 21.9,
+          "max": 27.1,
+          "q1": 23.0,
+          "q3": 25.9,
+          "iqr": 2.8999999999999986,
+          "skewness": 0.0650775001410917,
+          "kurtosis_excess": -1.2207861193909544,
+          "se": 0.3818883601342578,
+          "ci95_mean": [
+            23.82518302466317,
+            25.322185396389457
+          ]
+        }
+      },
+      "assumptions": {
+        "notes": [],
+        "recommended_family": "parametric"
+      },
+      "tests": [
+        {
+          "test": "one_way_anova",
+          "statistic": 0.9897745494954052,
+          "df": [
+            2,
+            55
+          ],
+          "p_value": 0.3781823325767224,
+          "eta_squared": 0.0347413963482184,
+          "n": 58,
+          "k": 3,
+          "effect_name": "eta_squared",
+          "effect_value": 0.0347413963482184
+        },
+        {
+          "test": "kruskal_wallis",
+          "statistic": 1.5079894367281452,
+          "df": 2,
+          "p_value": 0.4704833453441086,
+          "n": 58,
+          "k": 3
+        }
+      ],
+      "interpretation": "Mean temperature_c ranges from 24.6 (low_dose) to 25.3 (high_dose) across treatment groups; the primary test (one_way_anova) does not reject equal group distributions at the 5% level (p = 0.378); absence of evidence is not evidence of no difference, especially with small groups. Both parametric and rank tests are reported so the conclusion does not hinge on one set of assumptions."
+    },
+    {
+      "value_column": "ph",
+      "group_column": "treatment",
+      "groups": {
+        "control": {
+          "n": 20,
+          "mean": 7.016,
+          "sd": 0.3260513359644621,
+          "median": 6.995,
+          "min": 6.54,
+          "max": 7.75,
+          "q1": 6.7275,
+          "q3": 7.165,
+          "iqr": 0.4375,
+          "skewness": 0.6244684850115575,
+          "kurtosis_excess": -0.1993474088700169,
+          "se": 0.07290729513711593,
+          "ci95_mean": [
+            6.873101701531253,
+            7.158898298468747
+          ]
+        },
+        "high_dose": {
+          "n": 18,
+          "mean": 6.873888888888889,
+          "sd": 0.30829968019843534,
+          "median": 6.845000000000001,
+          "min": 6.29,
+          "max": 7.4,
+          "q1": 6.715,
+          "q3": 7.1175,
+          "iqr": 0.40249999999999986,
+          "skewness": -0.22290869178178357,
+          "kurtosis_excess": -0.789190892900514,
+          "se": 0.07266693150198587,
+          "ci95_mean": [
+            6.731461703144997,
+            7.016316074632781
+          ]
+        },
+        "low_dose": {
+          "n": 19,
+          "mean": 6.939473684210526,
+          "sd": 0.21854248720431982,
+          "median": 6.95,
+          "min": 6.53,
+          "max": 7.28,
+          "q1": 6.82,
+          "q3": 7.075,
+          "iqr": 0.2549999999999999,
+          "skewness": -0.2986380738334313,
+          "kurtosis_excess": -0.8499765096291174,
+          "se": 0.05013708508387688,
+          "ci95_mean": [
+            6.841204997446128,
+            7.037742370974924
+          ]
+        }
+      },
+      "assumptions": {
+        "notes": [],
+        "recommended_family": "parametric"
+      },
+      "tests": [
+        {
+          "test": "one_way_anova",
+          "statistic": 1.1555865854527458,
+          "df": [
+            2,
+            54
+          ],
+          "p_value": 0.3225358393632536,
+          "eta_squared": 0.04104288795211275,
+          "n": 57,
+          "k": 3,
+          "effect_name": "eta_squared",
+          "effect_value": 0.04104288795211275
+        },
+        {
+          "test": "kruskal_wallis",
+          "statistic": 0.9880934580077264,
+          "df": 2,
+          "p_value": 0.6101522706166944,
+          "n": 57,
+          "k": 3
+        }
+      ],
+      "interpretation": "Mean ph ranges from 6.87 (high_dose) to 7.02 (control) across treatment groups; the primary test (one_way_anova) does not reject equal group distributions at the 5% level (p = 0.323); absence of evidence is not evidence of no difference, especially with small groups. Both parametric and rank tests are reported so the conclusion does not hinge on one set of assumptions."
+    }
+  ],
+  "correlations": [
+    {
+      "x": "ph",
+      "y": "yield_mg",
+      "pearson": {
+        "n": 57,
+        "r": -0.23504106881209733,
+        "p_value": 0.07841549860376419
+      },
+      "spearman": {
+        "n": 57,
+        "rho": -0.21244935700121353,
+        "p_value": 0.11260475744748544
+      }
+    },
+    {
+      "x": "temperature_c",
+      "y": "yield_mg",
+      "pearson": {
+        "n": 58,
+        "r": 0.21470178287767333,
+        "p_value": 0.10556313699518283
+      },
+      "spearman": {
+        "n": 58,
+        "rho": 0.10313944515226121,
+        "p_value": 0.44103562621984105
+      }
+    },
+    {
+      "x": "temperature_c",
+      "y": "ph",
+      "pearson": {
+        "n": 57,
+        "r": 0.06265045756513211,
+        "p_value": 0.6433810597040392
+      },
+      "spearman": {
+        "n": 57,
+        "rho": 0.0643936958037408,
+        "p_value": 0.6341559979960658
+      }
+    }
+  ],
+  "correlations_total_pairs": 3,
+  "model": {
+    "model": "ols",
+    "ridge_lambda": 0.0,
+    "n": 57,
+    "features": [
+      "temperature_c",
+      "ph"
+    ],
+    "intercept": 93.59127540629005,
+    "coefficients": {
+      "temperature_c": 2.039225581950365,
+      "ph": -12.716712152156441
+    },
+    "r_squared": 0.10347271269372538,
+    "adj_r_squared": 0.07026799834904851,
+    "rmse": 13.87735570077576,
+    "mae": 8.340428267587905,
+    "residual_sd": 14.000712399612825,
+    "residual_skewness": 3.5968388453148923,
+    "target": "yield_mg",
+    "note": "categorical column 'treatment' is analysed by group comparison, not as a model feature"
+  },
+  "metrics": [
+    {
+      "step": "analyze",
+      "columns": [
+        "sample_id",
+        "treatment",
+        "temperature_c",
+        "ph",
+        "yield_mg"
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "unit": null,
+      "note": null,
+      "metric_id": "rows_raw",
+      "label": "Raw rows",
+      "value": 62,
+      "n": 62,
+      "formula": "data rows in source snapshot",
+      "filter": "all source rows"
+    },
+    {
+      "step": "analyze",
+      "columns": [
+        "sample_id",
+        "treatment",
+        "temperature_c",
+        "ph",
+        "yield_mg"
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "unit": null,
+      "note": null,
+      "metric_id": "rows_cleaned",
+      "label": "Cleaned rows",
+      "value": 58,
+      "n": 58,
+      "formula": "rows after cleaning rules",
+      "filter": "cleaned table"
+    },
+    {
+      "step": "analyze",
+      "columns": [
+        "sample_id",
+        "treatment",
+        "temperature_c",
+        "ph",
+        "yield_mg"
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "unit": null,
+      "note": null,
+      "metric_id": "rows_removed",
+      "label": "Rows removed",
+      "value": 4,
+      "n": 62,
+      "formula": "rows_raw - rows_cleaned",
+      "filter": "see cleaning log for per-rule counts"
+    },
+    {
+      "metric_id": "mean_temperature_c",
+      "label": "Mean of temperature_c",
+      "value": 24.906896551724138,
+      "unit": "degC",
+      "step": "analyze",
+      "formula": "arithmetic mean of non-missing cleaned values",
+      "columns": [
+        "temperature_c"
+      ],
+      "n": 58,
+      "filter": "cleaned rows, temperature_c non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "median_temperature_c",
+      "label": "Median of temperature_c",
+      "value": 24.65,
+      "unit": "degC",
+      "step": "analyze",
+      "formula": "median of non-missing cleaned values",
+      "columns": [
+        "temperature_c"
+      ],
+      "n": 58,
+      "filter": "cleaned rows, temperature_c non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "mean_ph",
+      "label": "Mean of ph",
+      "value": 6.9456140350877185,
+      "unit": "pH",
+      "step": "analyze",
+      "formula": "arithmetic mean of non-missing cleaned values",
+      "columns": [
+        "ph"
+      ],
+      "n": 57,
+      "filter": "cleaned rows, ph non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "median_ph",
+      "label": "Median of ph",
+      "value": 6.96,
+      "unit": "pH",
+      "step": "analyze",
+      "formula": "median of non-missing cleaned values",
+      "columns": [
+        "ph"
+      ],
+      "n": 57,
+      "filter": "cleaned rows, ph non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "mean_yield_mg",
+      "label": "Mean of yield_mg",
+      "value": 56.22034482758621,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "arithmetic mean of non-missing cleaned values",
+      "columns": [
+        "yield_mg"
+      ],
+      "n": 58,
+      "filter": "cleaned rows, yield_mg non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "median_yield_mg",
+      "label": "Median of yield_mg",
+      "value": 54.355000000000004,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "median of non-missing cleaned values",
+      "columns": [
+        "yield_mg"
+      ],
+      "n": 58,
+      "filter": "cleaned rows, yield_mg non-missing",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "mean_yield_mg_control",
+      "label": "Mean yield_mg in group control",
+      "value": 48.037,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "group mean of cleaned values",
+      "columns": [
+        "yield_mg",
+        "treatment"
+      ],
+      "n": 20,
+      "filter": "treatment = control",
+      "row_ids_sample": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "mean_yield_mg_high_dose",
+      "label": "Mean yield_mg in group high_dose",
+      "value": 67.42894736842106,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "group mean of cleaned values",
+      "columns": [
+        "yield_mg",
+        "treatment"
+      ],
+      "n": 19,
+      "filter": "treatment = high_dose",
+      "row_ids_sample": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        21,
+        24,
+        27,
+        30,
+        33
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "mean_yield_mg_low_dose",
+      "label": "Mean yield_mg in group low_dose",
+      "value": 53.62578947368421,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "group mean of cleaned values",
+      "columns": [
+        "yield_mg",
+        "treatment"
+      ],
+      "n": 19,
+      "filter": "treatment = low_dose",
+      "row_ids_sample": [
+        2,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        26,
+        29,
+        32
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "group_test_p_yield_mg",
+      "label": "kruskal_wallis p-value for yield_mg by treatment",
+      "value": 4.984695900489555e-08,
+      "unit": null,
+      "step": "analyze",
+      "formula": "primary test chosen by assumption checks (rank family)",
+      "columns": [
+        "yield_mg",
+        "treatment"
+      ],
+      "n": 58,
+      "filter": "cleaned rows with group and value present",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "strongest_correlation_r",
+      "label": "Pearson r for ph vs yield_mg",
+      "value": -0.23504106881209733,
+      "unit": null,
+      "step": "analyze",
+      "formula": "Pearson product-moment correlation, pairwise-complete",
+      "columns": [
+        "ph",
+        "yield_mg"
+      ],
+      "n": 57,
+      "filter": "cleaned rows with both values present",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "model_r_squared",
+      "label": "OLS R-squared for yield_mg",
+      "value": 0.10347271269372538,
+      "unit": null,
+      "step": "analyze",
+      "formula": "1 - SSE/SST on cleaned complete-case rows",
+      "columns": [
+        "yield_mg",
+        "temperature_c",
+        "ph"
+      ],
+      "n": 57,
+      "filter": "complete cases for target + features",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    },
+    {
+      "metric_id": "model_rmse",
+      "label": "OLS RMSE for yield_mg",
+      "value": 13.87735570077576,
+      "unit": "mg",
+      "step": "analyze",
+      "formula": "sqrt(mean squared residual)",
+      "columns": [
+        "yield_mg",
+        "temperature_c",
+        "ph"
+      ],
+      "n": 57,
+      "filter": "complete cases for target + features",
+      "row_ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_file": "sample-experiment.csv",
+      "source_sha256": "b7b714a25e9b31c8e631bc6aeb7eb9fee486413cbd6c9ec33eb8d2f1cdee4142",
+      "cleaning_rules": "see 03_clean.json cleaning_log",
+      "note": null
+    }
+  ],
+  "methods": [
+    "Descriptive statistics on cleaned data (mean, SD with n-1, median, quartiles by linear interpolation, skewness).",
+    "Group comparisons report a parametric test (Welch t / one-way ANOVA) and a rank test (Mann-Whitney U / Kruskal-Wallis) with effect sizes; the primary test is chosen by recorded assumption checks (group size, skewness, variance ratio).",
+    "Pearson and Spearman correlations on pairwise-complete rows.",
+    "Baseline model: ols (see report section 6)."
+  ],
+  "limitations": [
+    "Observational data: group differences and correlations are associational, not causal.",
+    "Cleaning choices (missing policy, outlier handling) are recorded in the cleaning log; different defensible choices would move the numbers, which is why each rule's row impact is quantified."
+  ],
+  "uncertainty": [
+    "3 correlation pairs computed; p-values are unadjusted. With this many pairs, treat isolated p<0.05 results cautiously (multiple comparisons)."
+  ],
+  "summary": "Mean yield_mg ranges from 48 (control) to 67.4 (high_dose) across treatment groups; the primary test (kruskal_wallis) rejects equal group distributions at the 5% level (p < 0.001); check the effect size before calling the difference practically important. Both parametric and rank tests are reported so the conclusion does not hinge on one set of assumptions. Strongest linear association: ph vs yield_mg, Pearson r = -0.235 (n=57).",
+  "target": "yield_mg",
+  "group_column": "treatment",
+  "numeric_columns": [
+    "temperature_c",
+    "ph",
+    "yield_mg"
+  ]
+}

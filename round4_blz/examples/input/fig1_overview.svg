@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+  <rect x="0" y="0" width="720" height="480" fill="#FFFFFF"/>
+  <text data-panel="a" x="24" y="34" font-family="Arial" font-size="16" font-weight="bold" fill="#1F2A44">a</text>
+  <text x="56" y="34" font-family="Arial" font-size="18" font-weight="bold" fill="#1F2A44">Fig. 1  Photocatalytic CO2 reduction pathway</text>
+  <text x="56" y="58" font-family="Arial" font-size="12" fill="#555555">光催化 CO2 还原路径 / S1 catalyst, 300 W Xe lamp</text>
+
+  <g data-asset="icon-light" transform="translate(60,96)">
+    <circle cx="18" cy="18" r="10" fill="#E07B39" stroke="#1F2A44" stroke-width="2"/>
+    <path d="M18 0 L18 6 M18 30 L18 36 M0 18 L6 18 M30 18 L36 18 M5 5 L9 9 M27 27 L31 31 M31 5 L27 9 M9 27 L5 31" fill="none" stroke="#E07B39" stroke-width="3"/>
+  </g>
+
+  <rect x="60" y="140" width="160" height="64" rx="8" fill="#22304A" stroke="#E07B39" stroke-width="2.5"/>
+  <text x="140" y="178" text-anchor="middle" font-family="Arial" font-size="14" fill="#FFFFFF">CO2 + H2O</text>
+
+  <rect x="280" y="140" width="160" height="64" rx="8" fill="#22304A" stroke="#E07B39" stroke-width="2.5"/>
+  <text x="360" y="178" text-anchor="middle" font-family="Arial" font-size="14" fill="#FFFFFF">CO* + H*</text>
+
+  <rect x="500" y="140" width="160" height="64" rx="8" fill="#22304A" stroke="#E07B39" stroke-width="2.5"/>
+  <text x="580" y="178" text-anchor="middle" font-family="Arial" font-size="14" fill="#FFFFFF">CH4 + O2</text>
+
+  <path d="M220 172 L272 172" fill="none" stroke="#E07B39" stroke-width="3"/>
+  <path d="M272 172 L264 167 L264 177 Z" fill="#E07B39"/>
+  <path d="M440 172 L492 172" fill="none" stroke="#E07B39" stroke-width="3"/>
+  <path d="M492 172 L484 167 L484 177 Z" fill="#E07B39"/>
+
+  <rect x="280" y="280" width="160" height="64" rx="8" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2"/>
+  <text x="360" y="318" text-anchor="middle" font-family="Arial" font-size="14" fill="#1F2A44">S1 catalyst</text>
+  <path d="M360 280 L360 212" fill="none" stroke="#1F2A44" stroke-width="2.5"/>
+  <path d="M360 212 L355 222 L365 222 Z" fill="#1F2A44"/>
+
+  <g data-asset="icon-flask" transform="translate(430,290)">
+    <path d="M10 0 L10 10 L0 28 L28 28 L18 10 L18 0 Z" fill="none" stroke="#2A9D8F" stroke-width="2"/>
+    <path d="M5 21 L23 21" fill="none" stroke="#2A9D8F" stroke-width="2"/>
+  </g>
+
+  <text x="500" y="300" font-family="Arial" font-size="14" font-weight="bold" fill="#E07B39">78.4% selectivity</text>
+  <text x="500" y="326" font-family="Arial" font-size="12" fill="#555555">12.5 h stable operation</text>
+  <text x="60" y="300" font-family="Arial" font-size="12" fill="#555555">300 W Xe lamp</text>
+  <text x="60" y="326" font-family="Arial" font-size="12" fill="#555555">H2O / CO2 = 2 : 1</text>
+
+  <text x="60" y="420" font-family="Arial" font-size="11" fill="#777777">Blue: carbon-bearing species; orange: charge transfer.</text>
+</svg>

@@ -1,0 +1,617 @@
+{
+  "n_rows_in": 181,
+  "n_rows_out": 180,
+  "removed_rows": [
+    {
+      "row_index": 141,
+      "reason": "exact_duplicate_of_row",
+      "duplicate_of": 10
+    }
+  ],
+  "n_removed": 1,
+  "coercions_sample": [
+    {
+      "row_index": 0,
+      "column": "age_years",
+      "raw": "46",
+      "cleaned": 46.0
+    },
+    {
+      "row_index": 1,
+      "column": "age_years",
+      "raw": "59",
+      "cleaned": 59.0
+    },
+    {
+      "row_index": 2,
+      "column": "age_years",
+      "raw": "55",
+      "cleaned": 55.0
+    },
+    {
+      "row_index": 3,
+      "column": "age_years",
+      "raw": "64",
+      "cleaned": 64.0
+    },
+    {
+      "row_index": 4,
+      "column": "age_years",
+      "raw": "38",
+      "cleaned": 38.0
+    },
+    {
+      "row_index": 5,
+      "column": "age_years",
+      "raw": "59",
+      "cleaned": 59.0
+    },
+    {
+      "row_index": 6,
+      "column": "age_years",
+      "raw": "51",
+      "cleaned": 51.0
+    },
+    {
+      "row_index": 7,
+      "column": "age_years",
+      "raw": "49",
+      "cleaned": 49.0
+    },
+    {
+      "row_index": 8,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 9,
+      "column": "age_years",
+      "raw": "50",
+      "cleaned": 50.0
+    },
+    {
+      "row_index": 10,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 11,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 12,
+      "column": "age_years",
+      "raw": "43",
+      "cleaned": 43.0
+    },
+    {
+      "row_index": 13,
+      "column": "age_years",
+      "raw": "59",
+      "cleaned": 59.0
+    },
+    {
+      "row_index": 14,
+      "column": "age_years",
+      "raw": "64",
+      "cleaned": 64.0
+    },
+    {
+      "row_index": 15,
+      "column": "age_years",
+      "raw": "65",
+      "cleaned": 65.0
+    },
+    {
+      "row_index": 16,
+      "column": "age_years",
+      "raw": "55",
+      "cleaned": 55.0
+    },
+    {
+      "row_index": 17,
+      "column": "age_years",
+      "raw": "45",
+      "cleaned": 45.0
+    },
+    {
+      "row_index": 18,
+      "column": "age_years",
+      "raw": "61",
+      "cleaned": 61.0
+    },
+    {
+      "row_index": 19,
+      "column": "age_years",
+      "raw": "64",
+      "cleaned": 64.0
+    },
+    {
+      "row_index": 20,
+      "column": "age_years",
+      "raw": "73",
+      "cleaned": 73.0
+    },
+    {
+      "row_index": 21,
+      "column": "age_years",
+      "raw": "51",
+      "cleaned": 51.0
+    },
+    {
+      "row_index": 22,
+      "column": "age_years",
+      "raw": "47",
+      "cleaned": 47.0
+    },
+    {
+      "row_index": 23,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 24,
+      "column": "age_years",
+      "raw": "52",
+      "cleaned": 52.0
+    },
+    {
+      "row_index": 25,
+      "column": "age_years",
+      "raw": "55",
+      "cleaned": 55.0
+    },
+    {
+      "row_index": 26,
+      "column": "age_years",
+      "raw": "36",
+      "cleaned": 36.0
+    },
+    {
+      "row_index": 27,
+      "column": "age_years",
+      "raw": "64",
+      "cleaned": 64.0
+    },
+    {
+      "row_index": 28,
+      "column": "age_years",
+      "raw": "40",
+      "cleaned": 40.0
+    },
+    {
+      "row_index": 29,
+      "column": "age_years",
+      "raw": "53",
+      "cleaned": 53.0
+    },
+    {
+      "row_index": 30,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 31,
+      "column": "age_years",
+      "raw": "63",
+      "cleaned": 63.0
+    },
+    {
+      "row_index": 32,
+      "column": "age_years",
+      "raw": "62",
+      "cleaned": 62.0
+    },
+    {
+      "row_index": 33,
+      "column": "age_years",
+      "raw": "39",
+      "cleaned": 39.0
+    },
+    {
+      "row_index": 34,
+      "column": "age_years",
+      "raw": "46",
+      "cleaned": 46.0
+    },
+    {
+      "row_index": 35,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 36,
+      "column": "age_years",
+      "raw": "43",
+      "cleaned": 43.0
+    },
+    {
+      "row_index": 37,
+      "column": "age_years",
+      "raw": "39",
+      "cleaned": 39.0
+    },
+    {
+      "row_index": 38,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 39,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 40,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 41,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 42,
+      "column": "age_years",
+      "raw": "40",
+      "cleaned": 40.0
+    },
+    {
+      "row_index": 43,
+      "column": "age_years",
+      "raw": "44",
+      "cleaned": 44.0
+    },
+    {
+      "row_index": 44,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 45,
+      "column": "age_years",
+      "raw": "46",
+      "cleaned": 46.0
+    },
+    {
+      "row_index": 46,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 47,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 48,
+      "column": "age_years",
+      "raw": "38",
+      "cleaned": 38.0
+    },
+    {
+      "row_index": 49,
+      "column": "age_years",
+      "raw": "47",
+      "cleaned": 47.0
+    },
+    {
+      "row_index": 50,
+      "column": "age_years",
+      "raw": "39",
+      "cleaned": 39.0
+    },
+    {
+      "row_index": 51,
+      "column": "age_years",
+      "raw": "67",
+      "cleaned": 67.0
+    },
+    {
+      "row_index": 52,
+      "column": "age_years",
+      "raw": "50",
+      "cleaned": 50.0
+    },
+    {
+      "row_index": 53,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 54,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 55,
+      "column": "age_years",
+      "raw": "52",
+      "cleaned": 52.0
+    },
+    {
+      "row_index": 56,
+      "column": "age_years",
+      "raw": "67",
+      "cleaned": 67.0
+    },
+    {
+      "row_index": 57,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 58,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 59,
+      "column": "age_years",
+      "raw": "40",
+      "cleaned": 40.0
+    },
+    {
+      "row_index": 60,
+      "column": "age_years",
+      "raw": "59",
+      "cleaned": 59.0
+    },
+    {
+      "row_index": 61,
+      "column": "age_years",
+      "raw": "67",
+      "cleaned": 67.0
+    },
+    {
+      "row_index": 62,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 63,
+      "column": "age_years",
+      "raw": "39",
+      "cleaned": 39.0
+    },
+    {
+      "row_index": 64,
+      "column": "age_years",
+      "raw": "55",
+      "cleaned": 55.0
+    },
+    {
+      "row_index": 65,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 66,
+      "column": "age_years",
+      "raw": "55",
+      "cleaned": 55.0
+    },
+    {
+      "row_index": 67,
+      "column": "age_years",
+      "raw": "47",
+      "cleaned": 47.0
+    },
+    {
+      "row_index": 68,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 69,
+      "column": "age_years",
+      "raw": "42",
+      "cleaned": 42.0
+    },
+    {
+      "row_index": 70,
+      "column": "age_years",
+      "raw": "64",
+      "cleaned": 64.0
+    },
+    {
+      "row_index": 71,
+      "column": "age_years",
+      "raw": "60",
+      "cleaned": 60.0
+    },
+    {
+      "row_index": 72,
+      "column": "age_years",
+      "raw": "51",
+      "cleaned": 51.0
+    },
+    {
+      "row_index": 73,
+      "column": "age_years",
+      "raw": "43",
+      "cleaned": 43.0
+    },
+    {
+      "row_index": 74,
+      "column": "age_years",
+      "raw": "44",
+      "cleaned": 44.0
+    },
+    {
+      "row_index": 75,
+      "column": "age_years",
+      "raw": "50",
+      "cleaned": 50.0
+    },
+    {
+      "row_index": 76,
+      "column": "age_years",
+      "raw": "53",
+      "cleaned": 53.0
+    },
+    {
+      "row_index": 77,
+      "column": "age_years",
+      "raw": "45",
+      "cleaned": 45.0
+    },
+    {
+      "row_index": 78,
+      "column": "age_years",
+      "raw": "48",
+      "cleaned": 48.0
+    },
+    {
+      "row_index": 79,
+      "column": "age_years",
+      "raw": "46",
+      "cleaned": 46.0
+    },
+    {
+      "row_index": 80,
+      "column": "age_years",
+      "raw": "62",
+      "cleaned": 62.0
+    },
+    {
+      "row_index": 81,
+      "column": "age_years",
+      "raw": "42",
+      "cleaned": 42.0
+    },
+    {
+      "row_index": 82,
+      "column": "age_years",
+      "raw": "52",
+      "cleaned": 52.0
+    },
+    {
+      "row_index": 83,
+      "column": "age_years",
+      "raw": "47",
+      "cleaned": 47.0
+    },
+    {
+      "row_index": 84,
+      "column": "age_years",
+      "raw": "56",
+      "cleaned": 56.0
+    },
+    {
+      "row_index": 85,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 86,
+      "column": "age_years",
+      "raw": "59",
+      "cleaned": 59.0
+    },
+    {
+      "row_index": 87,
+      "column": "age_years",
+      "raw": "42",
+      "cleaned": 42.0
+    },
+    {
+      "row_index": 88,
+      "column": "age_years",
+      "raw": "49",
+      "cleaned": 49.0
+    },
+    {
+      "row_index": 89,
+      "column": "age_years",
+      "raw": "50",
+      "cleaned": 50.0
+    },
+    {
+      "row_index": 90,
+      "column": "age_years",
+      "raw": "52",
+      "cleaned": 52.0
+    },
+    {
+      "row_index": 91,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 92,
+      "column": "age_years",
+      "raw": "50",
+      "cleaned": 50.0
+    },
+    {
+      "row_index": 93,
+      "column": "age_years",
+      "raw": "52",
+      "cleaned": 52.0
+    },
+    {
+      "row_index": 94,
+      "column": "age_years",
+      "raw": "58",
+      "cleaned": 58.0
+    },
+    {
+      "row_index": 95,
+      "column": "age_years",
+      "raw": "62",
+      "cleaned": 62.0
+    },
+    {
+      "row_index": 96,
+      "column": "age_years",
+      "raw": "57",
+      "cleaned": 57.0
+    },
+    {
+      "row_index": 97,
+      "column": "age_years",
+      "raw": "54",
+      "cleaned": 54.0
+    },
+    {
+      "row_index": 98,
+      "column": "age_years",
+      "raw": "49",
+      "cleaned": 49.0
+    },
+    {
+      "row_index": 99,
+      "column": "age_years",
+      "raw": "62",
+      "cleaned": 62.0
+    }
+  ],
+  "n_coercions": 180,
+  "missing_policy": "missing kept as empty; never imputed or zero-filled by this script",
+  "outlier_policy": "flagged in profile.json, retained in cleaned.csv"
+}

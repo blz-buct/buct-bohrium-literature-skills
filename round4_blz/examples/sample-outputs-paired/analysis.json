@@ -1,0 +1,353 @@
+{
+  "alpha": 0.05,
+  "seed": 20261211,
+  "correction_family_method": "holm",
+  "n_rows": 79,
+  "columns": [
+    "subject_id",
+    "timepoint",
+    "sbp_mmhg"
+  ],
+  "missing_policy": "complete-case per analysis; n and missing counts reported; missing never treated as 0",
+  "descriptives": {
+    "sbp_mmhg": {
+      "overall": {
+        "n": 79,
+        "mean": 115.73037974683545,
+        "sd_ddof1": 12.307568595207519,
+        "variance_ddof1": 151.47624472573838,
+        "min": 75.9,
+        "q1": 107.85,
+        "median": 116.8,
+        "q3": 124.65,
+        "max": 142.2,
+        "iqr": 16.80000000000001,
+        "range": 66.29999999999998,
+        "p5": 94.49,
+        "p95": 134.32000000000002,
+        "skewness_adj": -0.5405128165923239,
+        "kurtosis_excess_adj": 0.7427383461619974,
+        "cv": 0.10634691273052752,
+        "sum": 9142.7,
+        "n_distinct": 72,
+        "n_zero": 0,
+        "mean_se": 1.384709651628508,
+        "mean_ci": [
+          112.9736345957357,
+          118.4871248979352
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 8.5,
+        "mad_scaled_1.4826": 12.6021
+      },
+      "n_missing": 0,
+      "n_coercion_failed": 0,
+      "outliers_flagged": [
+        {
+          "index": 31,
+          "id": 31,
+          "value": 75.9,
+          "rules": [
+            "iqr_1.5_fence"
+          ],
+          "robust_z": -3.2455352941176465
+        }
+      ],
+      "by_group": {
+        "baseline": {
+          "n": 40,
+          "mean": 118.5225,
+          "sd_ddof1": 11.654458539381134,
+          "variance_ddof1": 135.82640384615382,
+          "min": 86.3,
+          "q1": 110.77499999999999,
+          "median": 119.0,
+          "q3": 125.825,
+          "max": 142.2,
+          "iqr": 15.050000000000011,
+          "range": 55.89999999999999,
+          "p5": 100.63,
+          "p95": 134.57,
+          "skewness_adj": -0.526847255245449,
+          "kurtosis_excess_adj": 0.6863707658535536,
+          "cv": 0.09833119061259368,
+          "sum": 4740.9,
+          "n_distinct": 39,
+          "n_zero": 0,
+          "mean_se": 1.8427316940221778,
+          "mean_ci": [
+            114.79522333443724,
+            122.24977666556275
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 7.350000000000001,
+          "mad_scaled_1.4826": 10.897110000000001
+        },
+        "week8": {
+          "n": 39,
+          "mean": 112.86666666666667,
+          "sd_ddof1": 12.445932189682516,
+          "variance_ddof1": 154.90122807017542,
+          "min": 75.9,
+          "q1": 106.30000000000001,
+          "median": 112.7,
+          "q3": 121.3,
+          "max": 137.4,
+          "iqr": 14.999999999999986,
+          "range": 61.5,
+          "p5": 94.07,
+          "p95": 130.88000000000002,
+          "skewness_adj": -0.5678408770874744,
+          "kurtosis_excess_adj": 1.0183577326049187,
+          "cv": 0.11027110622872872,
+          "sum": 4401.8,
+          "n_distinct": 36,
+          "n_zero": 0,
+          "mean_se": 1.9929441439171667,
+          "mean_ci": [
+            108.83216217271827,
+            116.90117116061508
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 8.100000000000009,
+          "mad_scaled_1.4826": 12.009060000000012
+        }
+      },
+      "missing_info": {
+        "n_missing_value_total": 0,
+        "n_coercion_failed": 0,
+        "n_missing_group_label": 0,
+        "n_missing_value_by_group": {}
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "design": "paired",
+      "group_a": "baseline",
+      "group_b": "week8",
+      "n_a": 39,
+      "n_b": 39,
+      "descriptives": {
+        "baseline": {
+          "n": 39,
+          "mean": 119.2102564102564,
+          "sd_ddof1": 10.953653436946695,
+          "variance_ddof1": 119.98252361673413,
+          "min": 86.3,
+          "q1": 111.94999999999999,
+          "median": 119.5,
+          "q3": 125.85,
+          "max": 142.2,
+          "iqr": 13.900000000000006,
+          "range": 55.89999999999999,
+          "p5": 105.06,
+          "p95": 134.64000000000001,
+          "skewness_adj": -0.4436826769931286,
+          "kurtosis_excess_adj": 0.928004697107823,
+          "cv": 0.09188515960615183,
+          "sum": 4649.2,
+          "n_distinct": 38,
+          "n_zero": 0,
+          "mean_se": 1.7539883022790217,
+          "mean_ci": [
+            115.65949272755293,
+            122.76102009295988
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 6.700000000000003,
+          "mad_scaled_1.4826": 9.933420000000003
+        },
+        "week8": {
+          "n": 39,
+          "mean": 112.86666666666667,
+          "sd_ddof1": 12.445932189682516,
+          "variance_ddof1": 154.90122807017542,
+          "min": 75.9,
+          "q1": 106.30000000000001,
+          "median": 112.7,
+          "q3": 121.3,
+          "max": 137.4,
+          "iqr": 14.999999999999986,
+          "range": 61.5,
+          "p5": 94.07,
+          "p95": 130.88000000000002,
+          "skewness_adj": -0.5678408770874744,
+          "kurtosis_excess_adj": 1.0183577326049187,
+          "cv": 0.11027110622872872,
+          "sum": 4401.8,
+          "n_distinct": 36,
+          "n_zero": 0,
+          "mean_se": 1.9929441439171667,
+          "mean_ci": [
+            108.83216217271827,
+            116.90117116061508
+          ],
+          "mean_ci_level": 0.95,
+          "mad": 8.100000000000009,
+          "mad_scaled_1.4826": 12.009060000000012
+        }
+      },
+      "differences_descriptives": {
+        "n": 39,
+        "mean": 6.343589743589744,
+        "sd_ddof1": 4.793624871243871,
+        "variance_ddof1": 22.978839406207822,
+        "min": -7.0,
+        "q1": 3.8500000000000014,
+        "median": 6.6000000000000085,
+        "q3": 8.350000000000001,
+        "max": 14.0,
+        "iqr": 4.5,
+        "range": 21.0,
+        "p5": -1.9699999999999918,
+        "p95": 13.629999999999995,
+        "skewness_adj": -0.45058926811376465,
+        "kurtosis_excess_adj": 0.5191536513872429,
+        "cv": 0.7556643895655253,
+        "sum": 247.4,
+        "n_distinct": 37,
+        "n_zero": 0,
+        "mean_se": 0.7675943006664296,
+        "mean_ci": [
+          4.78967632106855,
+          7.897503166110939
+        ],
+        "mean_ci_level": 0.95,
+        "mad": 2.500000000000014,
+        "mad_scaled_1.4826": 3.706500000000021
+      },
+      "assumption_checks": {
+        "normality_of_differences": {
+          "n": 39,
+          "verdict": "approximately_normal",
+          "reasons": [
+            "AD and JB do not reject; skew/kurtosis modest"
+          ],
+          "anderson_darling": {
+            "test": "anderson_darling_normal",
+            "n": 39,
+            "statistic": 0.5103638005966857,
+            "statistic_adj": 0.5209334651060845,
+            "p_value": 0.1852836826276961,
+            "note": "H0: data from a normal distribution (mean/SD estimated)"
+          },
+          "jarque_bera": {
+            "test": "jarque_bera",
+            "n": 39,
+            "statistic": 1.3701832917088361,
+            "df": 2,
+            "p_value": 0.5040440339118855,
+            "skewness_moment": -0.43307036499002155,
+            "kurtosis_excess_moment": 0.3049425418735576,
+            "note": "H0: skewness=0 and excess kurtosis=0"
+          },
+          "skewness_adj": -0.45058926811376465,
+          "kurtosis_excess_adj": 0.5191536513872429
+        },
+        "note": "paired design: normality is assessed on the within-pair differences, not on each arm"
+      },
+      "primary": {
+        "test": "paired_t",
+        "statistic_t": 8.26424810356487,
+        "df": 38,
+        "p_value": 5.144265912500978e-10,
+        "n_pairs": 39,
+        "mean_diff_a_minus_b": 6.343589743589744,
+        "sd_diff": 4.793624871243871,
+        "se_diff": 0.7675943006664296,
+        "diff_ci": [
+          4.78967632106855,
+          7.897503166110939
+        ],
+        "ci_level": 0.95,
+        "effect_size": {
+          "cohens_dz": 1.3233387914110353,
+          "note": "dz = mean(diff)/SD(diff); not comparable to between-group d"
+        }
+      },
+      "sensitivity": {
+        "test": "wilcoxon_signed_rank",
+        "W_plus": 747.0,
+        "W_minus": 33.0,
+        "W": 33.0,
+        "n_pairs": 39,
+        "n_nonzero": 39,
+        "n_zero_differences_dropped": 0,
+        "median_diff": 6.6000000000000085,
+        "effect_size": {
+          "matched_rank_biserial_r": 0.9153846153846154
+        },
+        "statistic_z": 4.9750778663289115,
+        "p_value": 6.522141731135633e-07,
+        "p_method": "normal approximation, tie + continuity correction"
+      },
+      "method_rationale": [
+        "differences approximately normal -> paired t primary; Wilcoxon signed-rank as sensitivity"
+      ],
+      "sensitivity_concordance": {
+        "primary_significant_at_alpha": true,
+        "sensitivity_significant_at_alpha": true,
+        "agree": true,
+        "note": "disagreement => conclusion is method-sensitive; report both, examine skew/outliers, do not cherry-pick the smaller p"
+      },
+      "status": "ok",
+      "value": "sbp_mmhg",
+      "paired_id_column": "subject_id",
+      "n_complete_pairs": 39,
+      "n_ids_dropped_incomplete_pair": 1,
+      "note": "ids without both conditions are excluded from the paired test and counted here, never imputed",
+      "p_adjusted_across_comparisons_family": {
+        "holm": 5.144265912500978e-10,
+        "bh": 5.144265912500978e-10,
+        "bonferroni": 5.144265912500978e-10
+      }
+    }
+  ],
+  "categorical": [],
+  "correlations": [],
+  "regressions": [],
+  "proportions": [],
+  "limitations": [],
+  "multiplicity": {
+    "family": "primary test of each planned comparison",
+    "family_size": 1,
+    "headline_method": "holm",
+    "note": "raw p, Holm (FWER), BH (FDR) and Bonferroni are all reported; headline claims use the headline method. Choosing the correction after seeing p-values would invalidate it — it is fixed in the plan."
+  },
+  "source": {
+    "source_path": "/tmp/stat-paired-work/cleaned.csv",
+    "format": "csv",
+    "size_bytes": 1488,
+    "sha256": "a062f15a7f02e21b4f01113d5cde5162ab852fd6712244742090bf3c7641c213",
+    "header_row": "present",
+    "delimiter": ",",
+    "n_rows_raw": 79,
+    "n_columns": 3,
+    "ragged_rows_padded_or_truncated": 0
+  },
+  "plan_used": {
+    "alpha": 0.05,
+    "comparisons": [
+      {
+        "group": "timepoint",
+        "paired_id": "subject_id",
+        "value": "sbp_mmhg"
+      }
+    ],
+    "correction": "holm",
+    "descriptives": {
+      "by_group": "timepoint",
+      "columns": [
+        "sbp_mmhg"
+      ]
+    },
+    "seed": 20261211
+  },
+  "tool": {
+    "name": "analyze.py",
+    "version": "1.0.0",
+    "statlib_version": "1.0.0",
+    "dependencies": "python3 standard library only"
+  }
+}

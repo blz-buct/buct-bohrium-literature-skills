@@ -1,0 +1,109 @@
+{
+  "skill": "multistep-data-analysis",
+  "version": "1.0.0",
+  "steps": [
+    {
+      "step": "ingest",
+      "status": "ok",
+      "fingerprint": "ccdabd4590f0323f9f0fb00b28d1b58e5e18dfa2d411ffaf5f097ccd59234df9",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": null,
+      "output_files": [
+        "01_ingest.json",
+        "raw_snapshot.csv"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.322,
+      "finished_unix": 1796993298.325,
+      "rows_out": 45
+    },
+    {
+      "step": "profile",
+      "status": "ok",
+      "fingerprint": "8809cffb9588747e0a65535d6243e2a7b33ad9bf966210990838c2cf5477e3c6",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "02_profile.json"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.325,
+      "finished_unix": 1796993298.327,
+      "rows_out": 45
+    },
+    {
+      "step": "clean",
+      "status": "ok",
+      "fingerprint": "f01107f8b384afdae1fd9555ebaf2aa3ffd9df5a49908e13ca1681fd02f89c6d",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "03_clean.json",
+        "cleaned.csv"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.328,
+      "finished_unix": 1796993298.329,
+      "rows_out": 45
+    },
+    {
+      "step": "analyze",
+      "status": "ok",
+      "fingerprint": "40c33c3fe9d6ea67aa61c2abdda2b4c909a1083c5f1e5264ed8a889fde36e39a",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "04_statistics.json",
+        "04_metrics.json"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.329,
+      "finished_unix": 1796993298.336,
+      "rows_out": 45
+    },
+    {
+      "step": "charts",
+      "status": "ok",
+      "fingerprint": "0f1418f8617667497378b760d64defaa403d2c87e120039b3ce28bf48caba11d",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "05_charts.json",
+        "chart_data.csv"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.336,
+      "finished_unix": 1796993298.338,
+      "rows_out": 45
+    },
+    {
+      "step": "report",
+      "status": "ok",
+      "fingerprint": "7b6299ac5613bb101be4fd60c885f700036194a2b735572f3d6775e967c8a5c1",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "06_report.json",
+        "06_report.md"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.338,
+      "finished_unix": 1796993298.34,
+      "rows_out": 45
+    },
+    {
+      "step": "verify",
+      "status": "ok",
+      "fingerprint": "094b6ecd5a32dcc1801dc37b9740aabf8d2999e6d819e3205ee0495954595adc",
+      "input_sha256": "ba6c6adebaf536c6d98b188cb861d80c314e3d15dd7e7c482ad5680fd007c3a7",
+      "rows_in": 45,
+      "output_files": [
+        "07_verification.json"
+      ],
+      "warnings": [],
+      "started_unix": 1796993298.34,
+      "finished_unix": 1796993298.341,
+      "rows_out": 45
+    }
+  ]
+}

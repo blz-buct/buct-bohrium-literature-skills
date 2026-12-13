@@ -1,0 +1,312 @@
+{
+  "verdict": "PASS",
+  "n_checks": 61,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "analysis_json_no_nan_infinity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "analysis_n_rows_matches_data",
+      "pass": true,
+      "detail": "analysis n_rows=180 vs data rows=180"
+    },
+    {
+      "check": "desc_age_years_n",
+      "pass": true,
+      "detail": "180 vs 180"
+    },
+    {
+      "check": "desc_age_years_mean",
+      "pass": true,
+      "detail": "52.21111111111111 vs 52.21111111111111"
+    },
+    {
+      "check": "desc_age_years_sd",
+      "pass": true,
+      "detail": "8.752965268591664 vs 8.752965268591664"
+    },
+    {
+      "check": "desc_age_years_median",
+      "pass": true,
+      "detail": "52.0 vs 52.0"
+    },
+    {
+      "check": "desc_age_years_n_plus_missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "desc_biomarker_mg_n",
+      "pass": true,
+      "detail": "178 vs 178"
+    },
+    {
+      "check": "desc_biomarker_mg_mean",
+      "pass": true,
+      "detail": "12.953707865168541 vs 12.953707865168541"
+    },
+    {
+      "check": "desc_biomarker_mg_sd",
+      "pass": true,
+      "detail": "9.897206748790255 vs 9.897206748790255"
+    },
+    {
+      "check": "desc_biomarker_mg_median",
+      "pass": true,
+      "detail": "10.695 vs 10.695"
+    },
+    {
+      "check": "desc_biomarker_mg_n_plus_missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "desc_score_n",
+      "pass": true,
+      "detail": "179 vs 179"
+    },
+    {
+      "check": "desc_score_mean",
+      "pass": true,
+      "detail": "53.886592178770954 vs 53.886592178770954"
+    },
+    {
+      "check": "desc_score_sd",
+      "pass": true,
+      "detail": "10.692118230458162 vs 10.692118230458162"
+    },
+    {
+      "check": "desc_score_median",
+      "pass": true,
+      "detail": "54.1 vs 54.1"
+    },
+    {
+      "check": "desc_score_n_plus_missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_score_p_in_range",
+      "pass": true,
+      "detail": "p=0.1321881634210822"
+    },
+    {
+      "check": "comp_score_adj_holm_ge_raw",
+      "pass": true,
+      "detail": "adj=0.2643763268421644 raw=0.1321881634210822"
+    },
+    {
+      "check": "comp_score_adj_bh_ge_raw",
+      "pass": true,
+      "detail": "adj=0.1982822451316233 raw=0.1321881634210822"
+    },
+    {
+      "check": "comp_score_adj_bonferroni_ge_raw",
+      "pass": true,
+      "detail": "adj=0.3965644902632466 raw=0.1321881634210822"
+    },
+    {
+      "check": "comp_score_k_group_n_accounting",
+      "pass": true,
+      "detail": "180 vs 180"
+    },
+    {
+      "check": "comp_score_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_score_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_score_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_biomarker_mg_p_in_range",
+      "pass": true,
+      "detail": "p=0.0004946004935021397"
+    },
+    {
+      "check": "comp_biomarker_mg_adj_holm_ge_raw",
+      "pass": true,
+      "detail": "adj=0.0014838014805064192 raw=0.0004946004935021397"
+    },
+    {
+      "check": "comp_biomarker_mg_adj_bh_ge_raw",
+      "pass": true,
+      "detail": "adj=0.0014838014805064192 raw=0.0004946004935021397"
+    },
+    {
+      "check": "comp_biomarker_mg_adj_bonferroni_ge_raw",
+      "pass": true,
+      "detail": "adj=0.0014838014805064192 raw=0.0004946004935021397"
+    },
+    {
+      "check": "comp_biomarker_mg_k_group_n_accounting",
+      "pass": true,
+      "detail": "180 vs 180"
+    },
+    {
+      "check": "comp_biomarker_mg_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_biomarker_mg_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_biomarker_mg_pair_holm_ge_raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_age_years_p_in_range",
+      "pass": true,
+      "detail": "p=0.5689339270582612"
+    },
+    {
+      "check": "comp_age_years_adj_holm_ge_raw",
+      "pass": true,
+      "detail": "adj=0.5689339270582612 raw=0.5689339270582612"
+    },
+    {
+      "check": "comp_age_years_adj_bh_ge_raw",
+      "pass": true,
+      "detail": "adj=0.5689339270582612 raw=0.5689339270582612"
+    },
+    {
+      "check": "comp_age_years_adj_bonferroni_ge_raw",
+      "pass": true,
+      "detail": "adj=1.0 raw=0.5689339270582612"
+    },
+    {
+      "check": "comp_age_years_ci_contains_estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "comp_age_years_group_ns",
+      "pass": true,
+      "detail": "83/97 vs 83/97"
+    },
+    {
+      "check": "comp_age_years_welch_t_recomputed",
+      "pass": true,
+      "detail": "0.5707104443657194 vs 0.5707104443657194"
+    },
+    {
+      "check": "comp_age_years_mean_diff_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "corr_age_years_score_in_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "corr_age_years_score_ci_contains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "corr_biomarker_mg_score_in_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "corr_biomarker_mg_score_ci_contains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "reg_score_r2_in_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "reg_score_adj_r2_le_r2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "reg_score_coef_(intercept)_ci_contains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "reg_score_coef_age_years_ci_contains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "reg_score_coef_biomarker_mg_ci_contains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_case_id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_uncertainty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "result_has_limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_nonempty",
+      "pass": true,
+      "detail": "10988 chars"
+    },
+    {
+      "check": "report_mentions_score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_mentions_biomarker_mg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_mentions_age_years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_has_limitations_section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report_no_overclaim_phrases",
+      "pass": true,
+      "detail": "found []"
+    }
+  ]
+}
