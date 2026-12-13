@@ -1,0 +1,1 @@
+**Figure A. Petal length by species.** Boxes show the median and interquartile range; whiskers extend to 1.5 x IQR; points beyond are outliers. Sample sizes — setosa: n = 20; versicolor: n = 20; virginica: n = 20. Source: sample-iris-like.csv (60 rows; 0 row(s) excluded for missing plotted values; no values imputed or deleted as outliers).

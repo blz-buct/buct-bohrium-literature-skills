@@ -1,0 +1,14 @@
+{
+  "single_column_mm": 89,
+  "double_column_mm": 183,
+  "default_height_ratio": 0.75,
+  "raster_dpi_min": 300,
+  "formats": {"vector": ["svg", "pdf"], "raster": ["png"]},
+  "fonts": {"base_pt": 8, "axis_label_pt": 9, "min_pt_at_final_size": 7,
+            "pdf_fonttype": 42, "svg_text": "real text, not outlines"},
+  "rules": [
+    "Design at final printed size; never shrink a large figure down.",
+    "Bars start at zero; log scales declared in label and caption.",
+    "Check the rendered file once for clipped labels and tofu glyphs."
+  ]
+}

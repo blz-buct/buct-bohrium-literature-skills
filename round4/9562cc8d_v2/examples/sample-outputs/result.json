@@ -1,0 +1,95 @@
+{
+  "case_id": "example-001",
+  "status": "complete",
+  "task": "research-data-visualization",
+  "sources": [
+    "sample-iris-like.csv",
+    "sample-concrete-like.csv"
+  ],
+  "figures": [
+    {
+      "directory": "fig-box",
+      "chart": "box",
+      "x": "species",
+      "y": "petal_length (cm)",
+      "group": null,
+      "panel": "A",
+      "files": [
+        "figure.svg",
+        "figure.png",
+        "figure.pdf",
+        "plot_data.csv",
+        "caption.md",
+        "figure_spec.json"
+      ],
+      "caption": "**Figure A. Petal length by species.** Boxes show the median and interquartile range; whiskers extend to 1.5 x IQR; points beyond are outliers. Sample sizes — setosa: n = 20; versicolor: n = 20; virginica: n = 20. Source: sample-iris-like.csv (60 rows; 0 row(s) excluded for missing plotted values; no values imputed or deleted as outliers).",
+      "stats": {},
+      "error_definition": null,
+      "renderer": "matplotlib",
+      "check_verdict": "PASS",
+      "check_warnings": 0
+    },
+    {
+      "directory": "fig-scatter",
+      "chart": "scatter",
+      "x": "cement (kg/m3)",
+      "y": "strength (MPa)",
+      "group": null,
+      "panel": "B",
+      "files": [
+        "figure.svg",
+        "figure.png",
+        "figure.pdf",
+        "plot_data.csv",
+        "caption.md",
+        "figure_spec.json"
+      ],
+      "caption": "**Figure B. Compressive strength vs cement content.** strength (MPa): n = 56, Pearson r = 0.69, 95% CI [0.52, 0.80], p < 0.001. Lines are ordinary least-squares fits per series. Source: sample-concrete-like.csv (60 rows; 4 row(s) excluded for missing plotted values; no values imputed or deleted as outliers).",
+      "stats": {
+        "strength (MPa)": {
+          "r": 0.6870610847132632,
+          "p": 4.9932753422175445e-09,
+          "n": 56,
+          "ci95": [
+            0.5176622594897421,
+            0.80462524412041
+          ],
+          "slope": 0.07907720686755101,
+          "intercept": -10.05251799137645
+        }
+      },
+      "error_definition": null,
+      "renderer": "matplotlib",
+      "check_verdict": "PASS",
+      "check_warnings": 0
+    }
+  ],
+  "profile_summary": {
+    "n_rows": 60,
+    "n_columns": 5,
+    "n_duplicate_rows": 0,
+    "warnings": [
+      "Column 'sepal_width (cm)': 2 IQR outlier(s); shown, not deleted, unless the task says otherwise."
+    ]
+  },
+  "verification": {
+    "figures_checked": 2,
+    "verdicts": [
+      "PASS",
+      "PASS"
+    ],
+    "method": "scripts/check_figure.py recomputes plotted values from source data and checks labels, error definition, caption and exports"
+  },
+  "uncertainty": [
+    "Chart choice follows documented rules (resources/chart-selection-rules.md); alternative defensible charts are listed in recommendation.json."
+  ],
+  "limitations": [],
+  "change_records": [
+    "No source values modified; rows with missing plotted values excluded and counted in each caption; outliers shown, not deleted."
+  ],
+  "metrics": {
+    "n_figures": 2,
+    "n_figures_passing_checks": 2
+  },
+  "note": "Example output (synthetic sample data)."
+}
