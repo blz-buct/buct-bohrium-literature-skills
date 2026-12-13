@@ -1,0 +1,44 @@
+{
+  "case_id": "anscombe-1973",
+  "title": "Same summary statistics, different data",
+  "task": "Compare the association between x and y across the four datasets in anscombe.csv. Show with a single figure why a correlation coefficient and a fitted line are not enough to describe data.",
+  "data_files": [
+    {"path": "data/anscombe.csv"}
+  ],
+  "figure": {
+    "chart": "scatter",
+    "x": "x",
+    "y": "y",
+    "group": "dataset",
+    "intent": "relationship",
+    "fit": "linear",
+    "width_mm": 165
+  },
+  "expected_result": {
+    "format": "svg",
+    "width_mm": 165,
+    "panels": 4,
+    "points": 44
+  },
+  "output_contract": {
+    "format": "result.json + editable SVG",
+    "required_fields": [
+      "case_id",
+      "status",
+      "summary",
+      "figure",
+      "artifacts",
+      "evidence",
+      "uncertainties",
+      "changes"
+    ],
+    "artifact_paths": [
+      "artifacts/figure.svg",
+      "artifacts/figure.json",
+      "artifacts/analysis_data.csv",
+      "artifacts/cleaning_log.json",
+      "artifacts/profile.json",
+      "artifacts/check_report.json"
+    ]
+  }
+}

@@ -1,0 +1,1035 @@
+{
+  "skill": {
+    "name": "research-data-viz",
+    "version": "1.0.0",
+    "generated_by": "plot.py",
+    "generated_at": "2026-12-13T03:52:09+00:00"
+  },
+  "case_id": "anscombe-1973",
+  "chart": "scatter",
+  "title": "Same summary statistics, different data",
+  "subtitle": "Figure 1. Association between y (unit not specified) and x (unit not specified) (one mark per observation). n = 44; units are not stated in the input and are labelled as such.",
+  "caption": "Figure 1. Association between y (unit not specified) and x (unit not specified) (one mark per observation). n = 44; units are not stated in the input and are labelled as such.",
+  "lang": "en",
+  "width_mm": 165.0,
+  "height_mm": 132.0,
+  "width_pt": 467.717,
+  "height_pt": 374.173,
+  "svg": {
+    "path": "figure.svg",
+    "sha256": "f9b2216dac2e6037c35d836cd2ddd210cf308e5e3a7b11994dae616634bd988f",
+    "bytes": 33266
+  },
+  "source": {
+    "case_path": "case.json",
+    "data_path": "anscombe.csv",
+    "data_sha256": "31b88896835ec71fc5f5b32f5cd37cdc26d798d4db9ed48bbedde662520e6246",
+    "analysis_data": "analysis_data.csv",
+    "analysis_data_sha256": "39c7e07a407639d3a704a4abeec14d76741fc02604f1d867cc6892df02159130",
+    "n_rows_used": 44,
+    "row_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "encodings": [
+    {
+      "channel": "x",
+      "field": "x",
+      "label": "x (unit not specified)",
+      "unit": null,
+      "scale": "linear"
+    },
+    {
+      "channel": "y",
+      "field": "y",
+      "label": "y (unit not specified)",
+      "unit": null,
+      "scale": "linear"
+    },
+    {
+      "channel": "series",
+      "field": "dataset",
+      "unit": null
+    }
+  ],
+  "axes": {
+    "x": {
+      "label": "x (unit not specified)",
+      "unit": null
+    },
+    "y": {
+      "label": "y (unit not specified)",
+      "unit": null
+    }
+  },
+  "panels": [
+    {
+      "index": 0,
+      "series": "I",
+      "rect": [
+        46.0,
+        109.9,
+        240.858,
+        182.037
+      ],
+      "axes": {
+        "x": {
+          "kind": "linear",
+          "lo": 3.1,
+          "hi": 19.9,
+          "p0": 46.0,
+          "p1": 240.8583,
+          "label": "x (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 5,
+              "label": "5",
+              "pos": 68.0375
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 126.0311
+            },
+            {
+              "value": 15,
+              "label": "15",
+              "pos": 184.0246
+            }
+          ]
+        },
+        "y": {
+          "kind": "linear",
+          "lo": 2.5216,
+          "hi": 13.3184,
+          "p0": 182.0366,
+          "p1": 109.9,
+          "label": "y (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 4,
+              "label": "4",
+              "pos": 172.159
+            },
+            {
+              "value": 6,
+              "label": "6",
+              "pos": 158.7964
+            },
+            {
+              "value": 8,
+              "label": "8",
+              "pos": 145.4338
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 132.0712
+            },
+            {
+              "value": 12,
+              "label": "12",
+              "pos": 118.7086
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 1,
+      "series": "II",
+      "rect": [
+        258.858,
+        109.9,
+        453.717,
+        182.037
+      ],
+      "axes": {
+        "x": {
+          "kind": "linear",
+          "lo": 3.1,
+          "hi": 19.9,
+          "p0": 258.8583,
+          "p1": 453.7165,
+          "label": "x (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 5,
+              "label": "5",
+              "pos": 280.8958
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 338.8893
+            },
+            {
+              "value": 15,
+              "label": "15",
+              "pos": 396.8829
+            }
+          ]
+        },
+        "y": {
+          "kind": "linear",
+          "lo": 2.5216,
+          "hi": 13.3184,
+          "p0": 182.0366,
+          "p1": 109.9,
+          "label": "y (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 4,
+              "label": "4",
+              "pos": 172.159
+            },
+            {
+              "value": 6,
+              "label": "6",
+              "pos": 158.7964
+            },
+            {
+              "value": 8,
+              "label": "8",
+              "pos": 145.4338
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 132.0712
+            },
+            {
+              "value": 12,
+              "label": "12",
+              "pos": 118.7086
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 2,
+      "series": "III",
+      "rect": [
+        46.0,
+        226.037,
+        240.858,
+        298.173
+      ],
+      "axes": {
+        "x": {
+          "kind": "linear",
+          "lo": 3.1,
+          "hi": 19.9,
+          "p0": 46.0,
+          "p1": 240.8583,
+          "label": "x (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 5,
+              "label": "5",
+              "pos": 68.0375
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 126.0311
+            },
+            {
+              "value": 15,
+              "label": "15",
+              "pos": 184.0246
+            }
+          ]
+        },
+        "y": {
+          "kind": "linear",
+          "lo": 2.5216,
+          "hi": 13.3184,
+          "p0": 298.1732,
+          "p1": 226.0366,
+          "label": "y (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 4,
+              "label": "4",
+              "pos": 288.2956
+            },
+            {
+              "value": 6,
+              "label": "6",
+              "pos": 274.933
+            },
+            {
+              "value": 8,
+              "label": "8",
+              "pos": 261.5704
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 248.2078
+            },
+            {
+              "value": 12,
+              "label": "12",
+              "pos": 234.8452
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "series": "IV",
+      "rect": [
+        258.858,
+        226.037,
+        453.717,
+        298.173
+      ],
+      "axes": {
+        "x": {
+          "kind": "linear",
+          "lo": 3.1,
+          "hi": 19.9,
+          "p0": 258.8583,
+          "p1": 453.7165,
+          "label": "x (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 5,
+              "label": "5",
+              "pos": 280.8958
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 338.8893
+            },
+            {
+              "value": 15,
+              "label": "15",
+              "pos": 396.8829
+            }
+          ]
+        },
+        "y": {
+          "kind": "linear",
+          "lo": 2.5216,
+          "hi": 13.3184,
+          "p0": 298.1732,
+          "p1": 226.0366,
+          "label": "y (unit not specified)",
+          "unit": null,
+          "ticks": [
+            {
+              "value": 4,
+              "label": "4",
+              "pos": 288.2956
+            },
+            {
+              "value": 6,
+              "label": "6",
+              "pos": 274.933
+            },
+            {
+              "value": 8,
+              "label": "8",
+              "pos": 261.5704
+            },
+            {
+              "value": 10,
+              "label": "10",
+              "pos": 248.2078
+            },
+            {
+              "value": 12,
+              "label": "12",
+              "pos": 234.8452
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "series": [
+    {
+      "index": 0,
+      "name": "I",
+      "color": "#0072B2",
+      "marker": "circle",
+      "n": 11
+    },
+    {
+      "index": 1,
+      "name": "II",
+      "color": "#D55E00",
+      "marker": "square",
+      "n": 11
+    },
+    {
+      "index": 2,
+      "name": "III",
+      "color": "#009E73",
+      "marker": "triangle",
+      "n": 11
+    },
+    {
+      "index": 3,
+      "name": "IV",
+      "color": "#CC79A7",
+      "marker": "diamond",
+      "n": 11
+    }
+  ],
+  "legend": {
+    "x": 14,
+    "y": 59.9,
+    "max_width": 437.71653543307093,
+    "items": [
+      {
+        "index": 0,
+        "label": "I",
+        "color": "#0072B2",
+        "marker": "circle",
+        "x": 14,
+        "y": 59.9,
+        "width": 32.4022,
+        "swatch_id": "legend-swatch-0",
+        "label_id": "legend-label-0"
+      },
+      {
+        "index": 1,
+        "label": "II",
+        "color": "#D55E00",
+        "marker": "square",
+        "x": 46.4022,
+        "y": 59.9,
+        "width": 36.8044,
+        "swatch_id": "legend-swatch-1",
+        "label_id": "legend-label-1"
+      },
+      {
+        "index": 2,
+        "label": "III",
+        "color": "#009E73",
+        "marker": "triangle",
+        "x": 83.20660000000001,
+        "y": 59.9,
+        "width": 41.2066,
+        "swatch_id": "legend-swatch-2",
+        "label_id": "legend-label-2"
+      },
+      {
+        "index": 3,
+        "label": "IV",
+        "color": "#CC79A7",
+        "marker": "diamond",
+        "x": 124.41320000000002,
+        "y": 59.9,
+        "width": 36.8044,
+        "swatch_id": "legend-swatch-3",
+        "label_id": "legend-label-3"
+      }
+    ],
+    "height": 12.0,
+    "rows": 1
+  },
+  "points": [
+    {
+      "id": "pt-0-0",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 0.0,
+      "x": 10.0,
+      "y": 8.04,
+      "cx": 126.031,
+      "cy": 145.167
+    },
+    {
+      "id": "pt-0-1",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 1.0,
+      "x": 8.0,
+      "y": 6.95,
+      "cx": 102.834,
+      "cy": 152.449
+    },
+    {
+      "id": "pt-0-2",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 2.0,
+      "x": 13.0,
+      "y": 7.58,
+      "cx": 160.827,
+      "cy": 148.24
+    },
+    {
+      "id": "pt-0-3",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 3.0,
+      "x": 9.0,
+      "y": 8.81,
+      "cx": 114.432,
+      "cy": 140.022
+    },
+    {
+      "id": "pt-0-4",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 4.0,
+      "x": 11.0,
+      "y": 8.33,
+      "cx": 137.63,
+      "cy": 143.229
+    },
+    {
+      "id": "pt-0-5",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 5.0,
+      "x": 14.0,
+      "y": 9.96,
+      "cx": 172.426,
+      "cy": 132.338
+    },
+    {
+      "id": "pt-0-6",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 6.0,
+      "x": 6.0,
+      "y": 7.24,
+      "cx": 79.636,
+      "cy": 150.512
+    },
+    {
+      "id": "pt-0-7",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 7.0,
+      "x": 4.0,
+      "y": 4.26,
+      "cx": 56.439,
+      "cy": 170.422
+    },
+    {
+      "id": "pt-0-8",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 8.0,
+      "x": 12.0,
+      "y": 10.84,
+      "cx": 149.228,
+      "cy": 126.459
+    },
+    {
+      "id": "pt-0-9",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 9.0,
+      "x": 7.0,
+      "y": 4.82,
+      "cx": 91.235,
+      "cy": 166.68
+    },
+    {
+      "id": "pt-0-10",
+      "panel": 0,
+      "series": "I",
+      "series_index": 0,
+      "row_id": 10.0,
+      "x": 5.0,
+      "y": 5.68,
+      "cx": 68.038,
+      "cy": 160.934
+    },
+    {
+      "id": "pt-1-0",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 11.0,
+      "x": 10.0,
+      "y": 9.14,
+      "cx": 338.889,
+      "cy": 137.817
+    },
+    {
+      "id": "pt-1-1",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 12.0,
+      "x": 8.0,
+      "y": 8.14,
+      "cx": 315.692,
+      "cy": 144.498
+    },
+    {
+      "id": "pt-1-2",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 13.0,
+      "x": 13.0,
+      "y": 8.74,
+      "cx": 373.685,
+      "cy": 140.49
+    },
+    {
+      "id": "pt-1-3",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 14.0,
+      "x": 9.0,
+      "y": 8.77,
+      "cx": 327.291,
+      "cy": 140.289
+    },
+    {
+      "id": "pt-1-4",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 15.0,
+      "x": 11.0,
+      "y": 9.26,
+      "cx": 350.488,
+      "cy": 137.015
+    },
+    {
+      "id": "pt-1-5",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 16.0,
+      "x": 14.0,
+      "y": 8.1,
+      "cx": 385.284,
+      "cy": 144.766
+    },
+    {
+      "id": "pt-1-6",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 17.0,
+      "x": 6.0,
+      "y": 6.13,
+      "cx": 292.495,
+      "cy": 157.928
+    },
+    {
+      "id": "pt-1-7",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 18.0,
+      "x": 4.0,
+      "y": 3.1,
+      "cx": 269.297,
+      "cy": 178.172
+    },
+    {
+      "id": "pt-1-8",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 19.0,
+      "x": 12.0,
+      "y": 9.13,
+      "cx": 362.087,
+      "cy": 137.884
+    },
+    {
+      "id": "pt-1-9",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 20.0,
+      "x": 7.0,
+      "y": 7.26,
+      "cx": 304.093,
+      "cy": 150.378
+    },
+    {
+      "id": "pt-1-10",
+      "panel": 1,
+      "series": "II",
+      "series_index": 1,
+      "row_id": 21.0,
+      "x": 5.0,
+      "y": 4.74,
+      "cx": 280.896,
+      "cy": 167.215
+    },
+    {
+      "id": "pt-2-0",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 22.0,
+      "x": 10.0,
+      "y": 7.46,
+      "cx": 126.031,
+      "cy": 265.178
+    },
+    {
+      "id": "pt-2-1",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 23.0,
+      "x": 8.0,
+      "y": 6.77,
+      "cx": 102.834,
+      "cy": 269.788
+    },
+    {
+      "id": "pt-2-2",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 24.0,
+      "x": 13.0,
+      "y": 12.74,
+      "cx": 160.827,
+      "cy": 229.901
+    },
+    {
+      "id": "pt-2-3",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 25.0,
+      "x": 9.0,
+      "y": 7.11,
+      "cx": 114.432,
+      "cy": 267.517
+    },
+    {
+      "id": "pt-2-4",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 26.0,
+      "x": 11.0,
+      "y": 7.81,
+      "cx": 137.63,
+      "cy": 262.84
+    },
+    {
+      "id": "pt-2-5",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 27.0,
+      "x": 14.0,
+      "y": 8.84,
+      "cx": 172.426,
+      "cy": 255.958
+    },
+    {
+      "id": "pt-2-6",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 28.0,
+      "x": 6.0,
+      "y": 6.08,
+      "cx": 79.636,
+      "cy": 274.399
+    },
+    {
+      "id": "pt-2-7",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 29.0,
+      "x": 4.0,
+      "y": 5.39,
+      "cx": 56.439,
+      "cy": 279.009
+    },
+    {
+      "id": "pt-2-8",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 30.0,
+      "x": 12.0,
+      "y": 8.15,
+      "cx": 149.228,
+      "cy": 260.568
+    },
+    {
+      "id": "pt-2-9",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 31.0,
+      "x": 7.0,
+      "y": 6.42,
+      "cx": 91.235,
+      "cy": 272.127
+    },
+    {
+      "id": "pt-2-10",
+      "panel": 2,
+      "series": "III",
+      "series_index": 2,
+      "row_id": 32.0,
+      "x": 5.0,
+      "y": 5.73,
+      "cx": 68.038,
+      "cy": 276.737
+    },
+    {
+      "id": "pt-3-0",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 33.0,
+      "x": 8.0,
+      "y": 6.58,
+      "cx": 315.692,
+      "cy": 271.058
+    },
+    {
+      "id": "pt-3-1",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 34.0,
+      "x": 8.0,
+      "y": 5.76,
+      "cx": 315.692,
+      "cy": 276.537
+    },
+    {
+      "id": "pt-3-2",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 35.0,
+      "x": 8.0,
+      "y": 7.71,
+      "cx": 315.692,
+      "cy": 263.508
+    },
+    {
+      "id": "pt-3-3",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 36.0,
+      "x": 8.0,
+      "y": 8.84,
+      "cx": 315.692,
+      "cy": 255.958
+    },
+    {
+      "id": "pt-3-4",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 37.0,
+      "x": 8.0,
+      "y": 8.47,
+      "cx": 315.692,
+      "cy": 258.43
+    },
+    {
+      "id": "pt-3-5",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 38.0,
+      "x": 8.0,
+      "y": 7.04,
+      "cx": 315.692,
+      "cy": 267.984
+    },
+    {
+      "id": "pt-3-6",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 39.0,
+      "x": 8.0,
+      "y": 5.25,
+      "cx": 315.692,
+      "cy": 279.944
+    },
+    {
+      "id": "pt-3-7",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 40.0,
+      "x": 19.0,
+      "y": 12.5,
+      "cx": 443.278,
+      "cy": 231.505
+    },
+    {
+      "id": "pt-3-8",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 41.0,
+      "x": 8.0,
+      "y": 5.56,
+      "cx": 315.692,
+      "cy": 277.873
+    },
+    {
+      "id": "pt-3-9",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 42.0,
+      "x": 8.0,
+      "y": 7.91,
+      "cx": 315.692,
+      "cy": 262.172
+    },
+    {
+      "id": "pt-3-10",
+      "panel": 3,
+      "series": "IV",
+      "series_index": 3,
+      "row_id": 43.0,
+      "x": 8.0,
+      "y": 6.89,
+      "cx": 315.692,
+      "cy": 268.987
+    }
+  ],
+  "bars": [],
+  "boxes": [],
+  "bins": [],
+  "cells": [],
+  "stats": {
+    "fit": {
+      "I": {
+        "slope": 0.5000909090909091,
+        "intercept": 3.0000909090909085,
+        "r": 0.81642051634484,
+        "r2": 0.666542459508775,
+        "p": 0.0021696288730787823,
+        "n": 11
+      },
+      "II": {
+        "slope": 0.5,
+        "intercept": 3.000909090909091,
+        "r": 0.8162365060002428,
+        "r2": 0.6662420337274844,
+        "p": 0.002178816236910794,
+        "n": 11
+      },
+      "III": {
+        "slope": 0.49972727272727274,
+        "intercept": 3.0024545454545457,
+        "r": 0.8162867394895981,
+        "r2": 0.6663240410665592,
+        "p": 0.0021763052792280278,
+        "n": 11
+      },
+      "IV": {
+        "slope": 0.4999090909090909,
+        "intercept": 3.0017272727272726,
+        "r": 0.8165214368885029,
+        "r2": 0.6667072568984653,
+        "p": 0.002164602347197213,
+        "n": 11
+      }
+    }
+  },
+  "units_unspecified": [
+    "x",
+    "y"
+  ],
+  "notes": [
+    "Source: anscombe.csv (n = 44 rows, 3 columns; sha256 31b88896835ec71f...); 44 rows used after cleaning (duplicates 0, missing 0, outliers 0).",
+    "Units: at least one axis unit is not stated in the input, so the axis label says 'unit not specified' instead of inventing one.",
+    "Trend lines: ordinary least squares per series; p is the two-sided Student-t test of slope = 0; R² is the coefficient of determination.",
+    "Vector figure: text is live <text>, colours are hex fills, no raster image or embedded font."
+  ],
+  "checks": {
+    "text_is_live": true,
+    "raster_embedded": false,
+    "palette": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7"
+    ]
+  }
+}
