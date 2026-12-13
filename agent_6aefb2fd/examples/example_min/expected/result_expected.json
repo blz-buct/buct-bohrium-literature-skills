@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "case_id": "example-enzyme-assay",
+  "expected_status": "completed",
+  "tolerance": 1e-6,
+  "primary": {
+    "test": "welch_t",
+    "groups": ["Control", "Inhibitor"],
+    "group_sizes": [15, 12],
+    "means": {"Control": 41.9666666667, "Inhibitor": 38.4166666667},
+    "statistic_name": "t",
+    "statistic": 6.8703178514,
+    "df": 23.9019827785,
+    "p_value": 4.273e-07,
+    "mean_difference": 3.55,
+    "ci95_difference": [2.4833200623, 4.6166799377],
+    "effect_size": {"name": "cohens_d", "value": 2.655175182, "hedges_g": 2.574715328,
+                    "magnitude": "large"},
+    "significant": true,
+    "direction": "higher"
+  },
+  "cleaning_counts": {
+    "rows_loaded": 32,
+    "duplicates_removed": 2,
+    "rows_after_dedupe": 30,
+    "excluded_missing": 2,
+    "excluded_unparseable": 0,
+    "excluded_out_of_range": 1,
+    "excluded_outlier": 0,
+    "rows_analyzed": 27,
+    "excluded_total": 5
+  },
+  "claim_ids": ["C1", "C2", "C3", "C10", "C11", "C90", "C91"],
+  "expected_units": {"descriptive mean": "U/mL", "descriptive sd": "U/mL",
+                     "descriptive n": "", "t": "", "p_value": "", "df": "",
+                     "mean_difference": "U/mL", "cohens_d": ""},
+  "expected_chart": "box",
+  "sds": {"Control": 1.3478377746, "Inhibitor": 1.3231047051},
+  "se_difference": 0.5167155402,
+  "note": "独立复算：diff=41.9666667-38.4166667=3.55；se=sqrt(s1^2/15+s2^2/12)=0.5167155；t=3.55/0.5167155=6.8703179；df=23.9020；p=4.273e-07；sp=1.337011，cohens_d=2.6551752；hedges_g=d*(1-3/(4*27-9))=2.5747153。"
+}
