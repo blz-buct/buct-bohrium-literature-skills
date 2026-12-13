@@ -1,0 +1,15 @@
+{
+  "case_id": "C03-DEMO",
+  "mode": "maintain",
+  "id_prefix": "PM",
+  "domain": "材料科学",
+  "subfield": "多孔碳材料",
+  "materials": {
+    "task": "task.md",
+    "brief": "brief.json",
+    "sources": "sources.json",
+    "existing_library": "existing-library.json",
+    "existing_evidence": "existing-evidence.json",
+    "change_requests": "change-requests.json"
+  }
+}

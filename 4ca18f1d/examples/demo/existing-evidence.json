@@ -1,0 +1,26 @@
+[
+  {
+    "id": "E-OLD-001",
+    "term_id": "T-OLD-001",
+    "source_id": "S-001",
+    "quote": "| 孔容 | pore volume | 单位质量材料内部孔隙的总体积 | 指总孔容，需与微孔孔容区分 |"
+  },
+  {
+    "id": "E-OLD-002",
+    "term_id": "T-OLD-002",
+    "source_id": "S-001",
+    "quote": "多孔材料的孔容（pore volume）是单位质量材料内部孔隙的总体积；使用边界：指总孔容，需与微孔孔容区分。"
+  },
+  {
+    "id": "E-OLD-003",
+    "term_id": "T-OLD-003",
+    "source_id": "S-002",
+    "quote": "孔径（pore size）是单个孔隙的等效直径，需与孔径分布区分，不能与孔容混用。"
+  },
+  {
+    "id": "E-OLD-004",
+    "term_id": "T-OLD-004",
+    "source_id": "S-002",
+    "quote": "回滞环（hysteresis loop）是吸附支与脱附支不重合的现象，仅适用于介孔材料的氮气吸附等温线。"
+  }
+]

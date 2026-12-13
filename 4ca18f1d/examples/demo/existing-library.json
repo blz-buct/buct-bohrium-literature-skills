@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T-OLD-001",
+    "zh": "孔容",
+    "en": "pore volume",
+    "aliases": ["孔体积", "PV"],
+    "definition": "单位质量材料内部孔隙的总体积",
+    "usage_boundary": "指总孔容",
+    "review_status": "verified"
+  },
+  {
+    "id": "T-OLD-002",
+    "zh": "孔体积",
+    "en": "pore volume",
+    "aliases": [],
+    "definition": null,
+    "usage_boundary": null,
+    "review_status": "verified"
+  },
+  {
+    "id": "T-OLD-003",
+    "zh": "孔容",
+    "en": "pore size",
+    "aliases": [],
+    "definition": "孔容即孔径",
+    "usage_boundary": "仅指孔径",
+    "review_status": "verified"
+  },
+  {
+    "id": "T-OLD-004",
+    "zh": "回滞环",
+    "en": "hysteresis loop",
+    "aliases": [],
+    "definition": "吸附支与脱附支不重合的现象",
+    "usage_boundary": "仅适用于介孔材料",
+    "review_status": "verified"
+  }
+]

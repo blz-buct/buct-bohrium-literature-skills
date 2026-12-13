@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "source_id": "S-001",
+      "title": "[合成演示] 多孔碳材料术语与表征方法（术语表摘录）",
+      "authors": "示例作者（合成）",
+      "year": 2026,
+      "locator": "examples/demo/source-cards/S-001.md（合成演示，不对应真实出版信息）",
+      "source_type": "合成演示材料",
+      "language": "zh",
+      "file": "source-cards/S-001.md",
+      "read_scope": "全文"
+    },
+    {
+      "source_id": "S-002",
+      "title": "[合成演示] 氮气吸附表征实验记录（第 3 节）",
+      "authors": "示例作者（合成）",
+      "year": 2026,
+      "locator": "examples/demo/source-cards/S-002.md（合成演示，不对应真实出版信息）",
+      "source_type": "合成演示材料",
+      "language": "zh",
+      "file": "source-cards/S-002.md",
+      "read_scope": "全文"
+    }
+  ]
+}

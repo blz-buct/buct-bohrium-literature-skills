@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P-001",
+    "zh": "微孔填充",
+    "en": "micropore filling",
+    "reason_code": "definition_missing",
+    "reason": "已找到“微孔填充 / micropore filling”的配对，但原文没有给出可用于界定含义的表述。",
+    "status": "unverified",
+    "source_id": "S-002",
+    "file": "source-cards/S-002.md",
+    "location": "正文摘录 / 第7段 / L18",
+    "quote": "微孔填充（micropore filling）在低压区出现，本材料未给出可引用的定义。",
+    "related_old_id": null,
+    "request_id": null
+  },
+  {
+    "id": "P-002",
+    "zh": "孔容",
+    "en": "pore size",
+    "reason_code": "concept_mismatch",
+    "reason": "旧表把“孔容”对应到 pore size；材料中 pore size 是“孔径”的英文，孔容对应 pore volume，属于概念不对应而非同义词。",
+    "status": "concept_mismatch",
+    "source_id": "S-001",
+    "file": "source-cards/S-001.md",
+    "location": "术语表 / 第1段 / L12",
+    "quote": "| 孔径 | pore size | 单个孔隙的等效直径 | 需与孔径分布区分，不能与孔容混用 |",
+    "related_old_id": "T-OLD-003",
+    "request_id": "R-003"
+  }
+]

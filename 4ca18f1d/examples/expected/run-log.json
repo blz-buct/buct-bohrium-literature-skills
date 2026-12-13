@@ -1,0 +1,202 @@
+[
+  {
+    "step": 1,
+    "action": "read",
+    "target": "case.json",
+    "result": "ok",
+    "detail": "case_id=C03-DEMO mode=maintain",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 2,
+    "action": "read",
+    "target": "task.md",
+    "result": "ok",
+    "detail": "193 chars",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 3,
+    "action": "read",
+    "target": "brief.json",
+    "result": "ok",
+    "detail": "keys=concepts,disambiguation,domain,exclusions,scope_note,subfield,target_count",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 4,
+    "action": "read",
+    "target": "sources.json",
+    "result": "ok",
+    "detail": "",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 5,
+    "action": "read",
+    "target": "source-cards/S-001.md",
+    "result": "ok",
+    "detail": "499 chars",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 6,
+    "action": "read",
+    "target": "source-cards/S-002.md",
+    "result": "ok",
+    "detail": "513 chars",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 7,
+    "action": "read",
+    "target": "existing-library.json",
+    "result": "ok",
+    "detail": "4 entries",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 8,
+    "action": "read",
+    "target": "existing-evidence.json",
+    "result": "ok",
+    "detail": "4 entries",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 9,
+    "action": "read",
+    "target": "change-requests.json",
+    "result": "ok",
+    "detail": "3 requests",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 10,
+    "action": "extract",
+    "target": "brief.json#concepts",
+    "result": "ok",
+    "detail": "concepts=7 verified=6 pending=1",
+    "tool": "python-stdlib"
+  },
+  {
+    "action": "reconcile",
+    "target": "existing-library.json#T-OLD-001",
+    "result": "adopted",
+    "detail": "stable ID kept for 孔容 / pore volume",
+    "step": 11,
+    "tool": "python-stdlib"
+  },
+  {
+    "action": "reconcile",
+    "target": "existing-library.json#T-OLD-002",
+    "result": "merge_candidate",
+    "detail": "alias '孔体积' -> T-OLD-001, pending explicit change record",
+    "step": 12,
+    "tool": "python-stdlib"
+  },
+  {
+    "action": "reconcile",
+    "target": "existing-library.json#T-OLD-003",
+    "result": "concept_mismatch",
+    "detail": "en 'pore size' does not match evidence-backed 'pore volume'",
+    "step": 13,
+    "tool": "python-stdlib"
+  },
+  {
+    "action": "reconcile",
+    "target": "existing-library.json#T-OLD-004",
+    "result": "adopted",
+    "detail": "stable ID kept for 回滞环 / hysteresis loop",
+    "step": 14,
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 15,
+    "action": "changes",
+    "target": "change-requests.json",
+    "result": "ok",
+    "detail": "applied=3",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 16,
+    "action": "write",
+    "target": "terms.json",
+    "result": "ok",
+    "detail": "6 terms",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 17,
+    "action": "write",
+    "target": "pending.json",
+    "result": "ok",
+    "detail": "2 pending",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 18,
+    "action": "write",
+    "target": "sources.json",
+    "result": "ok",
+    "detail": "2 sources",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 19,
+    "action": "write",
+    "target": "evidence.json",
+    "result": "ok",
+    "detail": "10 evidence",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 20,
+    "action": "write",
+    "target": "changes.json",
+    "result": "ok",
+    "detail": "8 changes",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 21,
+    "action": "write",
+    "target": "summary.md",
+    "result": "ok",
+    "detail": "947 chars",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 22,
+    "action": "note",
+    "target": "change-requests.json",
+    "result": "ok",
+    "detail": "merge T-OLD-002 -> T-OLD-001 applied",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 23,
+    "action": "note",
+    "target": "change-requests.json",
+    "result": "ok",
+    "detail": "update T-OLD-001.usage_boundary applied",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 24,
+    "action": "note",
+    "target": "change-requests.json",
+    "result": "ok",
+    "detail": "flag_mismatch T-OLD-003 recorded",
+    "tool": "python-stdlib"
+  },
+  {
+    "step": 25,
+    "action": "self-check",
+    "target": "quotes",
+    "result": "ok",
+    "detail": "10 quotes located verbatim",
+    "tool": "python-stdlib"
+  }
+]
