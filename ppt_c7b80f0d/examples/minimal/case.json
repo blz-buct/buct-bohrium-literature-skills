@@ -1,0 +1,22 @@
+{
+  "case_id": "example-specdec-001",
+  "title": "Speculative Decoding for Low-Latency LLM Serving",
+  "language": "en",
+  "audience": "systems researchers",
+  "duration_minutes": 8,
+  "slide_count": { "min": 6, "max": 6 },
+  "materials": [
+    { "id": "paper", "path": "materials/paper.md", "kind": "markdown" }
+  ],
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "main_result",
+      "evidence_map",
+      "render_record",
+      "uncertainty"
+    ],
+    "notes": "Example contract. The organizer case may add or rename fields; assemble_result.py copies every declared field."
+  }
+}
