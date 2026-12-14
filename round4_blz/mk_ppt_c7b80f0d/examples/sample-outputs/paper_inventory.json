@@ -1,0 +1,442 @@
+{
+  "source_file": "sample-paper.md",
+  "pages": 1,
+  "characters": 3284,
+  "sections": [
+    {
+      "heading": "Abstract",
+      "page": 1
+    },
+    {
+      "heading": "1. Introduction",
+      "page": 1
+    },
+    {
+      "heading": "2. Methods",
+      "page": 1
+    },
+    {
+      "heading": "3. Results",
+      "page": 1
+    },
+    {
+      "heading": "3.1 Removal performance",
+      "page": 1
+    },
+    {
+      "heading": "3.2 Regeneration and pilot test",
+      "page": 1
+    },
+    {
+      "heading": "4. Discussion",
+      "page": 1
+    },
+    {
+      "heading": "5. Conclusions",
+      "page": 1
+    },
+    {
+      "heading": "210 USD per tonne, and survives five regeneration cycles at 81.7%",
+      "page": 1
+    }
+  ],
+  "figures": [
+    {
+      "ref": "Fig. 1",
+      "pages": [
+        1
+      ],
+      "caption": "Fig. 1 Synthesis route of BIC and scanning electron micrograph showing"
+    },
+    {
+      "ref": "Fig. 2",
+      "pages": [
+        1
+      ],
+      "caption": "Fig. 2 Phosphate removal versus time at 2 g/L dose, 50 mg/L initial"
+    },
+    {
+      "ref": "Fig. 3",
+      "pages": [
+        1
+      ],
+      "caption": "Fig. 3 Removal efficiency over five regeneration cycles (0.1 mol/L"
+    }
+  ],
+  "tables": [
+    {
+      "ref": "Table 1",
+      "pages": [
+        1
+      ],
+      "caption": "Table 1 Comparison of adsorbents at 2 g/L, 30 min, pH 6.5."
+    }
+  ],
+  "numbers": [
+    {
+      "token": "92.4%",
+      "page": 1
+    },
+    {
+      "token": "30 min",
+      "page": 1
+    },
+    {
+      "token": "2 g/L",
+      "page": 1
+    },
+    {
+      "token": "81.7%",
+      "page": 1
+    },
+    {
+      "token": "14",
+      "page": 1
+    },
+    {
+      "token": "0.5 mg/L",
+      "page": 1
+    },
+    {
+      "token": "1",
+      "page": 1
+    },
+    {
+      "token": "2",
+      "page": 1
+    },
+    {
+      "token": "8 mg/L",
+      "page": 1
+    },
+    {
+      "token": "0.5 mg/L",
+      "page": 1
+    },
+    {
+      "token": "40%",
+      "page": 1
+    },
+    {
+      "token": "2",
+      "page": 1
+    },
+    {
+      "token": "500 °C",
+      "page": 1
+    },
+    {
+      "token": "2 h",
+      "page": 1
+    },
+    {
+      "token": "18.6%",
+      "page": 1
+    },
+    {
+      "token": "50 mg/L",
+      "page": 1
+    },
+    {
+      "token": "6.5",
+      "page": 1
+    },
+    {
+      "token": "25 °C",
+      "page": 1
+    },
+    {
+      "token": "1",
+      "page": 1
+    },
+    {
+      "token": "1",
+      "page": 1
+    },
+    {
+      "token": "3",
+      "page": 1
+    },
+    {
+      "token": "3.1",
+      "page": 1
+    },
+    {
+      "token": "2 g/L",
+      "page": 1
+    },
+    {
+      "token": "92.4%",
+      "page": 1
+    },
+    {
+      "token": "30 min",
+      "page": 1
+    },
+    {
+      "token": "38.1%",
+      "page": 1
+    },
+    {
+      "token": "67.3%",
+      "page": 1
+    },
+    {
+      "token": "2",
+      "page": 1
+    },
+    {
+      "token": "24.8 mg",
+      "page": 1
+    },
+    {
+      "token": "85%",
+      "page": 1
+    },
+    {
+      "token": "5",
+      "page": 1
+    },
+    {
+      "token": "8",
+      "page": 1
+    },
+    {
+      "token": "54.2%",
+      "page": 1
+    },
+    {
+      "token": "10",
+      "page": 1
+    },
+    {
+      "token": "2",
+      "page": 1
+    },
+    {
+      "token": "2 g/L",
+      "page": 1
+    },
+    {
+      "token": "50 mg/L",
+      "page": 1
+    },
+    {
+      "token": "6.5",
+      "page": 1
+    },
+    {
+      "token": "25 °C",
+      "page": 1
+    },
+    {
+      "token": "3",
+      "page": 1
+    },
+    {
+      "token": "1",
+      "page": 1
+    },
+    {
+      "token": "2 g/L",
+      "page": 1
+    },
+    {
+      "token": "30 min",
+      "page": 1
+    },
+    {
+      "token": "6.5",
+      "page": 1
+    },
+    {
+      "token": "92.4",
+      "page": 1
+    },
+    {
+      "token": "24.8",
+      "page": 1
+    },
+    {
+      "token": "210",
+      "page": 1
+    },
+    {
+      "token": "38.1",
+      "page": 1
+    },
+    {
+      "token": "9.6",
+      "page": 1
+    },
+    {
+      "token": "150",
+      "page": 1
+    },
+    {
+      "token": "67.3",
+      "page": 1
+    },
+    {
+      "token": "17.9",
+      "page": 1
+    },
+    {
+      "token": "3.2",
+      "page": 1
+    },
+    {
+      "token": "0.1 mol/L",
+      "page": 1
+    },
+    {
+      "token": "81.7%",
+      "page": 1
+    },
+    {
+      "token": "3",
+      "page": 1
+    },
+    {
+      "token": "14",
+      "page": 1
+    },
+    {
+      "token": "3.9 mg/L",
+      "page": 1
+    },
+    {
+      "token": "0.5 mg/L",
+      "page": 1
+    },
+    {
+      "token": "11",
+      "page": 1
+    },
+    {
+      "token": "0.8 mg/L",
+      "page": 1
+    },
+    {
+      "token": "14",
+      "page": 1
+    },
+    {
+      "token": "3",
+      "page": 1
+    },
+    {
+      "token": "0.1 mol/L",
+      "page": 1
+    },
+    {
+      "token": "1 h",
+      "page": 1
+    },
+    {
+      "token": "80%",
+      "page": 1
+    },
+    {
+      "token": "4",
+      "page": 1
+    },
+    {
+      "token": "38.1%",
+      "page": 1
+    },
+    {
+      "token": "92.4%",
+      "page": 1
+    },
+    {
+      "token": "54.2%",
+      "page": 1
+    },
+    {
+      "token": "10",
+      "page": 1
+    },
+    {
+      "token": "11",
+      "page": 1
+    },
+    {
+      "token": "0.3 mg/L",
+      "page": 1
+    },
+    {
+      "token": "14",
+      "page": 1
+    },
+    {
+      "token": "5",
+      "page": 1
+    },
+    {
+      "token": "92.4%",
+      "page": 1
+    },
+    {
+      "token": "30 min",
+      "page": 1
+    },
+    {
+      "token": "2 g/L",
+      "page": 1
+    },
+    {
+      "token": "210",
+      "page": 1
+    },
+    {
+      "token": "81.7%",
+      "page": 1
+    }
+  ],
+  "unique_number_tokens": [
+    "0.1 mol/L",
+    "0.3 mg/L",
+    "0.5 mg/L",
+    "0.8 mg/L",
+    "1",
+    "1 h",
+    "10",
+    "11",
+    "14",
+    "150",
+    "17.9",
+    "18.6%",
+    "2",
+    "2 g/L",
+    "2 h",
+    "210",
+    "24.8",
+    "24.8 mg",
+    "25 °C",
+    "3",
+    "3.1",
+    "3.2",
+    "3.9 mg/L",
+    "30 min",
+    "38.1",
+    "38.1%",
+    "4",
+    "40%",
+    "5",
+    "50 mg/L",
+    "500 °C",
+    "54.2%",
+    "6.5",
+    "67.3",
+    "67.3%",
+    "8",
+    "8 mg/L",
+    "80%",
+    "81.7%",
+    "85%",
+    "9.6",
+    "92.4",
+    "92.4%"
+  ]
+}
