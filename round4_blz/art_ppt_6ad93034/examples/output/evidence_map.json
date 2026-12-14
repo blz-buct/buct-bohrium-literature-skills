@@ -2,7 +2,7 @@
   "schema": "academic-deck.evidence-map/1.0",
   "case_id": "example-evidence-deck-001",
   "deck_title": "面向小样本的学术文献证据抽取：一个可复核的基线",
-  "generated_at": "2026-12-14T04:04:12Z",
+  "generated_at": "2026-12-14T04:13:04Z",
   "rule": "Every claim is a verbatim quote from the source material; no number is recomputed or rounded by this tool.",
   "slides": [
     {

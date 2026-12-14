@@ -2,7 +2,7 @@
   "schema": "academic-deck.result/1.0",
   "case_id": "example-evidence-deck-001",
   "status": "PASS",
-  "generated_at": "2026-12-14T04:04:13Z",
+  "generated_at": "2026-12-14T04:13:04Z",
   "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
   "summary": "面向小样本的学术文献证据抽取：一个可复核的基线 — 8 slides, generate mode, 22 evidence claims, generated 2026-12-14. Status PASS. Deliverables: deck.pptx, deck_plan.json, evidence_map.json, outline.json, check_report.json, summary.md.",
   "language": "zh",
@@ -11,7 +11,7 @@
     "exists": true,
     "path": "deck.pptx",
     "bytes": 55226,
-    "sha256": "a1376b1692583ca62b78764f515ef6223b8185fa3c919dab06636a89c461918c",
+    "sha256": "45b39f882f3d75d779054b5142b1c128f6b1b8004074286308dec91dd0c3c6d2",
     "backend": "python-pptx",
     "slides": 8,
     "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
@@ -97,49 +97,55 @@
       "path": "deck.pptx",
       "kind": "deck",
       "bytes": 55226,
-      "sha256": "a1376b1692583ca62b78764f515ef6223b8185fa3c919dab06636a89c461918c"
+      "sha256": "45b39f882f3d75d779054b5142b1c128f6b1b8004074286308dec91dd0c3c6d2"
     },
     {
       "path": "deck_plan.json",
       "kind": "plan",
       "bytes": 18901,
-      "sha256": "4ade7464b229aac991966196d0c32a37cc4ce3555e20925d4a5a4d693514b384"
+      "sha256": "2036042a83b112fcc4520576b4141a55874b8d8ac07150b60936891516ed100d"
     },
     {
       "path": "evidence_map.json",
       "kind": "evidence",
       "bytes": 9461,
-      "sha256": "fa8e279bf67d34547cd68508f9aa4b4ad83bcafec973162a9c8d9cd08adba4c1"
+      "sha256": "29ba40c287379ea4624dee79443ea73e2aa72b7dccbfbde3a46cb07202a09847"
     },
     {
       "path": "outline.json",
       "kind": "outline",
       "bytes": 18193,
-      "sha256": "aec82d5162473eabeac45a4be974919ff9447e2f2af1a0a99aea550a3da20c4c"
+      "sha256": "2f3a34adcd0c8d7fbe35ace4f7dccdd5052084edda79d1fa3f57f116aa8a536e"
     },
     {
       "path": "check_report.json",
       "kind": "verification",
       "bytes": 4421,
-      "sha256": "a001239e16e4ac67ccc55cdf3dab3eb4fda0aa86a0f6718110a9ee70f4b1e1ee"
+      "sha256": "075c19fb3cd8b70a643d91338d35b0f0a749e7d8626b922e8829c3c91d950b3e"
+    },
+    {
+      "path": "summary.md",
+      "kind": "summary",
+      "bytes": 2054,
+      "sha256": "23bb4254adc852231593b660f75422d811aff0be33555e4a4e605862f29fb392"
     },
     {
       "path": "change_log.json",
       "kind": "log",
       "bytes": 369,
-      "sha256": "bf61b5aad0dcaf9b5fa6900b520b7b1e954c9f7cbb9be43d4f5ce1cd08cdfdf2"
+      "sha256": "b202f92d1a7eddc2d3527dd02a2f9f69369b057d0a999fbe827eb18cb70eb17b"
     },
     {
       "path": "preview/manifest.json",
       "kind": "preview",
       "bytes": 730,
-      "sha256": "0f57345492e8c7c483994767adc8ebb404549bb35a1364fce9eac80ba1c66ecb"
+      "sha256": "e198933ffc398904fdcf3046a8e5b525a881d3ff3eab3aa402e622af12528bba"
     },
     {
       "path": "usage.json",
       "kind": "usage",
       "bytes": 333,
-      "sha256": "f5f219bf2b94bf6a405e5477b8a0016891b9b7f4198daff4bfe7d2d1ec395138"
+      "sha256": "6936e10b5a39f707da8a6053130d7a1e2943368d76882d55a0f77a38338597d6"
     },
     {
       "path": "preview/slide-01.png",
@@ -297,7 +303,7 @@
   },
   "preview": {
     "schema": "academic-deck.preview/1.0",
-    "generated_at": "2026-12-14T04:04:13Z",
+    "generated_at": "2026-12-14T04:13:04Z",
     "pptx": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_6ad93034\\examples\\output\\deck.pptx",
     "method": "schematic",
     "fidelity": "low (schematic drawing from plan, NOT a PowerPoint render)",

@@ -1,6 +1,6 @@
 {
   "schema": "academic-deck.change-log/1.0",
-  "generated_at": "2026-12-14T04:04:13Z",
+  "generated_at": "2026-12-14T04:13:04Z",
   "mode": "generate",
   "backend": "python-pptx",
   "template": null,
@@ -14,5 +14,5 @@
     }
   ],
   "warnings": [],
-  "duration_s": 0.41
+  "duration_s": 0.43
 }

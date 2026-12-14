@@ -4,7 +4,7 @@
 - status: **PASS**
 - mode: generate
 - slides: 8
-- generated: 2026-12-14T04:04:13Z
+- generated: 2026-12-14T04:13:04Z
 
 ## Deliverables
 
@@ -15,6 +15,7 @@
 | `evidence_map.json` | 9461 |
 | `outline.json` | 18193 |
 | `check_report.json` | 4421 |
+| `summary.md` | 2054 |
 | `change_log.json` | 369 |
 | `preview/manifest.json` | 730 |
 | `usage.json` | 333 |
