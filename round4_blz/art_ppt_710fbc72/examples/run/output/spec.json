@@ -1,0 +1,462 @@
+{
+  "schema": "playground.ppt.spec/1",
+  "case_id": "ppt-710fbc72-demo-8p",
+  "title": "长文档检索增强生成中的证据对齐",
+  "task": "把这份论文草稿组织成 8 页组会汇报：保留每页的行级证据引用，套用 template-spec.json 中的学术模板，生成可编辑 pptx 与预检报告。",
+  "task_statement_excerpt": "# 示例任务（与正式案例无关）\n\n把 `materials/paper.md` 组织成 8 页学术汇报，模板见 `template-spec.json`。\n\n要求：\n\n1. 每页覆盖论文主线的一段，封面与结论页不可省略；\n2. 每个要点写出 `materials/...#Lx-Ly` 形式的证据引用，脚本会解析成原文摘录；\n3. 至少一页图表、一页表格、一页双栏对比；\n4. 讲稿/备注必填；表格与柱状图中的数字必须能在引用摘录中找到，否则检查脚本判失败；\n5. 产物为可编辑 pptx、检查报告、结果 JSON，以及几何重建的 PDF 预览（预览会在 result.preview 中标明非逐像素渲染）。\n",
+  "generated_at": "2026-12-14T04:10:09+00:00",
+  "input_root": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input",
+  "requirements": {
+    "target_slides": 8,
+    "duration_min": 12,
+    "audience": "课题组组会",
+    "language": "zh-CN",
+    "notes_required": true,
+    "figure_required": true
+  },
+  "output_contract": {
+    "format": "json + editable pptx + pdf preview",
+    "required_fields": [
+      "case_id",
+      "status",
+      "outputs",
+      "evidence_map",
+      "deck",
+      "preview",
+      "sources",
+      "uncertainty",
+      "notes",
+      "change_log"
+    ],
+    "deck_required": true,
+    "preview_required": true,
+    "notes_required": true
+  },
+  "template": {
+    "spec": "template-spec.json",
+    "name": "Academic Blue (built-in)"
+  },
+  "materials": [
+    {
+      "id": "paper",
+      "kind": "markdown",
+      "role": "paper",
+      "path": "materials/paper.md",
+      "label": "论文草稿",
+      "caption": "",
+      "abs_path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input\\materials\\paper.md",
+      "exists": true,
+      "bytes": 1030,
+      "sha256": "f4c2ac5eb44fe2eb317e45e1efbb51716fd22c0afd54a86e57b9fe5b9863fdb7",
+      "status": "ok"
+    },
+    {
+      "id": "results",
+      "kind": "table",
+      "role": "results",
+      "path": "materials/tables/results.csv",
+      "label": "主实验数据",
+      "caption": "",
+      "abs_path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input\\materials\\tables\\results.csv",
+      "exists": true,
+      "bytes": 77,
+      "sha256": "297ba4f72b4d5a8f029d720bff0d3443e5068ec0156cc0af66ca69e303295b94",
+      "status": "ok"
+    },
+    {
+      "id": "pipeline",
+      "kind": "figure",
+      "role": "figure",
+      "path": "materials/figures/pipeline.png",
+      "label": "流水线示意图",
+      "caption": "图 1 证据对齐流水线（示例占位图，运行时生成）",
+      "abs_path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input\\materials\\figures\\pipeline.png",
+      "exists": true,
+      "bytes": 3871,
+      "sha256": "a6918f937ab7639fc899a2edd3c399a2428df0a32bebbc34003a9fd248b1a143",
+      "status": "ok"
+    }
+  ],
+  "outline_source": "outline.json",
+  "pages": [
+    {
+      "index": 1,
+      "id": "s1",
+      "role": "cover",
+      "layout": "封面",
+      "title": "长文档检索增强生成中的证据对齐",
+      "subtitle": "从失败样本到可执行约束",
+      "bullets": [],
+      "columns": [],
+      "notes": "开场：今天我们只回答一个问题——怎样让长文档问答的每句结论都能回到原文某一行。",
+      "evidence": [],
+      "figure": null,
+      "table": null,
+      "chart": null
+    },
+    {
+      "index": 2,
+      "id": "s2",
+      "role": "section",
+      "layout": "章节过渡",
+      "title": "研究背景与问题",
+      "subtitle": "三个长文档问答集上的 240 个失败样本",
+      "bullets": [],
+      "columns": [],
+      "notes": "过渡：先看失败样本暴露了哪三类证据缺口。",
+      "evidence": [
+        {
+          "raw": "materials/paper.md#L5-L6",
+          "material": "paper",
+          "path": "materials/paper.md",
+          "status": "ok",
+          "start_line": 5,
+          "end_line": 6,
+          "excerpt": "我们在三个公开长文档问答集上复核了 240 个失败样本，其中 82% 至少含一处证据缺口： 或引用不存在的行，或数字与原文不一致，或整段结论没有可追溯出处。"
+        }
+      ],
+      "figure": null,
+      "table": null,
+      "chart": null
+    },
+    {
+      "index": 3,
+      "id": "s3",
+      "role": "content",
+      "layout": "内容页",
+      "title": "现有方法的三处证据缺口",
+      "subtitle": "",
+      "bullets": [
+        {
+          "id": "s3.b1",
+          "text": "固定 512 token 窗口会切断跨节论证链。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L9-L10",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 9,
+              "end_line": 10,
+              "excerpt": "现有流水线通常先切块再检索，切块边界由固定窗口决定（如 512 token）。 当答案需要跨节拼接时，固定窗口会切断论证链，模型只能凭记忆补全。"
+            }
+          ]
+        },
+        {
+          "id": "s3.b2",
+          "text": "240 个失败样本中 82% 至少含一处证据缺口。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L5-L6",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 5,
+              "end_line": 6,
+              "excerpt": "我们在三个公开长文档问答集上复核了 240 个失败样本，其中 82% 至少含一处证据缺口： 或引用不存在的行，或数字与原文不一致，或整段结论没有可追溯出处。"
+            }
+          ]
+        },
+        {
+          "id": "s3.b3",
+          "text": "行号区间约束把引用错误从 31 处降到 9 处。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 16,
+              "end_line": 16,
+              "excerpt": "在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        }
+      ],
+      "columns": [],
+      "notes": "逐条对应缺口类型，强调第三点是我们的干预结果，不是基线数字。",
+      "evidence": [],
+      "figure": null,
+      "table": null,
+      "chart": null
+    },
+    {
+      "index": 4,
+      "id": "s4",
+      "role": "two-col",
+      "layout": "双栏对比",
+      "title": "方法：双通道证据对齐",
+      "subtitle": "",
+      "bullets": [],
+      "columns": [
+        [
+          {
+            "id": "s4.c1b1",
+            "text": "切块保留段落边界，不按固定 token 硬切。",
+            "level": 0,
+            "refs": [
+              {
+                "raw": "materials/paper.md#L14",
+                "material": "paper",
+                "path": "materials/paper.md",
+                "status": "ok",
+                "start_line": 14,
+                "end_line": 14,
+                "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。"
+              }
+            ]
+          },
+          {
+            "id": "s4.c1b2",
+            "text": "每条要点绑定行号区间（如 L12-L18）。",
+            "level": 0,
+            "refs": [
+              {
+                "raw": "materials/paper.md#L14",
+                "material": "paper",
+                "path": "materials/paper.md",
+                "status": "ok",
+                "start_line": 14,
+                "end_line": 14,
+                "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "s4.c2b1",
+            "text": "生成前核对数字与原文，不一致就回退重写。",
+            "level": 0,
+            "refs": [
+              {
+                "raw": "materials/paper.md#L15",
+                "material": "paper",
+                "path": "materials/paper.md",
+                "status": "ok",
+                "start_line": 15,
+                "end_line": 15,
+                "excerpt": "对齐器把要点中的数字与原文逐一比对，不一致就回退重写，而不是猜。"
+              }
+            ]
+          },
+          {
+            "id": "s4.c2b2",
+            "text": "跨节问题命中率 68.1%，单节问题 74.9%。",
+            "level": 0,
+            "refs": [
+              {
+                "raw": "materials/paper.md#L11",
+                "material": "paper",
+                "path": "materials/paper.md",
+                "status": "ok",
+                "start_line": 11,
+                "end_line": 11,
+                "excerpt": "人工复核显示，跨节问题的证据命中率只有 68.1%，单节问题可达 74.9%，中间配置为 71.4%。"
+              }
+            ]
+          }
+        ]
+      ],
+      "notes": "左栏讲结构，右栏讲校验；强调回退重写而不是让模型猜。",
+      "evidence": [],
+      "figure": null,
+      "table": null,
+      "chart": null
+    },
+    {
+      "index": 5,
+      "id": "s5",
+      "role": "figure",
+      "layout": "结果图表",
+      "title": "证据对齐流水线",
+      "subtitle": "",
+      "bullets": [
+        {
+          "id": "s5.b1",
+          "text": "切块、检索、绑定行号、核对数字四步串行。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L14",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 14,
+              "end_line": 14,
+              "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。"
+            }
+          ]
+        },
+        {
+          "id": "s5.b2",
+          "text": "失败即回退到上一节重写，避免整段编造。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L15",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 15,
+              "end_line": 15,
+              "excerpt": "对齐器把要点中的数字与原文逐一比对，不一致就回退重写，而不是猜。"
+            }
+          ]
+        }
+      ],
+      "columns": [],
+      "notes": "指着图讲四步；图是运行时生成的示意占位图，不是论文原图。",
+      "evidence": [],
+      "figure": {
+        "path": "materials/figures/pipeline.png",
+        "caption": "图 1 证据对齐流水线（示例占位图，运行时生成）"
+      },
+      "table": null,
+      "chart": null
+    },
+    {
+      "index": 6,
+      "id": "s6",
+      "role": "content",
+      "layout": "结果图表",
+      "title": "主实验结果：证据命中率",
+      "subtitle": "",
+      "bullets": [],
+      "columns": [],
+      "notes": "只念结论：相对提升是相对 BM25 的百分点，不夸大。",
+      "evidence": [
+        {
+          "raw": "materials/tables/results.csv#L1-L4",
+          "material": "results",
+          "path": "materials/tables/results.csv",
+          "status": "ok",
+          "start_line": 1,
+          "end_line": 4,
+          "excerpt": "method,evidence_hit,delta_pp BM25,68.1,0.0 RAG-window,71.4,3.3 Ours,74.9,6.8"
+        }
+      ],
+      "figure": null,
+      "table": {
+        "header": [
+          "方法",
+          "证据命中率(%)",
+          "相对提升(pp)"
+        ],
+        "rows": [
+          [
+            "BM25",
+            "68.1",
+            "0.0"
+          ],
+          [
+            "RAG-window",
+            "71.4",
+            "3.3"
+          ],
+          [
+            "Ours",
+            "74.9",
+            "6.8"
+          ]
+        ],
+        "caption": "表 1 主实验结果（数据见 materials/tables/results.csv）"
+      },
+      "chart": null
+    },
+    {
+      "index": 7,
+      "id": "s7",
+      "role": "content",
+      "layout": "结果图表",
+      "title": "消融：中间配置同样有效",
+      "subtitle": "",
+      "bullets": [],
+      "columns": [],
+      "notes": "单组柱状图，横轴是三种配置，纵轴是证据命中率百分比。",
+      "evidence": [
+        {
+          "raw": "materials/tables/results.csv#L1-L4",
+          "material": "results",
+          "path": "materials/tables/results.csv",
+          "status": "ok",
+          "start_line": 1,
+          "end_line": 4,
+          "excerpt": "method,evidence_hit,delta_pp BM25,68.1,0.0 RAG-window,71.4,3.3 Ours,74.9,6.8"
+        }
+      ],
+      "figure": null,
+      "table": null,
+      "chart": {
+        "items": [
+          {
+            "label": "BM25",
+            "value": 68.1
+          },
+          {
+            "label": "RAG-window",
+            "value": 71.4
+          },
+          {
+            "label": "Ours",
+            "value": 74.9
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "index": 8,
+      "id": "s8",
+      "role": "closing",
+      "layout": "结论页",
+      "title": "结论与下一步",
+      "subtitle": "",
+      "bullets": [
+        {
+          "id": "s8.b1",
+          "text": "把行号证据与数字核对固化为交付门槛。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L14-L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 14,
+              "end_line": 16,
+              "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。 对齐器把要点中的数字与原文逐一比对，不一致就回退重写，而不是猜。 在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        },
+        {
+          "id": "s8.b2",
+          "text": "标准库即可复跑检查脚本，失败会给出可定位证据。",
+          "level": 0,
+          "refs": [
+            {
+              "raw": "materials/paper.md#L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 16,
+              "end_line": 16,
+              "excerpt": "在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        }
+      ],
+      "columns": [],
+      "notes": "收尾：先讲可复跑，再讲下一步扩到更多学科模板。",
+      "evidence": [],
+      "figure": null,
+      "table": null,
+      "chart": null
+    }
+  ],
+  "issues": [],
+  "warnings": []
+}

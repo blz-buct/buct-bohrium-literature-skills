@@ -1,0 +1,39 @@
+{
+  "schema": "playground.ppt.build-report/1",
+  "case_id": "ppt-710fbc72-demo-8p",
+  "generated_at": "2026-12-14T04:10:09+00:00",
+  "backend": {
+    "name": "python-pptx",
+    "internal": "python-pptx",
+    "version": "1.0.2",
+    "python": "3.13.2"
+  },
+  "template": {
+    "path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\output\\template.pptx",
+    "sha256": "da42a93d67d3e914d12e2b87a090adb1fd04bd7a3afd48840e2c59c9087f67fb",
+    "layouts": [
+      "封面",
+      "章节过渡",
+      "内容页",
+      "双栏对比",
+      "结果图表",
+      "结论页"
+    ]
+  },
+  "deck": {
+    "path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\output\\deck.pptx",
+    "bytes": 33888,
+    "sha256": "34f6181bf849cd1de7bbbe3fc3bba71b7cecc2ebec02b75c988ce151454b47e5"
+  },
+  "slides": 8,
+  "render": {
+    "backend": "python-pptx",
+    "shapes": 42,
+    "slides": 8,
+    "warnings": [],
+    "table_mode": "native"
+  },
+  "fit_warnings": [],
+  "warnings": [],
+  "plan": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\output\\deck-plan.json"
+}

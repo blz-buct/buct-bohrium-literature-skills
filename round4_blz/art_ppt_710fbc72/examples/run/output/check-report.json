@@ -1,0 +1,47 @@
+{
+  "schema": "playground.ppt.check-report/1",
+  "case_id": "ppt-710fbc72-demo-8p",
+  "generated_at": "2026-12-14T04:10:10+00:00",
+  "deck": {
+    "path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\output\\deck.pptx",
+    "sha256": "34f6181bf849cd1de7bbbe3fc3bba71b7cecc2ebec02b75c988ce151454b47e5",
+    "bytes": 33888
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "passed": true
+  },
+  "checks": [
+    {
+      "level": "info",
+      "check": "C02",
+      "message": "all 55 XML/rels parts are well-formed",
+      "slide": null
+    },
+    {
+      "level": "info",
+      "check": "C04",
+      "message": "all 8 slides resolve to a layout part",
+      "slide": null
+    },
+    {
+      "level": "info",
+      "check": "C07",
+      "message": "no text box is estimated to overflow",
+      "slide": null
+    },
+    {
+      "level": "info",
+      "check": "C12",
+      "message": "theme declares Latin + East-Asian font faces",
+      "slide": null
+    },
+    {
+      "level": "info",
+      "check": "C13",
+      "message": "python-pptx round-trip OK: 8 slides",
+      "slide": null
+    }
+  ]
+}

@@ -1,0 +1,1429 @@
+{
+  "schema": "playground.ppt.plan/1",
+  "case_id": "ppt-710fbc72-demo-8p",
+  "generated_at": "2026-12-14T04:10:09+00:00",
+  "template": {
+    "path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\output\\template.pptx",
+    "sha256": "da42a93d67d3e914d12e2b87a090adb1fd04bd7a3afd48840e2c59c9087f67fb",
+    "layouts": [
+      "封面",
+      "章节过渡",
+      "内容页",
+      "双栏对比",
+      "结果图表",
+      "结论页"
+    ]
+  },
+  "slide_size": {
+    "cx": 12191695,
+    "cy": 6858000
+  },
+  "fonts": {
+    "name": "Academic Blue",
+    "latin": "Arial",
+    "east_asian": "Microsoft YaHei",
+    "colors": {
+      "dk1": "1A1A1A",
+      "lt1": "FFFFFF",
+      "dk2": "243447",
+      "lt2": "EEF2F7",
+      "accent1": "1F4E79",
+      "accent2": "2E75B6",
+      "accent3": "C55A11",
+      "accent4": "548235",
+      "accent5": "7030A0",
+      "accent6": "BF9000"
+    }
+  },
+  "font_ladder": {
+    "title": 30,
+    "section": 28,
+    "body": 18,
+    "body_small": 15,
+    "caption": 11,
+    "small": 10
+  },
+  "pages": [
+    {
+      "index": 1,
+      "id": "s1",
+      "role": "cover",
+      "layout_name": "封面",
+      "layout_part": "ppt/slideLayouts/slideLayout1.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 868680,
+            "y": 1417320,
+            "w": 10424160,
+            "h": 1325880
+          },
+          "paragraphs": [
+            {
+              "text": "长文档检索增强生成中的证据对齐",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "ctrTitle",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.377,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Subtitle",
+          "box": {
+            "x": 868680,
+            "y": 2880360,
+            "w": 9326880,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "从失败样本到可执行约束",
+              "size": 18,
+              "align": "l",
+              "bullet": false,
+              "color": "595959"
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "subTitle",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.438,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "开场：今天我们只回答一个问题——怎样让长文档问答的每句结论都能回到原文某一行。",
+      "evidence": [],
+      "bullet_evidence": []
+    },
+    {
+      "index": 2,
+      "id": "s2",
+      "role": "section",
+      "layout_name": "章节过渡",
+      "layout_part": "ppt/slideLayouts/slideLayout2.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 868680,
+            "y": 2148840,
+            "w": 10424160,
+            "h": 1097280
+          },
+          "paragraphs": [
+            {
+              "text": "研究背景与问题",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.462,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Subtitle",
+          "box": {
+            "x": 868680,
+            "y": 3337560,
+            "w": 9326880,
+            "h": 640080
+          },
+          "paragraphs": [
+            {
+              "text": "三个长文档问答集上的 240 个失败样本",
+              "size": 18,
+              "align": "l",
+              "bullet": false,
+              "color": "595959"
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "subTitle",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.585,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "2 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "过渡：先看失败样本暴露了哪三类证据缺口。",
+      "evidence": [
+        {
+          "raw": "materials/paper.md#L5-L6",
+          "material": "paper",
+          "path": "materials/paper.md",
+          "status": "ok",
+          "start_line": 5,
+          "end_line": 6,
+          "excerpt": "我们在三个公开长文档问答集上复核了 240 个失败样本，其中 82% 至少含一处证据缺口： 或引用不存在的行，或数字与原文不一致，或整段结论没有可追溯出处。"
+        }
+      ],
+      "bullet_evidence": []
+    },
+    {
+      "index": 3,
+      "id": "s3",
+      "role": "content",
+      "layout_name": "内容页",
+      "layout_part": "ppt/slideLayouts/slideLayout3.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "现有方法的三处证据缺口",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Bullets",
+          "box": {
+            "x": 777240,
+            "y": 1508760,
+            "w": 10634472,
+            "h": 4434840
+          },
+          "paragraphs": [
+            {
+              "text": "固定 512 token 窗口会切断跨节论证链。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "240 个失败样本中 82% 至少含一处证据缺口。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "行号区间约束把引用错误从 31 处降到 9 处。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "body",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.272,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "3 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "逐条对应缺口类型，强调第三点是我们的干预结果，不是基线数字。",
+      "evidence": [],
+      "bullet_evidence": [
+        {
+          "bullet": "s3.b1",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L9-L10",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 9,
+              "end_line": 10,
+              "excerpt": "现有流水线通常先切块再检索，切块边界由固定窗口决定（如 512 token）。 当答案需要跨节拼接时，固定窗口会切断论证链，模型只能凭记忆补全。"
+            }
+          ]
+        },
+        {
+          "bullet": "s3.b2",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L5-L6",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 5,
+              "end_line": 6,
+              "excerpt": "我们在三个公开长文档问答集上复核了 240 个失败样本，其中 82% 至少含一处证据缺口： 或引用不存在的行，或数字与原文不一致，或整段结论没有可追溯出处。"
+            }
+          ]
+        },
+        {
+          "bullet": "s3.b3",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 16,
+              "end_line": 16,
+              "excerpt": "在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s4",
+      "role": "two-col",
+      "layout_name": "双栏对比",
+      "layout_part": "ppt/slideLayouts/slideLayout4.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "方法：双通道证据对齐",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Left column",
+          "box": {
+            "x": 777240,
+            "y": 1554480,
+            "w": 5074920,
+            "h": 4389120
+          },
+          "paragraphs": [
+            {
+              "text": "切块保留段落边界，不按固定 token 硬切。",
+              "size": 15,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "每条要点绑定行号区间（如 L12-L18）。",
+              "size": 15,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "body",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.161,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Right column",
+          "box": {
+            "x": 6355080,
+            "y": 1554480,
+            "w": 5074920,
+            "h": 4389120
+          },
+          "paragraphs": [
+            {
+              "text": "生成前核对数字与原文，不一致就回退重写。",
+              "size": 15,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "跨节问题命中率 68.1%，单节问题 74.9%。",
+              "size": 15,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "body",
+            "idx": 2
+          },
+          "fit": {
+            "ratio": 0.161,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "4 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "左栏讲结构，右栏讲校验；强调回退重写而不是让模型猜。",
+      "evidence": [],
+      "bullet_evidence": []
+    },
+    {
+      "index": 5,
+      "id": "s5",
+      "role": "figure",
+      "layout_name": "结果图表",
+      "layout_part": "ppt/slideLayouts/slideLayout5.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "证据对齐流水线",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Bullets",
+          "box": {
+            "x": 777240,
+            "y": 1554480,
+            "w": 4023360,
+            "h": 4389120
+          },
+          "paragraphs": [
+            {
+              "text": "切块、检索、绑定行号、核对数字四步串行。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "失败即回退到上一节重写，避免整段编造。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "body",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.32,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "image",
+          "name": "Figure",
+          "path": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input\\materials\\figures\\pipeline.png",
+          "box": {
+            "x": 5074920,
+            "y": 1554480,
+            "w": 6339535,
+            "h": 3886200
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Figure caption",
+          "box": {
+            "x": 5074920,
+            "y": 5513832,
+            "w": 6339535,
+            "h": 365760
+          },
+          "paragraphs": [
+            {
+              "text": "图 1 证据对齐流水线（示例占位图，运行时生成）",
+              "size": 11,
+              "align": "ctr",
+              "bullet": false,
+              "color": "595959"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.536,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "5 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "指着图讲四步；图是运行时生成的示意占位图，不是论文原图。",
+      "evidence": [],
+      "bullet_evidence": [
+        {
+          "bullet": "s5.b1",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L14",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 14,
+              "end_line": 14,
+              "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。"
+            }
+          ]
+        },
+        {
+          "bullet": "s5.b2",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L15",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 15,
+              "end_line": 15,
+              "excerpt": "对齐器把要点中的数字与原文逐一比对，不一致就回退重写，而不是猜。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s6",
+      "role": "content",
+      "layout_name": "结果图表",
+      "layout_part": "ppt/slideLayouts/slideLayout5.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "主实验结果：证据命中率",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "table",
+          "name": "Results table",
+          "box": {
+            "x": 777240,
+            "y": 1554480,
+            "w": 4023360,
+            "h": 4389120
+          },
+          "data": {
+            "header": [
+              "方法",
+              "证据命中率(%)",
+              "相对提升(pp)"
+            ],
+            "rows": [
+              [
+                "BM25",
+                "68.1",
+                "0.0"
+              ],
+              [
+                "RAG-window",
+                "71.4",
+                "3.3"
+              ],
+              [
+                "Ours",
+                "74.9",
+                "6.8"
+              ]
+            ]
+          },
+          "style": {
+            "header_fill": "1F4E79",
+            "alt_fill": "EEF3F8",
+            "body_fill": "FFFFFF"
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "6 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "只念结论：相对提升是相对 BM25 的百分点，不夸大。",
+      "evidence": [
+        {
+          "raw": "materials/tables/results.csv#L1-L4",
+          "material": "results",
+          "path": "materials/tables/results.csv",
+          "status": "ok",
+          "start_line": 1,
+          "end_line": 4,
+          "excerpt": "method,evidence_hit,delta_pp BM25,68.1,0.0 RAG-window,71.4,3.3 Ours,74.9,6.8"
+        }
+      ],
+      "bullet_evidence": []
+    },
+    {
+      "index": 7,
+      "id": "s7",
+      "role": "content",
+      "layout_name": "结果图表",
+      "layout_part": "ppt/slideLayouts/slideLayout5.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "消融：中间配置同样有效",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "bars",
+          "name": "Bar chart",
+          "box": {
+            "x": 777240,
+            "y": 1554480,
+            "w": 4023360,
+            "h": 4389120
+          },
+          "data": {
+            "items": [
+              {
+                "label": "BM25",
+                "value": 68.1
+              },
+              {
+                "label": "RAG-window",
+                "value": 71.4
+              },
+              {
+                "label": "Ours",
+                "value": 74.9
+              }
+            ],
+            "unit": "%"
+          },
+          "style": {
+            "color": "2E75B6",
+            "axis": "BFBFBF"
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "7 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "单组柱状图，横轴是三种配置，纵轴是证据命中率百分比。",
+      "evidence": [
+        {
+          "raw": "materials/tables/results.csv#L1-L4",
+          "material": "results",
+          "path": "materials/tables/results.csv",
+          "status": "ok",
+          "start_line": 1,
+          "end_line": 4,
+          "excerpt": "method,evidence_hit,delta_pp BM25,68.1,0.0 RAG-window,71.4,3.3 Ours,74.9,6.8"
+        }
+      ],
+      "bullet_evidence": []
+    },
+    {
+      "index": 8,
+      "id": "s8",
+      "role": "closing",
+      "layout_name": "结论页",
+      "layout_part": "ppt/slideLayouts/slideLayout6.xml",
+      "objects": [
+        {
+          "kind": "text",
+          "name": "Title",
+          "box": {
+            "x": 777240,
+            "y": 457200,
+            "w": 10634472,
+            "h": 822960
+          },
+          "paragraphs": [
+            {
+              "text": "结论与下一步",
+              "size": 30,
+              "bold": true,
+              "align": "l",
+              "bullet": false,
+              "line_spacing": 1.0,
+              "color": "1A1A1A"
+            }
+          ],
+          "anchor": "ctr",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "title",
+            "idx": 0
+          },
+          "fit": {
+            "ratio": 0.635,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Bullets",
+          "box": {
+            "x": 777240,
+            "y": 1554480,
+            "w": 10634472,
+            "h": 4389120
+          },
+          "paragraphs": [
+            {
+              "text": "把行号证据与数字核对固化为交付门槛。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            },
+            {
+              "text": "标准库即可复跑检查脚本，失败会给出可定位证据。",
+              "size": 18,
+              "bold": false,
+              "align": "l",
+              "bullet": true,
+              "level": 0,
+              "space_after": 8,
+              "line_spacing": 1.05,
+              "color": null,
+              "margin_pt": 14
+            }
+          ],
+          "anchor": "t",
+          "align": "l",
+          "insets": [
+            91440,
+            45720,
+            91440,
+            45720
+          ],
+          "ph": {
+            "type": "body",
+            "idx": 1
+          },
+          "fit": {
+            "ratio": 0.184,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "Footer",
+          "box": {
+            "x": 777240,
+            "y": 6291072,
+            "w": 8595360,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "ppt-710fbc72-demo-8p · 学术汇报",
+              "size": 10,
+              "align": "l",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        },
+        {
+          "kind": "text",
+          "name": "PageNumber",
+          "box": {
+            "x": 10728655,
+            "y": 6291072,
+            "w": 822960,
+            "h": 274320
+          },
+          "paragraphs": [
+            {
+              "text": "8 / 8",
+              "size": 10,
+              "align": "r",
+              "bullet": false,
+              "color": "808080"
+            }
+          ],
+          "insets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fit": {
+            "ratio": 0.65,
+            "overflows": false
+          }
+        }
+      ],
+      "notes": "收尾：先讲可复跑，再讲下一步扩到更多学科模板。",
+      "evidence": [],
+      "bullet_evidence": [
+        {
+          "bullet": "s8.b1",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L14-L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 14,
+              "end_line": 16,
+              "excerpt": "我们保留段落边界，并在生成前要求每个要点绑定行号区间（例如 L12-L18）。 对齐器把要点中的数字与原文逐一比对，不一致就回退重写，而不是猜。 在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        },
+        {
+          "bullet": "s8.b2",
+          "refs": [
+            {
+              "raw": "materials/paper.md#L16",
+              "material": "paper",
+              "path": "materials/paper.md",
+              "status": "ok",
+              "start_line": 16,
+              "end_line": 16,
+              "excerpt": "在 240 个样本上，这一约束把引用错误从 31 处降到 9 处。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

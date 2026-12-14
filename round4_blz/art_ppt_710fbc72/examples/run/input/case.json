@@ -1,0 +1,59 @@
+{
+  "case_id": "ppt-710fbc72-demo-8p",
+  "title": "长文档检索增强生成中的证据对齐",
+  "task": "把这份论文草稿组织成 8 页组会汇报：保留每页的行级证据引用，套用 template-spec.json 中的学术模板，生成可编辑 pptx 与预检报告。",
+  "requirements": {
+    "target_slides": 8,
+    "duration_min": 12,
+    "audience": "课题组组会",
+    "language": "zh-CN",
+    "notes_required": true,
+    "figure_required": true
+  },
+  "template": {
+    "spec": "template-spec.json",
+    "name": "Academic Blue (built-in)"
+  },
+  "materials": [
+    {
+      "id": "paper",
+      "path": "materials/paper.md",
+      "kind": "markdown",
+      "role": "paper",
+      "label": "论文草稿"
+    },
+    {
+      "id": "results",
+      "path": "materials/tables/results.csv",
+      "kind": "table",
+      "role": "results",
+      "label": "主实验数据"
+    },
+    {
+      "id": "pipeline",
+      "path": "materials/figures/pipeline.png",
+      "kind": "figure",
+      "role": "figure",
+      "label": "流水线示意图",
+      "caption": "图 1 证据对齐流水线（示例占位图，运行时生成）"
+    }
+  ],
+  "output_contract": {
+    "format": "json + editable pptx + pdf preview",
+    "required_fields": [
+      "case_id",
+      "status",
+      "outputs",
+      "evidence_map",
+      "deck",
+      "preview",
+      "sources",
+      "uncertainty",
+      "notes",
+      "change_log"
+    ],
+    "deck_required": true,
+    "preview_required": true,
+    "notes_required": true
+  }
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "s1",
+    "role": "cover",
+    "layout": "封面",
+    "title": "长文档检索增强生成中的证据对齐",
+    "subtitle": "从失败样本到可执行约束",
+    "bullets": [],
+    "notes": "开场：今天我们只回答一个问题——怎样让长文档问答的每句结论都能回到原文某一行。"
+  },
+  {
+    "id": "s2",
+    "role": "section",
+    "layout": "章节过渡",
+    "title": "研究背景与问题",
+    "subtitle": "三个长文档问答集上的 240 个失败样本",
+    "bullets": [],
+    "notes": "过渡：先看失败样本暴露了哪三类证据缺口。",
+    "evidence": ["materials/paper.md#L5-L6"]
+  },
+  {
+    "id": "s3",
+    "role": "content",
+    "layout": "内容页",
+    "title": "现有方法的三处证据缺口",
+    "bullets": [
+      {
+        "text": "固定 512 token 窗口会切断跨节论证链。",
+        "refs": ["materials/paper.md#L9-L10"]
+      },
+      {
+        "text": "240 个失败样本中 82% 至少含一处证据缺口。",
+        "refs": ["materials/paper.md#L5-L6"]
+      },
+      {
+        "text": "行号区间约束把引用错误从 31 处降到 9 处。",
+        "refs": ["materials/paper.md#L16"]
+      }
+    ],
+    "notes": "逐条对应缺口类型，强调第三点是我们的干预结果，不是基线数字。"
+  },
+  {
+    "id": "s4",
+    "role": "two-col",
+    "layout": "双栏对比",
+    "title": "方法：双通道证据对齐",
+    "columns": [
+      [
+        {"text": "切块保留段落边界，不按固定 token 硬切。", "refs": ["materials/paper.md#L14"]},
+        {"text": "每条要点绑定行号区间（如 L12-L18）。", "refs": ["materials/paper.md#L14"]}
+      ],
+      [
+        {"text": "生成前核对数字与原文，不一致就回退重写。", "refs": ["materials/paper.md#L15"]},
+        {"text": "跨节问题命中率 68.1%，单节问题 74.9%。", "refs": ["materials/paper.md#L11"]}
+      ]
+    ],
+    "notes": "左栏讲结构，右栏讲校验；强调回退重写而不是让模型猜。"
+  },
+  {
+    "id": "s5",
+    "role": "figure",
+    "layout": "结果图表",
+    "title": "证据对齐流水线",
+    "bullets": [
+      {"text": "切块、检索、绑定行号、核对数字四步串行。", "refs": ["materials/paper.md#L14"]},
+      {"text": "失败即回退到上一节重写，避免整段编造。", "refs": ["materials/paper.md#L15"]}
+    ],
+    "figure": {
+      "path": "materials/figures/pipeline.png",
+      "caption": "图 1 证据对齐流水线（示例占位图，运行时生成）"
+    },
+    "notes": "指着图讲四步；图是运行时生成的示意占位图，不是论文原图。"
+  },
+  {
+    "id": "s6",
+    "role": "content",
+    "layout": "结果图表",
+    "title": "主实验结果：证据命中率",
+    "table": {
+      "header": ["方法", "证据命中率(%)", "相对提升(pp)"],
+      "rows": [
+        ["BM25", "68.1", "0.0"],
+        ["RAG-window", "71.4", "3.3"],
+        ["Ours", "74.9", "6.8"]
+      ],
+      "caption": "表 1 主实验结果（数据见 materials/tables/results.csv）"
+    },
+    "evidence": ["materials/tables/results.csv#L1-L4"],
+    "notes": "只念结论：相对提升是相对 BM25 的百分点，不夸大。"
+  },
+  {
+    "id": "s7",
+    "role": "content",
+    "layout": "结果图表",
+    "title": "消融：中间配置同样有效",
+    "chart": {
+      "unit": "%",
+      "items": [
+        {"label": "BM25", "value": 68.1},
+        {"label": "RAG-window", "value": 71.4},
+        {"label": "Ours", "value": 74.9}
+      ]
+    },
+    "evidence": ["materials/tables/results.csv#L1-L4"],
+    "notes": "单组柱状图，横轴是三种配置，纵轴是证据命中率百分比。"
+  },
+  {
+    "id": "s8",
+    "role": "closing",
+    "layout": "结论页",
+    "title": "结论与下一步",
+    "bullets": [
+      {"text": "把行号证据与数字核对固化为交付门槛。", "refs": ["materials/paper.md#L14-L16"]},
+      {"text": "标准库即可复跑检查脚本，失败会给出可定位证据。", "refs": ["materials/paper.md#L16"]}
+    ],
+    "notes": "收尾：先讲可复跑，再讲下一步扩到更多学科模板。"
+  }
+]

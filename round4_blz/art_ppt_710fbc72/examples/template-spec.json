@@ -1,0 +1,89 @@
+{
+  "name": "学术蓝 · 简洁汇报模板",
+  "slide_size": {"width_in": 13.333, "height_in": 7.5},
+  "margins": {"left": 0.85, "top": 0.55, "right": 0.85, "bottom": 0.4},
+  "font_ladder": {
+    "title": 30,
+    "section": 28,
+    "body": 18,
+    "body_small": 15,
+    "caption": 11,
+    "small": 10
+  },
+  "theme": {
+    "name": "Academic Blue",
+    "latin": "Arial",
+    "east_asian": "Microsoft YaHei",
+    "colors": {
+      "dk1": "1A1A1A",
+      "lt1": "FFFFFF",
+      "dk2": "243447",
+      "lt2": "EEF2F7",
+      "accent1": "1F4E79",
+      "accent2": "2E75B6",
+      "accent3": "C55A11",
+      "accent4": "548235",
+      "accent5": "7030A0",
+      "accent6": "BF9000"
+    }
+  },
+  "layouts": [
+    {
+      "name": "封面",
+      "type": "title",
+      "placeholders": [
+        {"type": "ctrTitle", "idx": 0, "name": "主标题", "prompt": "论文题目", "box": {"x": 0.95, "y": 1.55, "w": 11.4, "h": 1.45}, "size": 34, "bold": true, "align": "l", "anchor": "b"},
+        {"type": "subTitle", "idx": 1, "name": "副标题", "prompt": "作者 / 单位 / 日期", "box": {"x": 0.95, "y": 3.15, "w": 10.2, "h": 0.9}, "size": 18, "align": "l", "anchor": "t"}
+      ]
+    },
+    {
+      "name": "章节过渡",
+      "type": "secHead",
+      "placeholders": [
+        {"type": "title", "idx": 0, "name": "章节标题", "prompt": "章节标题", "box": {"x": 0.95, "y": 2.35, "w": 11.4, "h": 1.2}, "size": 30, "bold": true, "align": "l", "anchor": "ctr"},
+        {"type": "subTitle", "idx": 1, "name": "章节说明", "prompt": "一句话说明本章要回答的问题", "box": {"x": 0.95, "y": 3.65, "w": 10.2, "h": 0.7}, "size": 16, "align": "l", "anchor": "t"}
+      ]
+    },
+    {
+      "name": "内容页",
+      "type": "obj",
+      "placeholders": [
+        {"type": "title", "idx": 0, "name": "页面标题", "prompt": "页面标题", "box": {"x": 0.85, "y": 0.5, "w": 11.63, "h": 0.9}, "size": 28, "bold": true, "align": "l", "anchor": "ctr"},
+        {"type": "body", "idx": 1, "name": "正文", "prompt": "要点", "box": {"x": 0.85, "y": 1.65, "w": 11.63, "h": 4.85}, "size": 18, "anchor": "t"},
+        {"type": "ftr", "idx": 10, "name": "页脚", "prompt": "", "box": {"x": 0.85, "y": 7.02, "w": 9.4, "h": 0.3}, "size": 10, "align": "l", "anchor": "t"},
+        {"type": "sldNum", "idx": 12, "name": "页码", "prompt": "", "box": {"x": 11.85, "y": 7.02, "w": 0.8, "h": 0.3}, "size": 10, "align": "r", "anchor": "t"}
+      ]
+    },
+    {
+      "name": "双栏对比",
+      "type": "twoCol",
+      "placeholders": [
+        {"type": "title", "idx": 0, "name": "页面标题", "prompt": "页面标题", "box": {"x": 0.85, "y": 0.5, "w": 11.63, "h": 0.9}, "size": 28, "bold": true, "align": "l", "anchor": "ctr"},
+        {"type": "body", "idx": 1, "name": "左栏", "prompt": "左栏要点", "box": {"x": 0.85, "y": 1.7, "w": 5.55, "h": 4.8}, "size": 17, "anchor": "t"},
+        {"type": "body", "idx": 2, "name": "右栏", "prompt": "右栏要点", "box": {"x": 6.95, "y": 1.7, "w": 5.55, "h": 4.8}, "size": 17, "anchor": "t"},
+        {"type": "ftr", "idx": 10, "name": "页脚", "prompt": "", "box": {"x": 0.85, "y": 7.02, "w": 9.4, "h": 0.3}, "size": 10, "align": "l", "anchor": "t"},
+        {"type": "sldNum", "idx": 12, "name": "页码", "prompt": "", "box": {"x": 11.85, "y": 7.02, "w": 0.8, "h": 0.3}, "size": 10, "align": "r", "anchor": "t"}
+      ]
+    },
+    {
+      "name": "结果图表",
+      "type": "obj",
+      "placeholders": [
+        {"type": "title", "idx": 0, "name": "页面标题", "prompt": "结果：一句话结论", "box": {"x": 0.85, "y": 0.5, "w": 11.63, "h": 0.9}, "size": 28, "bold": true, "align": "l", "anchor": "ctr"},
+        {"type": "body", "idx": 1, "name": "图注/要点", "prompt": "读图要点", "box": {"x": 0.85, "y": 1.7, "w": 4.4, "h": 4.8}, "size": 16, "anchor": "t"},
+        {"type": "ftr", "idx": 10, "name": "页脚", "prompt": "", "box": {"x": 0.85, "y": 7.02, "w": 9.4, "h": 0.3}, "size": 10, "align": "l", "anchor": "t"},
+        {"type": "sldNum", "idx": 12, "name": "页码", "prompt": "", "box": {"x": 11.85, "y": 7.02, "w": 0.8, "h": 0.3}, "size": 10, "align": "r", "anchor": "t"}
+      ]
+    },
+    {
+      "name": "结论页",
+      "type": "obj",
+      "placeholders": [
+        {"type": "title", "idx": 0, "name": "页面标题", "prompt": "结论与展望", "box": {"x": 0.85, "y": 0.5, "w": 11.63, "h": 0.9}, "size": 28, "bold": true, "align": "l", "anchor": "ctr"},
+        {"type": "body", "idx": 1, "name": "正文", "prompt": "结论要点", "box": {"x": 0.85, "y": 1.7, "w": 11.63, "h": 4.8}, "size": 18, "anchor": "t"},
+        {"type": "ftr", "idx": 10, "name": "页脚", "prompt": "", "box": {"x": 0.85, "y": 7.02, "w": 9.4, "h": 0.3}, "size": 10, "align": "l", "anchor": "t"},
+        {"type": "sldNum", "idx": 12, "name": "页码", "prompt": "", "box": {"x": 11.85, "y": 7.02, "w": 0.8, "h": 0.3}, "size": 10, "align": "r", "anchor": "t"}
+      ]
+    }
+  ]
+}
