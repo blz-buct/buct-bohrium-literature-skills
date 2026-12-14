@@ -1,0 +1,1 @@
+{"question":"Do petal/sepal measurements differ by species, and can species be classified from them? (synthetic example)","target":"species","data_dictionary":{"species":{"role":"target","type":"categorical"}}}
