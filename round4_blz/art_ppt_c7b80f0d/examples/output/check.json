@@ -1,0 +1,592 @@
+{
+  "checks": [
+    {
+      "id": "deck_exists",
+      "message": "deck file exists: C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\demo.pptx",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "deck_nonempty",
+      "message": "deck size 48749 bytes",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "deck_zip",
+      "message": "zip opens and every XML part parses",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "deck_slide_parts",
+      "message": "6 slide parts found",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "deck_notes_parts",
+      "message": "speaker notes present for 6/6 slides",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "deck_aspect_16x9",
+      "message": "slide size 12191695x6858000 EMU (ratio 1.778)",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide_count_plan",
+      "message": "plan has 6 slides, deck has 6",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide_count_min",
+      "message": "deck has 6 slides >= min 6",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide_count_max",
+      "message": "deck has 6 slides <= max 6",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_present",
+      "message": "slide 1 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_title",
+      "message": "slide 1 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_claim",
+      "message": "slide 1 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_claim_not_bullet",
+      "message": "slide 1 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_notes",
+      "message": "slide 1 notes cover focus/delivery/evidence (570 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_p0001_quote",
+      "message": "evidence quote is non-empty for p0001",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide01_claim_on_deck",
+      "message": "slide 1 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_numbers_from_source",
+      "message": "slide 1 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide01_font_floor",
+      "message": "slide 1 smallest font 11.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide02_present",
+      "message": "slide 2 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_title",
+      "message": "slide 2 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_claim",
+      "message": "slide 2 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_bullets",
+      "message": "slide 2 carries 4 bullets (limit 4)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_no_duplicate_bullets",
+      "message": "slide 2 bullets are unique",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_bullet_length",
+      "message": "slide 2 bullets <= 110 chars",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_claim_not_bullet",
+      "message": "slide 2 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_notes",
+      "message": "slide 2 notes cover focus/delivery/evidence (599 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_evidence",
+      "message": "slide 2 has 2 source evidence rows",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_p0002_quote",
+      "message": "evidence quote is non-empty for p0002",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide02_p0003_quote",
+      "message": "evidence quote is non-empty for p0003",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide02_claim_on_deck",
+      "message": "slide 2 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_numbers_from_source",
+      "message": "slide 2 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide02_font_floor",
+      "message": "slide 2 smallest font 9.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide03_present",
+      "message": "slide 3 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_title",
+      "message": "slide 3 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_claim",
+      "message": "slide 3 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_bullets",
+      "message": "slide 3 carries 4 bullets (limit 4)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_no_duplicate_bullets",
+      "message": "slide 3 bullets are unique",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_bullet_length",
+      "message": "slide 3 bullets <= 110 chars",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_claim_not_bullet",
+      "message": "slide 3 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_notes",
+      "message": "slide 3 notes cover focus/delivery/evidence (530 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_evidence",
+      "message": "slide 3 has 2 source evidence rows",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_p0004_quote",
+      "message": "evidence quote is non-empty for p0004",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide03_p0005_quote",
+      "message": "evidence quote is non-empty for p0005",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide03_claim_on_deck",
+      "message": "slide 3 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_numbers_from_source",
+      "message": "slide 3 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide03_font_floor",
+      "message": "slide 3 smallest font 9.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide04_present",
+      "message": "slide 4 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_title",
+      "message": "slide 4 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_claim",
+      "message": "slide 4 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_bullets",
+      "message": "slide 4 carries 4 bullets (limit 4)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_no_duplicate_bullets",
+      "message": "slide 4 bullets are unique",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_bullet_length",
+      "message": "slide 4 bullets <= 110 chars",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_claim_not_bullet",
+      "message": "slide 4 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_notes",
+      "message": "slide 4 notes cover focus/delivery/evidence (543 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_evidence",
+      "message": "slide 4 has 3 source evidence rows",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_p0014_quote",
+      "message": "evidence quote is non-empty for p0014",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide04_p0015_quote",
+      "message": "evidence quote is non-empty for p0015",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide04_p0016_quote",
+      "message": "evidence quote is non-empty for p0016",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide04_claim_on_deck",
+      "message": "slide 4 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_numbers_from_source",
+      "message": "slide 4 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide04_font_floor",
+      "message": "slide 4 smallest font 9.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide05_present",
+      "message": "slide 5 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_title",
+      "message": "slide 5 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_claim",
+      "message": "slide 5 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_bullets",
+      "message": "slide 5 carries 2 bullets (limit 4)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_no_duplicate_bullets",
+      "message": "slide 5 bullets are unique",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_bullet_length",
+      "message": "slide 5 bullets <= 110 chars",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_claim_not_bullet",
+      "message": "slide 5 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_notes",
+      "message": "slide 5 notes cover focus/delivery/evidence (531 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_evidence",
+      "message": "slide 5 has 1 source evidence rows",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_p0017_quote",
+      "message": "evidence quote is non-empty for p0017",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide05_claim_on_deck",
+      "message": "slide 5 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_numbers_from_source",
+      "message": "slide 5 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide05_font_floor",
+      "message": "slide 5 smallest font 9.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide06_present",
+      "message": "slide 6 has text in the deck",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_title",
+      "message": "slide 6 has a title",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_claim",
+      "message": "slide 6 has a one-line claim",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_bullets",
+      "message": "slide 6 carries 2 bullets (limit 4)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_no_duplicate_bullets",
+      "message": "slide 6 bullets are unique",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_bullet_length",
+      "message": "slide 6 bullets <= 110 chars",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_claim_not_bullet",
+      "message": "slide 6 claim is not repeated as a bullet",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_notes",
+      "message": "slide 6 notes cover focus/delivery/evidence (442 chars)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_evidence",
+      "message": "slide 6 has 1 source evidence rows",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_p0018_quote",
+      "message": "evidence quote is non-empty for p0018",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "slide06_claim_on_deck",
+      "message": "slide 6 claim text found in the deck XML",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_numbers_from_source",
+      "message": "slide 6 numbers all appear in the source",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "slide06_font_floor",
+      "message": "slide 6 smallest font 9.0 pt",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "plan_duplicate_claims",
+      "message": "every page carries a distinct claim",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "plan_slide_count",
+      "message": "plan build.actual_slide_count matches slides",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "plan_deck_sha256",
+      "message": "deck sha256 matches plan (8530e56c41de77a4)",
+      "ok": true,
+      "severity": "warning"
+    },
+    {
+      "id": "plan_evidence_map",
+      "message": "evidence_map covers 6/6 slides",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "layout_overflow",
+      "message": "no text box overflows the slide (findings: 0)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "spec_case_id",
+      "message": "spec has a case id",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "spec_has_source",
+      "message": "spec carries extracted sentences (38)",
+      "ok": true,
+      "severity": "error"
+    },
+    {
+      "id": "spec_has_numbers",
+      "message": "spec carries numeric facts (22)",
+      "ok": true,
+      "severity": "error"
+    }
+  ],
+  "deck": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\demo.pptx",
+  "deck_bytes": 48749,
+  "deck_sha256": "8530e56c41de77a4fe78934a406f2268742ea4a392c77699f59d683a2cd45cf7",
+  "expect_slides": null,
+  "failures": [],
+  "generated_at": "2026-12-14T04:01:56+00:00",
+  "plan": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\plan.json",
+  "schema_version": "1.0",
+  "slide_count": 6,
+  "spec": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\spec.json",
+  "status": "pass",
+  "strict": true,
+  "summary": {
+    "checks": 95,
+    "errors": 0,
+    "passed": 95,
+    "warnings": 0
+  }
+}

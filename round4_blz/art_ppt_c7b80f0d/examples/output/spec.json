@@ -1,0 +1,2733 @@
+{
+  "schema_version": "1.0",
+  "skill_version": "1.0.0",
+  "generated_at": "2026-12-14T04:01:52+00:00",
+  "status": "ok",
+  "case": {
+    "case_id": "example-specdec-001",
+    "language": "en",
+    "title": "Speculative Decoding with Adaptive Draft Lengths for Low-Latency LLM Serving",
+    "audience": "systems researchers",
+    "duration_minutes": 8,
+    "slide_count": {
+      "min": 6,
+      "max": 6,
+      "target": 6
+    },
+    "template": {
+      "path": null,
+      "exists": false,
+      "name": "builtin-academic-16x9"
+    },
+    "output_contract": {
+      "required_fields": [
+        "case_id",
+        "status",
+        "main_result",
+        "evidence_map",
+        "render_record",
+        "uncertainty"
+      ],
+      "declared_in_case": true
+    },
+    "input_dir": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4\\ppt_c7b80f0d\\examples\\minimal",
+    "task_path": "task.md",
+    "materials": [
+      {
+        "id": "paper",
+        "path": "materials/paper.md",
+        "kind": "markdown",
+        "bytes": 3605,
+        "sha256": "7499bb234c9e5a84bf7463f5980fcc37266deb985fb2799c2c1e5ae409374208",
+        "parse_status": "parsed",
+        "diagnostics": [],
+        "text_tool": null
+      }
+    ]
+  },
+  "constraints": {
+    "language": "en",
+    "audience": "systems researchers",
+    "duration_minutes": 8,
+    "slide_count": {
+      "min": 6,
+      "max": 6,
+      "target": 6
+    },
+    "max_bullets": 4,
+    "max_chars_per_bullet": 110,
+    "require_notes": true,
+    "require_evidence": true,
+    "budget": {
+      "model_requests": 64,
+      "seconds": 900,
+      "tokens_per_response": 16384
+    },
+    "template": {
+      "path": null,
+      "exists": false,
+      "name": "builtin-academic-16x9"
+    },
+    "output_contract": {
+      "required_fields": [
+        "case_id",
+        "status",
+        "main_result",
+        "evidence_map",
+        "render_record",
+        "uncertainty"
+      ],
+      "declared_in_case": true
+    }
+  },
+  "source": {
+    "title": "Speculative Decoding with Adaptive Draft Lengths for Low-Latency LLM Serving",
+    "abstract": "Large language model serving is limited by memory-bandwidth-bound autoregressive decoding, which leaves GPU compute underused. We present AdaSpec, a speculative decoding method that adapts the draft length per request instead of fixing it globally. On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32. The gains hold across model scales from 7B to 70B parameters.",
+    "sections": [
+      {
+        "heading": "Speculative Decoding with Adaptive Draft Lengths for Low-Latency LLM Serving",
+        "level": 1,
+        "start": 1,
+        "id": "sec001",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 1,
+          "end": 1
+        },
+        "paragraphs": [],
+        "locator_text": "paper L1",
+        "role": null
+      },
+      {
+        "heading": "Abstract",
+        "level": 2,
+        "start": 3,
+        "id": "sec002",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 3,
+          "end": 5
+        },
+        "paragraphs": [
+          {
+            "id": "p0001",
+            "text": "Large language model serving is limited by memory-bandwidth-bound autoregressive decoding, which leaves GPU compute underused. We present AdaSpec, a speculative decoding method that adapts the draft length per request instead of fixing it globally. On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32. The gains hold across model scales from 7B to 70B parameters.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 5,
+              "end": 5
+            },
+            "locator_text": "paper L5",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0001",
+                "text": "Large language model serving is limited by memory-bandwidth-bound autoregressive decoding, which leaves GPU compute underused.",
+                "paragraph_id": "p0001",
+                "section_id": "sec002",
+                "section_heading": "Abstract",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 5,
+                  "end": 5
+                },
+                "locator_text": "paper L5",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0002",
+                "text": "We present AdaSpec, a speculative decoding method that adapts the draft length per request instead of fixing it globally.",
+                "paragraph_id": "p0001",
+                "section_id": "sec002",
+                "section_heading": "Abstract",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 5,
+                  "end": 5
+                },
+                "locator_text": "paper L5",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0003",
+                "text": "On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32.",
+                "paragraph_id": "p0001",
+                "section_id": "sec002",
+                "section_heading": "Abstract",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 5,
+                  "end": 5
+                },
+                "locator_text": "paper L5",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0004",
+                "text": "The gains hold across model scales from 7B to 70B parameters.",
+                "paragraph_id": "p0001",
+                "section_id": "sec002",
+                "section_heading": "Abstract",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 5,
+                  "end": 5
+                },
+                "locator_text": "paper L5",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L3-L5",
+        "role": null
+      },
+      {
+        "heading": "1 Introduction",
+        "level": 2,
+        "start": 7,
+        "id": "sec003",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 7,
+          "end": 11
+        },
+        "paragraphs": [
+          {
+            "id": "p0002",
+            "text": "Autoregressive decoding emits one token per forward pass, so latency grows linearly with output length. Prior speculative decoding fixes the number of draft tokens k, which is either too small to amortize verification cost or too large when the draft model is inaccurate. This mismatch is the central problem we address.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 9,
+              "end": 9
+            },
+            "locator_text": "paper L9",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0005",
+                "text": "Autoregressive decoding emits one token per forward pass, so latency grows linearly with output length.",
+                "paragraph_id": "p0002",
+                "section_id": "sec003",
+                "section_heading": "1 Introduction",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 9,
+                  "end": 9
+                },
+                "locator_text": "paper L9",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0006",
+                "text": "Prior speculative decoding fixes the number of draft tokens k, which is either too small to amortize verification cost or too large when the draft model is inaccurate.",
+                "paragraph_id": "p0002",
+                "section_id": "sec003",
+                "section_heading": "1 Introduction",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 9,
+                  "end": 9
+                },
+                "locator_text": "paper L9",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0007",
+                "text": "This mismatch is the central problem we address.",
+                "paragraph_id": "p0002",
+                "section_id": "sec003",
+                "section_heading": "1 Introduction",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 9,
+                  "end": 9
+                },
+                "locator_text": "paper L9",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0003",
+            "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime. As a result, the same configuration that is optimal for summarization is far from optimal for code generation.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 11,
+              "end": 11
+            },
+            "locator_text": "paper L11",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0008",
+                "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+                "paragraph_id": "p0003",
+                "section_id": "sec003",
+                "section_heading": "1 Introduction",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 11,
+                  "end": 11
+                },
+                "locator_text": "paper L11",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0009",
+                "text": "As a result, the same configuration that is optimal for summarization is far from optimal for code generation.",
+                "paragraph_id": "p0003",
+                "section_id": "sec003",
+                "section_heading": "1 Introduction",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 11,
+                  "end": 11
+                },
+                "locator_text": "paper L11",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L7-L11",
+        "role": "problem"
+      },
+      {
+        "heading": "2 Method",
+        "level": 2,
+        "start": 13,
+        "id": "sec004",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 13,
+          "end": 19
+        },
+        "paragraphs": [
+          {
+            "id": "p0004",
+            "text": "AdaSpec runs a lightweight controller that predicts draft acceptance from the last 16 observed tokens and sets k per request. The controller costs 0.9 ms per decision and runs on the same GPU as the draft model.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 15,
+              "end": 15
+            },
+            "locator_text": "paper L15",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0010",
+                "text": "AdaSpec runs a lightweight controller that predicts draft acceptance from the last 16 observed tokens and sets k per request.",
+                "paragraph_id": "p0004",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 15,
+                  "end": 15
+                },
+                "locator_text": "paper L15",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0011",
+                "text": "The controller costs 0.9 ms per decision and runs on the same GPU as the draft model.",
+                "paragraph_id": "p0004",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 15,
+                  "end": 15
+                },
+                "locator_text": "paper L15",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0005",
+            "text": "We keep the target model unchanged and verify draft tokens with a single batched forward pass. Rejected tokens are resampled so the final distribution matches the target model exactly. This property is what allows us to claim no quality regression.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 17,
+              "end": 17
+            },
+            "locator_text": "paper L17",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0012",
+                "text": "We keep the target model unchanged and verify draft tokens with a single batched forward pass.",
+                "paragraph_id": "p0005",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 17,
+                  "end": 17
+                },
+                "locator_text": "paper L17",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0013",
+                "text": "Rejected tokens are resampled so the final distribution matches the target model exactly.",
+                "paragraph_id": "p0005",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 17,
+                  "end": 17
+                },
+                "locator_text": "paper L17",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0014",
+                "text": "This property is what allows us to claim no quality regression.",
+                "paragraph_id": "p0005",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 17,
+                  "end": 17
+                },
+                "locator_text": "paper L17",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0006",
+            "text": "Figure 1. Overview of AdaSpec. The controller observes recent acceptance statistics and selects the draft length k for the next verification round.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 19,
+              "end": 19
+            },
+            "locator_text": "paper L19",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0015",
+                "text": "Figure 1.",
+                "paragraph_id": "p0006",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 19,
+                  "end": 19
+                },
+                "locator_text": "paper L19",
+                "refs": [
+                  "Figure 1"
+                ],
+                "evidence_ids": [
+                  "fig001"
+                ]
+              },
+              {
+                "id": "sent0016",
+                "text": "Overview of AdaSpec.",
+                "paragraph_id": "p0006",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 19,
+                  "end": 19
+                },
+                "locator_text": "paper L19",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0017",
+                "text": "The controller observes recent acceptance statistics and selects the draft length k for the next verification round.",
+                "paragraph_id": "p0006",
+                "section_id": "sec004",
+                "section_heading": "2 Method",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 19,
+                  "end": 19
+                },
+                "locator_text": "paper L19",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L13-L19",
+        "role": "method"
+      },
+      {
+        "heading": "3 Experimental Setup",
+        "level": 2,
+        "start": 21,
+        "id": "sec005",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 21,
+          "end": 31
+        },
+        "paragraphs": [
+          {
+            "id": "p0007",
+            "text": "We evaluate on three benchmarks: summarization, code generation and open-domain question answering. All experiments use greedy decoding for latency measurement and temperature 0.7 for quality measurement. Baselines are standard decoding and fixed-k speculative decoding with k in {2, 4, 8}.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 23,
+              "end": 23
+            },
+            "locator_text": "paper L23",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0018",
+                "text": "We evaluate on three benchmarks: summarization, code generation and open-domain question answering.",
+                "paragraph_id": "p0007",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 23,
+                  "end": 23
+                },
+                "locator_text": "paper L23",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0019",
+                "text": "All experiments use greedy decoding for latency measurement and temperature 0.7 for quality measurement.",
+                "paragraph_id": "p0007",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 23,
+                  "end": 23
+                },
+                "locator_text": "paper L23",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0020",
+                "text": "Baselines are standard decoding and fixed-k speculative decoding with k in {2, 4, 8}.",
+                "paragraph_id": "p0007",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 23,
+                  "end": 23
+                },
+                "locator_text": "paper L23",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0008",
+            "text": "Table 1. Benchmarks and evaluation settings.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 25,
+              "end": 25
+            },
+            "locator_text": "paper L25",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0021",
+                "text": "Table 1.",
+                "paragraph_id": "p0008",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 25,
+                  "end": 25
+                },
+                "locator_text": "paper L25",
+                "refs": [
+                  "Table 1"
+                ],
+                "evidence_ids": [
+                  "tab001"
+                ]
+              },
+              {
+                "id": "sent0022",
+                "text": "Benchmarks and evaluation settings.",
+                "paragraph_id": "p0008",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 25,
+                  "end": 25
+                },
+                "locator_text": "paper L25",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0009",
+            "text": "| Benchmark | Source | Metric | Output length |",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 27,
+              "end": 27
+            },
+            "locator_text": "paper L27",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0023",
+                "text": "| Benchmark | Source | Metric | Output length |",
+                "paragraph_id": "p0009",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 27,
+                  "end": 27
+                },
+                "locator_text": "paper L27",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0010",
+            "text": "|---|---|---|---|",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 28,
+              "end": 28
+            },
+            "locator_text": "paper L28",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0024",
+                "text": "|---|---|---|---|",
+                "paragraph_id": "p0010",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 28,
+                  "end": 28
+                },
+                "locator_text": "paper L28",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0011",
+            "text": "| Summarization | CNN/DM | ROUGE-L | 128 tokens |",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 29,
+              "end": 29
+            },
+            "locator_text": "paper L29",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0025",
+                "text": "| Summarization | CNN/DM | ROUGE-L | 128 tokens |",
+                "paragraph_id": "p0011",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 29,
+                  "end": 29
+                },
+                "locator_text": "paper L29",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0012",
+            "text": "| Code generation | HumanEval | pass@1 | 256 tokens |",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 30,
+              "end": 30
+            },
+            "locator_text": "paper L30",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0026",
+                "text": "| Code generation | HumanEval | pass@1 | 256 tokens |",
+                "paragraph_id": "p0012",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 30,
+                  "end": 30
+                },
+                "locator_text": "paper L30",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0013",
+            "text": "| Open QA | NaturalQuestions | exact match | 64 tokens |",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 31,
+              "end": 31
+            },
+            "locator_text": "paper L31",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0027",
+                "text": "| Open QA | NaturalQuestions | exact match | 64 tokens |",
+                "paragraph_id": "p0013",
+                "section_id": "sec005",
+                "section_heading": "3 Experimental Setup",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 31,
+                  "end": 31
+                },
+                "locator_text": "paper L31",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L21-L31",
+        "role": "setup"
+      },
+      {
+        "heading": "4 Results",
+        "level": 2,
+        "start": 33,
+        "id": "sec006",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 33,
+          "end": 39
+        },
+        "paragraphs": [
+          {
+            "id": "p0014",
+            "text": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32. Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 35,
+              "end": 35
+            },
+            "locator_text": "paper L35",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0028",
+                "text": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32.",
+                "paragraph_id": "p0014",
+                "section_id": "sec006",
+                "section_heading": "4 Results",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 35,
+                  "end": 35
+                },
+                "locator_text": "paper L35",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0029",
+                "text": "Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+                "paragraph_id": "p0014",
+                "section_id": "sec006",
+                "section_heading": "4 Results",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 35,
+                  "end": 35
+                },
+                "locator_text": "paper L35",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0015",
+            "text": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval. Fixed-k decoding loses 1.1 ROUGE-L points at k=8 because of verification overhead rather than accuracy.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 37,
+              "end": 37
+            },
+            "locator_text": "paper L37",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0030",
+                "text": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+                "paragraph_id": "p0015",
+                "section_id": "sec006",
+                "section_heading": "4 Results",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 37,
+                  "end": 37
+                },
+                "locator_text": "paper L37",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0031",
+                "text": "Fixed-k decoding loses 1.1 ROUGE-L points at k=8 because of verification overhead rather than accuracy.",
+                "paragraph_id": "p0015",
+                "section_id": "sec006",
+                "section_heading": "4 Results",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 37,
+                  "end": 37
+                },
+                "locator_text": "paper L37",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          },
+          {
+            "id": "p0016",
+            "text": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 39,
+              "end": 39
+            },
+            "locator_text": "paper L39",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0032",
+                "text": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+                "paragraph_id": "p0016",
+                "section_id": "sec006",
+                "section_heading": "4 Results",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 39,
+                  "end": 39
+                },
+                "locator_text": "paper L39",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L33-L39",
+        "role": "results"
+      },
+      {
+        "heading": "5 Limitations",
+        "level": 2,
+        "start": 41,
+        "id": "sec007",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 41,
+          "end": 43
+        },
+        "paragraphs": [
+          {
+            "id": "p0017",
+            "text": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving. The controller is trained per model pair, so a new draft model requires 4 GPU-hours of calibration. We do not report energy consumption.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 43,
+              "end": 43
+            },
+            "locator_text": "paper L43",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0033",
+                "text": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving.",
+                "paragraph_id": "p0017",
+                "section_id": "sec007",
+                "section_heading": "5 Limitations",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 43,
+                  "end": 43
+                },
+                "locator_text": "paper L43",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0034",
+                "text": "The controller is trained per model pair, so a new draft model requires 4 GPU-hours of calibration.",
+                "paragraph_id": "p0017",
+                "section_id": "sec007",
+                "section_heading": "5 Limitations",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 43,
+                  "end": 43
+                },
+                "locator_text": "paper L43",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0035",
+                "text": "We do not report energy consumption.",
+                "paragraph_id": "p0017",
+                "section_id": "sec007",
+                "section_heading": "5 Limitations",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 43,
+                  "end": 43
+                },
+                "locator_text": "paper L43",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L41-L43",
+        "role": "limitations"
+      },
+      {
+        "heading": "6 Conclusion",
+        "level": 2,
+        "start": 45,
+        "id": "sec008",
+        "material_id": "paper",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 45,
+          "end": 47
+        },
+        "paragraphs": [
+          {
+            "id": "p0018",
+            "text": "Adapting the draft length at runtime removes the main tuning knob of speculative decoding. AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss. Extending the controller to multi-node serving is left to future work.",
+            "locator": {
+              "material_id": "paper",
+              "kind": "line",
+              "start": 47,
+              "end": 47
+            },
+            "locator_text": "paper L47",
+            "is_bullet": false,
+            "sentences": [
+              {
+                "id": "sent0036",
+                "text": "Adapting the draft length at runtime removes the main tuning knob of speculative decoding.",
+                "paragraph_id": "p0018",
+                "section_id": "sec008",
+                "section_heading": "6 Conclusion",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 47,
+                  "end": 47
+                },
+                "locator_text": "paper L47",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0037",
+                "text": "AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss.",
+                "paragraph_id": "p0018",
+                "section_id": "sec008",
+                "section_heading": "6 Conclusion",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 47,
+                  "end": 47
+                },
+                "locator_text": "paper L47",
+                "refs": [],
+                "evidence_ids": []
+              },
+              {
+                "id": "sent0038",
+                "text": "Extending the controller to multi-node serving is left to future work.",
+                "paragraph_id": "p0018",
+                "section_id": "sec008",
+                "section_heading": "6 Conclusion",
+                "locator": {
+                  "material_id": "paper",
+                  "kind": "line",
+                  "start": 47,
+                  "end": 47
+                },
+                "locator_text": "paper L47",
+                "refs": [],
+                "evidence_ids": []
+              }
+            ]
+          }
+        ],
+        "locator_text": "paper L45-L47",
+        "role": "conclusion"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "sent0001",
+        "text": "Large language model serving is limited by memory-bandwidth-bound autoregressive decoding, which leaves GPU compute underused.",
+        "paragraph_id": "p0001",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0002",
+        "text": "We present AdaSpec, a speculative decoding method that adapts the draft length per request instead of fixing it globally.",
+        "paragraph_id": "p0001",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0003",
+        "text": "On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32.",
+        "paragraph_id": "p0001",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0004",
+        "text": "The gains hold across model scales from 7B to 70B parameters.",
+        "paragraph_id": "p0001",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0005",
+        "text": "Autoregressive decoding emits one token per forward pass, so latency grows linearly with output length.",
+        "paragraph_id": "p0002",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0006",
+        "text": "Prior speculative decoding fixes the number of draft tokens k, which is either too small to amortize verification cost or too large when the draft model is inaccurate.",
+        "paragraph_id": "p0002",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0007",
+        "text": "This mismatch is the central problem we address.",
+        "paragraph_id": "p0002",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0008",
+        "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "paragraph_id": "p0003",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0009",
+        "text": "As a result, the same configuration that is optimal for summarization is far from optimal for code generation.",
+        "paragraph_id": "p0003",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0010",
+        "text": "AdaSpec runs a lightweight controller that predicts draft acceptance from the last 16 observed tokens and sets k per request.",
+        "paragraph_id": "p0004",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 15,
+          "end": 15
+        },
+        "locator_text": "paper L15",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0011",
+        "text": "The controller costs 0.9 ms per decision and runs on the same GPU as the draft model.",
+        "paragraph_id": "p0004",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 15,
+          "end": 15
+        },
+        "locator_text": "paper L15",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0012",
+        "text": "We keep the target model unchanged and verify draft tokens with a single batched forward pass.",
+        "paragraph_id": "p0005",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0013",
+        "text": "Rejected tokens are resampled so the final distribution matches the target model exactly.",
+        "paragraph_id": "p0005",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0014",
+        "text": "This property is what allows us to claim no quality regression.",
+        "paragraph_id": "p0005",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0015",
+        "text": "Figure 1.",
+        "paragraph_id": "p0006",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "refs": [
+          "Figure 1"
+        ],
+        "evidence_ids": [
+          "fig001"
+        ]
+      },
+      {
+        "id": "sent0016",
+        "text": "Overview of AdaSpec.",
+        "paragraph_id": "p0006",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0017",
+        "text": "The controller observes recent acceptance statistics and selects the draft length k for the next verification round.",
+        "paragraph_id": "p0006",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0018",
+        "text": "We evaluate on three benchmarks: summarization, code generation and open-domain question answering.",
+        "paragraph_id": "p0007",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0019",
+        "text": "All experiments use greedy decoding for latency measurement and temperature 0.7 for quality measurement.",
+        "paragraph_id": "p0007",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0020",
+        "text": "Baselines are standard decoding and fixed-k speculative decoding with k in {2, 4, 8}.",
+        "paragraph_id": "p0007",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0021",
+        "text": "Table 1.",
+        "paragraph_id": "p0008",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 25,
+          "end": 25
+        },
+        "locator_text": "paper L25",
+        "refs": [
+          "Table 1"
+        ],
+        "evidence_ids": [
+          "tab001"
+        ]
+      },
+      {
+        "id": "sent0022",
+        "text": "Benchmarks and evaluation settings.",
+        "paragraph_id": "p0008",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 25,
+          "end": 25
+        },
+        "locator_text": "paper L25",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0023",
+        "text": "| Benchmark | Source | Metric | Output length |",
+        "paragraph_id": "p0009",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 27,
+          "end": 27
+        },
+        "locator_text": "paper L27",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0024",
+        "text": "|---|---|---|---|",
+        "paragraph_id": "p0010",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 28,
+          "end": 28
+        },
+        "locator_text": "paper L28",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0025",
+        "text": "| Summarization | CNN/DM | ROUGE-L | 128 tokens |",
+        "paragraph_id": "p0011",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 29,
+          "end": 29
+        },
+        "locator_text": "paper L29",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0026",
+        "text": "| Code generation | HumanEval | pass@1 | 256 tokens |",
+        "paragraph_id": "p0012",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 30,
+          "end": 30
+        },
+        "locator_text": "paper L30",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0027",
+        "text": "| Open QA | NaturalQuestions | exact match | 64 tokens |",
+        "paragraph_id": "p0013",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 31,
+          "end": 31
+        },
+        "locator_text": "paper L31",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0028",
+        "text": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32.",
+        "paragraph_id": "p0014",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0029",
+        "text": "Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+        "paragraph_id": "p0014",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0030",
+        "text": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+        "paragraph_id": "p0015",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0031",
+        "text": "Fixed-k decoding loses 1.1 ROUGE-L points at k=8 because of verification overhead rather than accuracy.",
+        "paragraph_id": "p0015",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0032",
+        "text": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+        "paragraph_id": "p0016",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 39,
+          "end": 39
+        },
+        "locator_text": "paper L39",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0033",
+        "text": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving.",
+        "paragraph_id": "p0017",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0034",
+        "text": "The controller is trained per model pair, so a new draft model requires 4 GPU-hours of calibration.",
+        "paragraph_id": "p0017",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0035",
+        "text": "We do not report energy consumption.",
+        "paragraph_id": "p0017",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0036",
+        "text": "Adapting the draft length at runtime removes the main tuning knob of speculative decoding.",
+        "paragraph_id": "p0018",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0037",
+        "text": "AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss.",
+        "paragraph_id": "p0018",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "refs": [],
+        "evidence_ids": []
+      },
+      {
+        "id": "sent0038",
+        "text": "Extending the controller to multi-node serving is left to future work.",
+        "paragraph_id": "p0018",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "refs": [],
+        "evidence_ids": []
+      }
+    ],
+    "figures": [
+      {
+        "id": "fig001",
+        "label": "Figure 1",
+        "caption": "Overview of AdaSpec. The controller observes recent acceptance statistics and selects the draft length k for the next verification round.",
+        "source_id": "p0006",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "section_id": "sec004",
+        "image_path": null,
+        "kind": "figure"
+      }
+    ],
+    "tables": [
+      {
+        "id": "tab001",
+        "label": "Table 1",
+        "caption": "Benchmarks and evaluation settings.",
+        "source_id": "p0008",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 25,
+          "end": 25
+        },
+        "locator_text": "paper L25",
+        "section_id": "sec005",
+        "table_text": "Table 1. Benchmarks and evaluation settings.",
+        "kind": "table"
+      }
+    ],
+    "numbers": [
+      {
+        "canonical": "41.2%",
+        "raw": "41.2%",
+        "value": "41.2",
+        "unit": "%",
+        "context": "On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32.",
+        "sentence_id": "sent0003",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "section_id": "sec002"
+      },
+      {
+        "canonical": "2.7x",
+        "raw": "2.7x",
+        "value": "2.7",
+        "unit": "x",
+        "context": "On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32.",
+        "sentence_id": "sent0003",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "section_id": "sec002"
+      },
+      {
+        "canonical": "1.5x",
+        "raw": "1.5x",
+        "value": "1.5",
+        "unit": "x",
+        "context": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "sentence_id": "sent0008",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003"
+      },
+      {
+        "canonical": "2.0x",
+        "raw": "2.0x",
+        "value": "2.0",
+        "unit": "x",
+        "context": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "sentence_id": "sent0008",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003"
+      },
+      {
+        "canonical": "0.9ms",
+        "raw": "0.9 ms",
+        "value": "0.9",
+        "unit": "ms",
+        "context": "The controller costs 0.9 ms per decision and runs on the same GPU as the draft model.",
+        "sentence_id": "sent0011",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 15,
+          "end": 15
+        },
+        "locator_text": "paper L15",
+        "section_id": "sec004"
+      },
+      {
+        "canonical": "0.7",
+        "raw": "0.7",
+        "value": "0.7",
+        "unit": "",
+        "context": "All experiments use greedy decoding for latency measurement and temperature 0.7 for quality measurement.",
+        "sentence_id": "sent0019",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "section_id": "sec005"
+      },
+      {
+        "canonical": "128tokens",
+        "raw": "128 tokens",
+        "value": "128",
+        "unit": "tokens",
+        "context": "| Summarization | CNN/DM | ROUGE-L | 128 tokens |",
+        "sentence_id": "sent0025",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 29,
+          "end": 29
+        },
+        "locator_text": "paper L29",
+        "section_id": "sec005"
+      },
+      {
+        "canonical": "256tokens",
+        "raw": "256 tokens",
+        "value": "256",
+        "unit": "tokens",
+        "context": "| Code generation | HumanEval | pass@1 | 256 tokens |",
+        "sentence_id": "sent0026",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 30,
+          "end": 30
+        },
+        "locator_text": "paper L30",
+        "section_id": "sec005"
+      },
+      {
+        "canonical": "64tokens",
+        "raw": "64 tokens",
+        "value": "64",
+        "unit": "tokens",
+        "context": "| Open QA | NaturalQuestions | exact match | 64 tokens |",
+        "sentence_id": "sent0027",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 31,
+          "end": 31
+        },
+        "locator_text": "paper L31",
+        "section_id": "sec005"
+      },
+      {
+        "canonical": "41.2%",
+        "raw": "41.2%",
+        "value": "41.2",
+        "unit": "%",
+        "context": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32.",
+        "sentence_id": "sent0028",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "33.8%",
+        "raw": "33.8%",
+        "value": "33.8",
+        "unit": "%",
+        "context": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32.",
+        "sentence_id": "sent0028",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "2.7x",
+        "raw": "2.7x",
+        "value": "2.7",
+        "unit": "x",
+        "context": "Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+        "sentence_id": "sent0029",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "0.3pt",
+        "raw": "0.3 points",
+        "value": "0.3",
+        "unit": "pt",
+        "context": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+        "sentence_id": "sent0030",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "0.2pt",
+        "raw": "0.2 points",
+        "value": "0.2",
+        "unit": "pt",
+        "context": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+        "sentence_id": "sent0030",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "95%",
+        "raw": "95%",
+        "value": "95",
+        "unit": "%",
+        "context": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+        "sentence_id": "sent0030",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "1.1rouge",
+        "raw": "1.1 ROUGE",
+        "value": "1.1",
+        "unit": "rouge",
+        "context": "Fixed-k decoding loses 1.1 ROUGE-L points at k=8 because of verification overhead rather than accuracy.",
+        "sentence_id": "sent0031",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "0.9ms",
+        "raw": "0.9 ms",
+        "value": "0.9",
+        "unit": "ms",
+        "context": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+        "sentence_id": "sent0032",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 39,
+          "end": 39
+        },
+        "locator_text": "paper L39",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "2%",
+        "raw": "2%",
+        "value": "2",
+        "unit": "%",
+        "context": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+        "sentence_id": "sent0032",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 39,
+          "end": 39
+        },
+        "locator_text": "paper L39",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "18.4ms",
+        "raw": "18.4 ms",
+        "value": "18.4",
+        "unit": "ms",
+        "context": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+        "sentence_id": "sent0032",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 39,
+          "end": 39
+        },
+        "locator_text": "paper L39",
+        "section_id": "sec006"
+      },
+      {
+        "canonical": "80gb",
+        "raw": "80 GB",
+        "value": "80",
+        "unit": "gb",
+        "context": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving.",
+        "sentence_id": "sent0033",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "section_id": "sec007"
+      },
+      {
+        "canonical": "2.7x",
+        "raw": "2.7x",
+        "value": "2.7",
+        "unit": "x",
+        "context": "AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss.",
+        "sentence_id": "sent0037",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008"
+      },
+      {
+        "canonical": "41.2%",
+        "raw": "41.2%",
+        "value": "41.2",
+        "unit": "%",
+        "context": "AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss.",
+        "sentence_id": "sent0037",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008"
+      }
+    ],
+    "materials": [
+      {
+        "id": "paper",
+        "path": "materials/paper.md",
+        "kind": "markdown",
+        "bytes": 3605,
+        "sha256": "7499bb234c9e5a84bf7463f5980fcc37266deb985fb2799c2c1e5ae409374208",
+        "parse_status": "parsed",
+        "diagnostics": [],
+        "text_tool": null
+      }
+    ]
+  },
+  "narrative": {
+    "problem": [
+      {
+        "sentence_id": "sent0005",
+        "text": "Autoregressive decoding emits one token per forward pass, so latency grows linearly with output length.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0006",
+        "text": "Prior speculative decoding fixes the number of draft tokens k, which is either too small to amortize verification cost or too large when the draft model is inaccurate.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0007",
+        "text": "This mismatch is the central problem we address.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 9,
+          "end": 9
+        },
+        "locator_text": "paper L9",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0008",
+        "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0009",
+        "text": "As a result, the same configuration that is optimal for summarization is far from optimal for code generation.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      }
+    ],
+    "approach": [
+      {
+        "sentence_id": "sent0002",
+        "text": "We present AdaSpec, a speculative decoding method that adapts the draft length per request instead of fixing it globally.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "refs": []
+      }
+    ],
+    "method": [
+      {
+        "sentence_id": "sent0010",
+        "text": "AdaSpec runs a lightweight controller that predicts draft acceptance from the last 16 observed tokens and sets k per request.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 15,
+          "end": 15
+        },
+        "locator_text": "paper L15",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0011",
+        "text": "The controller costs 0.9 ms per decision and runs on the same GPU as the draft model.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 15,
+          "end": 15
+        },
+        "locator_text": "paper L15",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0012",
+        "text": "We keep the target model unchanged and verify draft tokens with a single batched forward pass.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0013",
+        "text": "Rejected tokens are resampled so the final distribution matches the target model exactly.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0014",
+        "text": "This property is what allows us to claim no quality regression.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 17,
+          "end": 17
+        },
+        "locator_text": "paper L17",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0015",
+        "text": "Figure 1.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": [
+          "Figure 1"
+        ]
+      },
+      {
+        "sentence_id": "sent0016",
+        "text": "Overview of AdaSpec.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0017",
+        "text": "The controller observes recent acceptance statistics and selects the draft length k for the next verification round.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 19,
+          "end": 19
+        },
+        "locator_text": "paper L19",
+        "section_id": "sec004",
+        "section_heading": "2 Method",
+        "refs": []
+      }
+    ],
+    "setup": [
+      {
+        "sentence_id": "sent0003",
+        "text": "On three serving benchmarks AdaSpec reduces time per output token by 41.2% relative to standard decoding while keeping the output distribution unchanged, and it improves throughput by 2.7x at a batch size of 32.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 5,
+          "end": 5
+        },
+        "locator_text": "paper L5",
+        "section_id": "sec002",
+        "section_heading": "Abstract",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0008",
+        "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0018",
+        "text": "We evaluate on three benchmarks: summarization, code generation and open-domain question answering.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0019",
+        "text": "All experiments use greedy decoding for latency measurement and temperature 0.7 for quality measurement.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0020",
+        "text": "Baselines are standard decoding and fixed-k speculative decoding with k in {2, 4, 8}.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 23,
+          "end": 23
+        },
+        "locator_text": "paper L23",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0021",
+        "text": "Table 1.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 25,
+          "end": 25
+        },
+        "locator_text": "paper L25",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": [
+          "Table 1"
+        ]
+      },
+      {
+        "sentence_id": "sent0022",
+        "text": "Benchmarks and evaluation settings.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 25,
+          "end": 25
+        },
+        "locator_text": "paper L25",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0023",
+        "text": "| Benchmark | Source | Metric | Output length |",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 27,
+          "end": 27
+        },
+        "locator_text": "paper L27",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0024",
+        "text": "|---|---|---|---|",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 28,
+          "end": 28
+        },
+        "locator_text": "paper L28",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0025",
+        "text": "| Summarization | CNN/DM | ROUGE-L | 128 tokens |",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 29,
+          "end": 29
+        },
+        "locator_text": "paper L29",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0026",
+        "text": "| Code generation | HumanEval | pass@1 | 256 tokens |",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 30,
+          "end": 30
+        },
+        "locator_text": "paper L30",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0027",
+        "text": "| Open QA | NaturalQuestions | exact match | 64 tokens |",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 31,
+          "end": 31
+        },
+        "locator_text": "paper L31",
+        "section_id": "sec005",
+        "section_heading": "3 Experimental Setup",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0029",
+        "text": "Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0033",
+        "text": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "refs": []
+      }
+    ],
+    "results": [
+      {
+        "sentence_id": "sent0028",
+        "text": "AdaSpec reduces time per output token by 41.2% relative to standard decoding at batch size 1, and by 33.8% at batch size 32.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0029",
+        "text": "Throughput improves by 2.7x at batch size 32 on the summarization benchmark.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 35,
+          "end": 35
+        },
+        "locator_text": "paper L35",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0030",
+        "text": "Quality is unchanged within noise: ROUGE-L differs by 0.3 points and pass@1 differs by 0.2 points, both within the 95% confidence interval.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0031",
+        "text": "Fixed-k decoding loses 1.1 ROUGE-L points at k=8 because of verification overhead rather than accuracy.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 37,
+          "end": 37
+        },
+        "locator_text": "paper L37",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0032",
+        "text": "The controller adds 0.9 ms per decision, which is below 2% of the 18.4 ms median inter-token latency we measure on the 70B model.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 39,
+          "end": 39
+        },
+        "locator_text": "paper L39",
+        "section_id": "sec006",
+        "section_heading": "4 Results",
+        "refs": []
+      }
+    ],
+    "limitations": [
+      {
+        "sentence_id": "sent0008",
+        "text": "Existing systems report speedups between 1.5x and 2.0x, but they evaluate a single k per model pair and do not adapt at runtime.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 11,
+          "end": 11
+        },
+        "locator_text": "paper L11",
+        "section_id": "sec003",
+        "section_heading": "1 Introduction",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0033",
+        "text": "Our evaluation covers a single hardware configuration with 80 GB GPUs and does not test multi-node serving.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0034",
+        "text": "The controller is trained per model pair, so a new draft model requires 4 GPU-hours of calibration.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0035",
+        "text": "We do not report energy consumption.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 43,
+          "end": 43
+        },
+        "locator_text": "paper L43",
+        "section_id": "sec007",
+        "section_heading": "5 Limitations",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0038",
+        "text": "Extending the controller to multi-node serving is left to future work.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "refs": []
+      }
+    ],
+    "conclusion": [
+      {
+        "sentence_id": "sent0036",
+        "text": "Adapting the draft length at runtime removes the main tuning knob of speculative decoding.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0037",
+        "text": "AdaSpec keeps the target distribution unchanged, improves throughput by 2.7x, and reduces time per output token by 41.2% without measurable quality loss.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "refs": []
+      },
+      {
+        "sentence_id": "sent0038",
+        "text": "Extending the controller to multi-node serving is left to future work.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "refs": []
+      }
+    ],
+    "future": [
+      {
+        "sentence_id": "sent0038",
+        "text": "Extending the controller to multi-node serving is left to future work.",
+        "locator": {
+          "material_id": "paper",
+          "kind": "line",
+          "start": 47,
+          "end": 47
+        },
+        "locator_text": "paper L47",
+        "section_id": "sec008",
+        "section_heading": "6 Conclusion",
+        "refs": []
+      }
+    ]
+  },
+  "diagnostics": [],
+  "stats": {
+    "materials": 1,
+    "sections": 8,
+    "paragraphs": 18,
+    "sentences": 38,
+    "figures": 1,
+    "tables": 1,
+    "numbers": 22,
+    "usable_sentences": 38
+  }
+}
