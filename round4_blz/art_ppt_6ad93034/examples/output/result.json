@@ -1,0 +1,436 @@
+{
+  "schema": "academic-deck.result/1.0",
+  "case_id": "example-evidence-deck-001",
+  "status": "PASS",
+  "generated_at": "2026-12-14T04:04:13Z",
+  "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+  "summary": "面向小样本的学术文献证据抽取：一个可复核的基线 — 8 slides, generate mode, 22 evidence claims, generated 2026-12-14. Status PASS. Deliverables: deck.pptx, deck_plan.json, evidence_map.json, outline.json, check_report.json, summary.md.",
+  "language": "zh",
+  "mode": "generate",
+  "deck": {
+    "exists": true,
+    "path": "deck.pptx",
+    "bytes": 55226,
+    "sha256": "a1376b1692583ca62b78764f515ef6223b8185fa3c919dab06636a89c461918c",
+    "backend": "python-pptx",
+    "slides": 8,
+    "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+    "mode": "generate"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "role": "title",
+      "layout": "title",
+      "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+      "bullets": 0,
+      "evidence": 1,
+      "source": null
+    },
+    {
+      "index": 2,
+      "role": "agenda",
+      "layout": "content",
+      "title": "目录",
+      "bullets": 6,
+      "evidence": 0,
+      "source": null
+    },
+    {
+      "index": 3,
+      "role": "background",
+      "layout": "content",
+      "title": "1 引言",
+      "bullets": 3,
+      "evidence": 4,
+      "source": "short-paper.md"
+    },
+    {
+      "index": 4,
+      "role": "method",
+      "layout": "content",
+      "title": "3 方法",
+      "bullets": 4,
+      "evidence": 5,
+      "source": "short-paper.md"
+    },
+    {
+      "index": 5,
+      "role": "results",
+      "layout": "content",
+      "title": "4 实验",
+      "bullets": 4,
+      "evidence": 5,
+      "source": "short-paper.md"
+    },
+    {
+      "index": 6,
+      "role": "limitation",
+      "layout": "content",
+      "title": "5 局限性",
+      "bullets": 2,
+      "evidence": 3,
+      "source": "short-paper.md"
+    },
+    {
+      "index": 7,
+      "role": "conclusion",
+      "layout": "content",
+      "title": "6 结论",
+      "bullets": 2,
+      "evidence": 3,
+      "source": "short-paper.md"
+    },
+    {
+      "index": 8,
+      "role": "closing",
+      "layout": "closing",
+      "title": "谢谢 · 欢迎提问",
+      "bullets": 0,
+      "evidence": 1,
+      "source": null
+    }
+  ],
+  "slide_count": 8,
+  "outputs": [
+    {
+      "path": "deck.pptx",
+      "kind": "deck",
+      "bytes": 55226,
+      "sha256": "a1376b1692583ca62b78764f515ef6223b8185fa3c919dab06636a89c461918c"
+    },
+    {
+      "path": "deck_plan.json",
+      "kind": "plan",
+      "bytes": 18901,
+      "sha256": "4ade7464b229aac991966196d0c32a37cc4ce3555e20925d4a5a4d693514b384"
+    },
+    {
+      "path": "evidence_map.json",
+      "kind": "evidence",
+      "bytes": 9461,
+      "sha256": "fa8e279bf67d34547cd68508f9aa4b4ad83bcafec973162a9c8d9cd08adba4c1"
+    },
+    {
+      "path": "outline.json",
+      "kind": "outline",
+      "bytes": 18193,
+      "sha256": "aec82d5162473eabeac45a4be974919ff9447e2f2af1a0a99aea550a3da20c4c"
+    },
+    {
+      "path": "check_report.json",
+      "kind": "verification",
+      "bytes": 4421,
+      "sha256": "a001239e16e4ac67ccc55cdf3dab3eb4fda0aa86a0f6718110a9ee70f4b1e1ee"
+    },
+    {
+      "path": "change_log.json",
+      "kind": "log",
+      "bytes": 369,
+      "sha256": "bf61b5aad0dcaf9b5fa6900b520b7b1e954c9f7cbb9be43d4f5ce1cd08cdfdf2"
+    },
+    {
+      "path": "preview/manifest.json",
+      "kind": "preview",
+      "bytes": 730,
+      "sha256": "0f57345492e8c7c483994767adc8ebb404549bb35a1364fce9eac80ba1c66ecb"
+    },
+    {
+      "path": "usage.json",
+      "kind": "usage",
+      "bytes": 333,
+      "sha256": "f5f219bf2b94bf6a405e5477b8a0016891b9b7f4198daff4bfe7d2d1ec395138"
+    },
+    {
+      "path": "preview/slide-01.png",
+      "kind": "preview-image",
+      "bytes": 39040,
+      "sha256": "85c69ad9fed49266d786e983128bfa9f0e85912e0b973af9a329b34034accc65"
+    },
+    {
+      "path": "preview/slide-02.png",
+      "kind": "preview-image",
+      "bytes": 18189,
+      "sha256": "1b073b117aff946deebb24ce49fcfec69e76ddb608ecf37199633f22cbca6371"
+    },
+    {
+      "path": "preview/slide-03.png",
+      "kind": "preview-image",
+      "bytes": 50540,
+      "sha256": "98f195882e159f9e2cd277813365742b4227121f440beb6670eb8163bb85e8c4"
+    },
+    {
+      "path": "preview/slide-04.png",
+      "kind": "preview-image",
+      "bytes": 78797,
+      "sha256": "84d3b55576cd1b6af2c2bd697c34e1f230031a2ba4490e6f0eff72dbd67436b2"
+    },
+    {
+      "path": "preview/slide-05.png",
+      "kind": "preview-image",
+      "bytes": 63961,
+      "sha256": "0443d29fa1c74cc2eb581537c4d1ccca0cad815efe3bdfe1a0e1b622de1e09e0"
+    },
+    {
+      "path": "preview/slide-06.png",
+      "kind": "preview-image",
+      "bytes": 50555,
+      "sha256": "0bce08b82841f19ecd19660964901fd227eaea5768aa55953eef3df32370fff6"
+    },
+    {
+      "path": "preview/slide-07.png",
+      "kind": "preview-image",
+      "bytes": 56865,
+      "sha256": "f9b91649dfdeec4c34c6ab3b25c5ea91414d3dac9f775ddb859ef85740cc8137"
+    },
+    {
+      "path": "preview/slide-08.png",
+      "kind": "preview-image",
+      "bytes": 30976,
+      "sha256": "e006a72ccb47982cafaff2cd9a342c339af3dfc0ac7dbbdff176abfef510431d"
+    }
+  ],
+  "evidence": {
+    "path": "evidence_map.json",
+    "summary": {
+      "slides": 8,
+      "slides_with_evidence": 7,
+      "claims": 22,
+      "sources": [
+        "short-paper.md"
+      ]
+    }
+  },
+  "outline": {
+    "path": "outline.json",
+    "sections": 9,
+    "figures": 1,
+    "tables": 1
+  },
+  "verification": {
+    "ok": true,
+    "slides": 8,
+    "checks": [
+      {
+        "id": "file_exists",
+        "status": "pass"
+      },
+      {
+        "id": "zip_integrity",
+        "status": "pass"
+      },
+      {
+        "id": "opc_required_parts",
+        "status": "pass"
+      },
+      {
+        "id": "presentation_slide_list",
+        "status": "pass"
+      },
+      {
+        "id": "slide_parts_exist",
+        "status": "pass"
+      },
+      {
+        "id": "slides_parse",
+        "status": "pass"
+      },
+      {
+        "id": "slide_count",
+        "status": "pass"
+      },
+      {
+        "id": "slide_count_matches_plan",
+        "status": "pass"
+      },
+      {
+        "id": "no_empty_slides",
+        "status": "pass"
+      },
+      {
+        "id": "no_missing_titles",
+        "status": "pass"
+      },
+      {
+        "id": "no_placeholder_text",
+        "status": "pass"
+      },
+      {
+        "id": "notes_present",
+        "status": "pass"
+      },
+      {
+        "id": "text_fit_estimate",
+        "status": "pass"
+      },
+      {
+        "id": "bullets_traceable",
+        "status": "pass"
+      },
+      {
+        "id": "evidence_coverage",
+        "status": "pass"
+      },
+      {
+        "id": "result_exists",
+        "status": "pass"
+      },
+      {
+        "id": "result_parses",
+        "status": "pass"
+      },
+      {
+        "id": "contract_fields_filled",
+        "status": "pass"
+      },
+      {
+        "id": "case_id_present",
+        "status": "pass"
+      },
+      {
+        "id": "status_honest",
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "preview": {
+    "schema": "academic-deck.preview/1.0",
+    "generated_at": "2026-12-14T04:04:13Z",
+    "pptx": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_6ad93034\\examples\\output\\deck.pptx",
+    "method": "schematic",
+    "fidelity": "low (schematic drawing from plan, NOT a PowerPoint render)",
+    "files": [
+      "slide-01.png",
+      "slide-02.png",
+      "slide-03.png",
+      "slide-04.png",
+      "slide-05.png",
+      "slide-06.png",
+      "slide-07.png",
+      "slide-08.png"
+    ],
+    "notes": [
+      "LibreOffice/soffice not found",
+      "Pillow schematic from deck_plan.json (approximation, not a PowerPoint render)"
+    ],
+    "soffice": null,
+    "font": "C:\\Windows\\Fonts\\msyh.ttc"
+  },
+  "usage": {},
+  "limitations": [
+    "Preview images are schematic drawings from the plan, not a PowerPoint render; install LibreOffice for PDF-fidelity previews."
+  ],
+  "unfilled_contract_fields": [],
+  "edit_log": [],
+  "evidence_map": {
+    "path": "evidence_map.json",
+    "summary": {
+      "slides": 8,
+      "slides_with_evidence": 7,
+      "claims": 22,
+      "sources": [
+        "short-paper.md"
+      ]
+    }
+  },
+  "quality_checks": {
+    "ok": true,
+    "slides": 8,
+    "checks": [
+      {
+        "id": "file_exists",
+        "status": "pass"
+      },
+      {
+        "id": "zip_integrity",
+        "status": "pass"
+      },
+      {
+        "id": "opc_required_parts",
+        "status": "pass"
+      },
+      {
+        "id": "presentation_slide_list",
+        "status": "pass"
+      },
+      {
+        "id": "slide_parts_exist",
+        "status": "pass"
+      },
+      {
+        "id": "slides_parse",
+        "status": "pass"
+      },
+      {
+        "id": "slide_count",
+        "status": "pass"
+      },
+      {
+        "id": "slide_count_matches_plan",
+        "status": "pass"
+      },
+      {
+        "id": "no_empty_slides",
+        "status": "pass"
+      },
+      {
+        "id": "no_missing_titles",
+        "status": "pass"
+      },
+      {
+        "id": "no_placeholder_text",
+        "status": "pass"
+      },
+      {
+        "id": "notes_present",
+        "status": "pass"
+      },
+      {
+        "id": "text_fit_estimate",
+        "status": "pass"
+      },
+      {
+        "id": "bullets_traceable",
+        "status": "pass"
+      },
+      {
+        "id": "evidence_coverage",
+        "status": "pass"
+      },
+      {
+        "id": "result_exists",
+        "status": "pass"
+      },
+      {
+        "id": "result_parses",
+        "status": "pass"
+      },
+      {
+        "id": "contract_fields_filled",
+        "status": "pass"
+      },
+      {
+        "id": "case_id_present",
+        "status": "pass"
+      },
+      {
+        "id": "status_honest",
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "contract_fields": [
+    "case_id",
+    "status",
+    "slides",
+    "outputs",
+    "evidence_map",
+    "limitations",
+    "summary",
+    "quality_checks"
+  ]
+}

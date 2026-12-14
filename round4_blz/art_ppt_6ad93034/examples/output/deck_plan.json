@@ -1,0 +1,483 @@
+{
+  "schema": "academic-deck.plan/1.0",
+  "case_id": "example-evidence-deck-001",
+  "generated_at": "2026-12-14T04:04:12Z",
+  "mode": "generate",
+  "language": "zh",
+  "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+  "meta": {
+    "target_slides": 8,
+    "achieved_slides": 8,
+    "audience": "课题组研究生与导师",
+    "duration_min": 12,
+    "template": "",
+    "sources": [
+      "short-paper.md"
+    ],
+    "notes_required": true,
+    "bullet_char_limit": 62
+  },
+  "slides": [
+    {
+      "index": 1,
+      "role": "title",
+      "layout": "title",
+      "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+      "subtitle": "课题组研究生与导师 · 12 分钟 · 8 页",
+      "bullets": [],
+      "notes": "讲解：本报告基于 short-paper.md 组织，预计 12 分钟。先交代问题，再给方法与结果，最后说明局限。",
+      "evidence": [
+        {
+          "id": "e01-01",
+          "kind": "title",
+          "quote": "面向小样本的学术文献证据抽取：一个可复核的基线",
+          "source": "short-paper.md",
+          "section": "title",
+          "locator": "document title"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      }
+    },
+    {
+      "index": 2,
+      "role": "agenda",
+      "layout": "content",
+      "title": "目录",
+      "bullets": [
+        "1 引言",
+        "2 相关工作",
+        "3 方法",
+        "4 实验",
+        "5 局限性",
+        "6 结论"
+      ],
+      "bullets_detail": [
+        {
+          "text": "1 引言",
+          "quote": "1 引言",
+          "line": 0
+        },
+        {
+          "text": "2 相关工作",
+          "quote": "2 相关工作",
+          "line": 0
+        },
+        {
+          "text": "3 方法",
+          "quote": "3 方法",
+          "line": 0
+        },
+        {
+          "text": "4 实验",
+          "quote": "4 实验",
+          "line": 0
+        },
+        {
+          "text": "5 局限性",
+          "quote": "5 局限性",
+          "line": 0
+        },
+        {
+          "text": "6 结论",
+          "quote": "6 结论",
+          "line": 0
+        }
+      ],
+      "notes": "讲解：按 6 个部分展开，先问题后证据。过渡：1 引言。",
+      "evidence": [],
+      "visual": {
+        "kind": "none"
+      }
+    },
+    {
+      "index": 3,
+      "role": "background",
+      "layout": "content",
+      "title": "1 引言",
+      "bullets": [
+        "要点与原文脱节，听众无法复核；",
+        "论文结构被压平，方法、实验、局限混在一页；",
+        "图表引用被忽略，幻灯片只剩抽象结论。"
+      ],
+      "bullets_detail": [
+        {
+          "text": "要点与原文脱节，听众无法复核；",
+          "quote": "要点与原文脱节，听众无法复核；",
+          "line": 11,
+          "clipped": false
+        },
+        {
+          "text": "论文结构被压平，方法、实验、局限混在一页；",
+          "quote": "论文结构被压平，方法、实验、局限混在一页；",
+          "line": 12,
+          "clipped": false
+        },
+        {
+          "text": "图表引用被忽略，幻灯片只剩抽象结论。",
+          "quote": "图表引用被忽略，幻灯片只剩抽象结论。",
+          "line": 13,
+          "clipped": false
+        }
+      ],
+      "takeaway": "现有的大模型演示生成工具往往直接输出整页文字，读者无法判断哪句话来自原文。",
+      "notes": "讲解：本页主张「1 引言」。先给出结论，再用下面的证据支撑。\n证据：short-paper.md · §1 引言 · lead sentence，原文：「要点与原文脱节，听众无法复核；」\n过渡：下一页进入「3 方法」。",
+      "evidence": [
+        {
+          "id": "e03-01",
+          "kind": "takeaway",
+          "quote": "现有的大模型演示生成工具往往直接输出整页文字，读者无法判断哪句话来自原文。",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "lead sentence"
+        },
+        {
+          "id": "e03-02",
+          "kind": "bullet",
+          "quote": "要点与原文脱节，听众无法复核；",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 11"
+        },
+        {
+          "id": "e03-03",
+          "kind": "bullet",
+          "quote": "论文结构被压平，方法、实验、局限混在一页；",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 12"
+        },
+        {
+          "id": "e03-04",
+          "kind": "bullet",
+          "quote": "图表引用被忽略，幻灯片只剩抽象结论。",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 13"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "source": "short-paper.md",
+      "section": "1 引言"
+    },
+    {
+      "index": 4,
+      "role": "method",
+      "layout": "content",
+      "title": "3 方法",
+      "bullets": [
+        "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+        "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+        "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+        "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。"
+      ],
+      "bullets_detail": [
+        {
+          "text": "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+          "quote": "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+          "line": 31,
+          "clipped": false
+        },
+        {
+          "text": "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+          "quote": "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+          "line": 27,
+          "clipped": false
+        },
+        {
+          "text": "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+          "quote": "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+          "line": 28,
+          "clipped": false
+        },
+        {
+          "text": "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。",
+          "quote": "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。",
+          "line": 29,
+          "clipped": false
+        }
+      ],
+      "takeaway": "整个流程分为三个阶段，如图 1 所示。",
+      "notes": "讲解：本页主张「3 方法」。先给出结论，再用下面的证据支撑。\n证据：short-paper.md · §3 方法 · lead sentence，原文：「为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。」\n过渡：下一页进入「4 实验」。",
+      "evidence": [
+        {
+          "id": "e04-01",
+          "kind": "takeaway",
+          "quote": "整个流程分为三个阶段，如图 1 所示。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "lead sentence"
+        },
+        {
+          "id": "e04-02",
+          "kind": "bullet",
+          "quote": "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 31"
+        },
+        {
+          "id": "e04-03",
+          "kind": "bullet",
+          "quote": "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 27"
+        },
+        {
+          "id": "e04-04",
+          "kind": "bullet",
+          "quote": "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 28"
+        },
+        {
+          "id": "e04-05",
+          "kind": "bullet",
+          "quote": "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 29"
+        }
+      ],
+      "visual": {
+        "kind": "figure",
+        "label": "图 1",
+        "caption": "图 1 证据抽取流程：结构恢复、句子抽取、引用绑定三个阶段串行执行。",
+        "path": "",
+        "exists": false
+      },
+      "source": "short-paper.md",
+      "section": "3 方法"
+    },
+    {
+      "index": 5,
+      "role": "results",
+      "layout": "content",
+      "title": "4 实验",
+      "bullets": [
+        "表 1 评测结果：引用一致率与人工耗时对比。",
+        "引用一致率 — 人工基线 96%；本文流程 92%",
+        "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+        "结构完整度 — 人工基线 100%；本文流程 88%"
+      ],
+      "bullets_detail": [
+        {
+          "text": "表 1 评测结果：引用一致率与人工耗时对比。",
+          "quote": "表 1 评测结果：引用一致率与人工耗时对比。",
+          "line": 39,
+          "clipped": false
+        },
+        {
+          "text": "引用一致率 — 人工基线 96%；本文流程 92%",
+          "quote": "引用一致率 — 人工基线 96%；本文流程 92%",
+          "line": 41,
+          "clipped": false
+        },
+        {
+          "text": "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+          "quote": "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+          "line": 42,
+          "clipped": false
+        },
+        {
+          "text": "结构完整度 — 人工基线 100%；本文流程 88%",
+          "quote": "结构完整度 — 人工基线 100%；本文流程 88%",
+          "line": 43,
+          "clipped": false
+        }
+      ],
+      "takeaway": "我们在 40 篇公开论文上评测，覆盖自然语言处理与数据库两个方向，每篇论文生成 8 至 12 页。",
+      "notes": "讲解：本页主张「4 实验」。先给出结论，再用下面的证据支撑。\n证据：short-paper.md · §4 实验 · lead sentence，原文：「表 1 评测结果：引用一致率与人工耗时对比。」\n过渡：下一页进入「5 局限性」。",
+      "evidence": [
+        {
+          "id": "e05-01",
+          "kind": "takeaway",
+          "quote": "我们在 40 篇公开论文上评测，覆盖自然语言处理与数据库两个方向，每篇论文生成 8 至 12 页。",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "lead sentence"
+        },
+        {
+          "id": "e05-02",
+          "kind": "bullet",
+          "quote": "表 1 评测结果：引用一致率与人工耗时对比。",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 39"
+        },
+        {
+          "id": "e05-03",
+          "kind": "bullet",
+          "quote": "引用一致率 — 人工基线 96%；本文流程 92%",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 41"
+        },
+        {
+          "id": "e05-04",
+          "kind": "bullet",
+          "quote": "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 42"
+        },
+        {
+          "id": "e05-05",
+          "kind": "bullet",
+          "quote": "结构完整度 — 人工基线 100%；本文流程 88%",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 43"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "source": "short-paper.md",
+      "section": "4 实验"
+    },
+    {
+      "index": 6,
+      "role": "limitation",
+      "layout": "content",
+      "title": "5 局限性",
+      "bullets": [
+        "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+        "此外，模板适配只覆盖占位符填充，没有重排版式。"
+      ],
+      "bullets_detail": [
+        {
+          "text": "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+          "quote": "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+          "line": 49,
+          "clipped": false
+        },
+        {
+          "text": "此外，模板适配只覆盖占位符填充，没有重排版式。",
+          "quote": "此外，模板适配只覆盖占位符填充，没有重排版式。",
+          "line": 49,
+          "clipped": false
+        }
+      ],
+      "takeaway": "本文的评测规模有限，40 篇论文不足以覆盖所有学科。",
+      "notes": "讲解：本页主张「5 局限性」。先给出结论，再用下面的证据支撑。\n证据：short-paper.md · §5 局限性 · lead sentence，原文：「公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。」\n过渡：下一页进入「6 结论」。",
+      "evidence": [
+        {
+          "id": "e06-01",
+          "kind": "takeaway",
+          "quote": "本文的评测规模有限，40 篇论文不足以覆盖所有学科。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "lead sentence"
+        },
+        {
+          "id": "e06-02",
+          "kind": "bullet",
+          "quote": "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "line 49"
+        },
+        {
+          "id": "e06-03",
+          "kind": "bullet",
+          "quote": "此外，模板适配只覆盖占位符填充，没有重排版式。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "line 49"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "source": "short-paper.md",
+      "section": "5 局限性"
+    },
+    {
+      "index": 7,
+      "role": "conclusion",
+      "layout": "content",
+      "title": "6 结论",
+      "bullets": [
+        "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+        "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。"
+      ],
+      "bullets_detail": [
+        {
+          "text": "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+          "quote": "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+          "line": 53,
+          "clipped": false
+        },
+        {
+          "text": "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。",
+          "quote": "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。",
+          "line": 53,
+          "clipped": false
+        }
+      ],
+      "takeaway": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+      "notes": "讲解：本页主张「6 结论」。先给出结论，再用下面的证据支撑。\n证据：short-paper.md · §6 结论 · lead sentence，原文：「实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。」\n过渡：下一页进入「谢谢 · 欢迎提问」。",
+      "evidence": [
+        {
+          "id": "e07-01",
+          "kind": "takeaway",
+          "quote": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "lead sentence"
+        },
+        {
+          "id": "e07-02",
+          "kind": "bullet",
+          "quote": "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "line 53"
+        },
+        {
+          "id": "e07-03",
+          "kind": "bullet",
+          "quote": "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "line 53"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "source": "short-paper.md",
+      "section": "6 结论"
+    },
+    {
+      "index": 8,
+      "role": "closing",
+      "layout": "closing",
+      "title": "谢谢 · 欢迎提问",
+      "subtitle": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+      "bullets": [],
+      "bullets_detail": [],
+      "notes": "讲解：回到主线，重申一句结论，然后进入提问。",
+      "evidence": [
+        {
+          "id": "e08-01",
+          "kind": "takeaway",
+          "quote": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+          "source": "short-paper.md",
+          "section": "conclusion",
+          "locator": "summary"
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      }
+    }
+  ],
+  "warnings": []
+}

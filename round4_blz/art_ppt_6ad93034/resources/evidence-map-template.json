@@ -1,0 +1,47 @@
+{
+  "schema": "academic-deck.evidence-map/1.0",
+  "case_id": "example-evidence-deck-001",
+  "deck_title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+  "generated_at": "2026-01-01T00:00:00Z",
+  "rule": "Every claim is a verbatim quote from the source material; no number is recomputed or rounded by this tool.",
+  "slides": [
+    {
+      "slide": 1,
+      "role": "title",
+      "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+      "claims": [
+        {
+          "claim": "面向小样本的学术文献证据抽取：一个可复核的基线",
+          "kind": "title",
+          "quote": "面向小样本的学术文献证据抽取：一个可复核的基线",
+          "source": "short-paper.md",
+          "section": "title",
+          "locator": "document title"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 3,
+      "role": "background",
+      "title": "1 引言",
+      "claims": [
+        {
+          "claim": "要点与原文脱节，听众无法复核；",
+          "kind": "bullet",
+          "quote": "要点与原文脱节，听众无法复核；",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 10"
+        }
+      ],
+      "unverified": false
+    }
+  ],
+  "summary": {
+    "slides": 8,
+    "slides_with_evidence": 7,
+    "claims": 22,
+    "sources": ["short-paper.md"]
+  }
+}

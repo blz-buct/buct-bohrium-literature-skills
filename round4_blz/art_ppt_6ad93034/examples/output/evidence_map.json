@@ -1,0 +1,256 @@
+{
+  "schema": "academic-deck.evidence-map/1.0",
+  "case_id": "example-evidence-deck-001",
+  "deck_title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+  "generated_at": "2026-12-14T04:04:12Z",
+  "rule": "Every claim is a verbatim quote from the source material; no number is recomputed or rounded by this tool.",
+  "slides": [
+    {
+      "slide": 1,
+      "role": "title",
+      "title": "面向小样本的学术文献证据抽取：一个可复核的基线",
+      "claims": [
+        {
+          "claim": "面向小样本的学术文献证据抽取：一个可复核的基线",
+          "kind": "title",
+          "quote": "面向小样本的学术文献证据抽取：一个可复核的基线",
+          "source": "short-paper.md",
+          "section": "title",
+          "locator": "document title"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 2,
+      "role": "agenda",
+      "title": "目录",
+      "claims": [],
+      "unverified": true
+    },
+    {
+      "slide": 3,
+      "role": "background",
+      "title": "1 引言",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "现有的大模型演示生成工具往往直接输出整页文字，读者无法判断哪句话来自原文。",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "lead sentence"
+        },
+        {
+          "claim": "要点与原文脱节，听众无法复核；",
+          "kind": "bullet",
+          "quote": "要点与原文脱节，听众无法复核；",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 11"
+        },
+        {
+          "claim": "论文结构被压平，方法、实验、局限混在一页；",
+          "kind": "bullet",
+          "quote": "论文结构被压平，方法、实验、局限混在一页；",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 12"
+        },
+        {
+          "claim": "图表引用被忽略，幻灯片只剩抽象结论。",
+          "kind": "bullet",
+          "quote": "图表引用被忽略，幻灯片只剩抽象结论。",
+          "source": "short-paper.md",
+          "section": "1 引言",
+          "locator": "line 13"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 4,
+      "role": "method",
+      "title": "3 方法",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "整个流程分为三个阶段，如图 1 所示。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "lead sentence"
+        },
+        {
+          "claim": "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+          "kind": "bullet",
+          "quote": "为避免改写带来的语义漂移，我们不做同义改写，只做截断，且截断点落在从句边界。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 31"
+        },
+        {
+          "claim": "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+          "kind": "bullet",
+          "quote": "结构恢复：按 Markdown 标题层级恢复章节，识别摘要、方法、实验、局限、结论等角色；",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 27"
+        },
+        {
+          "claim": "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+          "kind": "bullet",
+          "quote": "句子抽取：在每个章节内保留完整句子，过滤过短的过渡句，优先保留带数值的句子；",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 28"
+        },
+        {
+          "claim": "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。",
+          "kind": "bullet",
+          "quote": "引用绑定：为每条要点记录章节、行号与原文，生成 evidence_map.json。",
+          "source": "short-paper.md",
+          "section": "3 方法",
+          "locator": "line 29"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 5,
+      "role": "results",
+      "title": "4 实验",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "我们在 40 篇公开论文上评测，覆盖自然语言处理与数据库两个方向，每篇论文生成 8 至 12 页。",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "lead sentence"
+        },
+        {
+          "claim": "表 1 评测结果：引用一致率与人工耗时对比。",
+          "kind": "bullet",
+          "quote": "表 1 评测结果：引用一致率与人工耗时对比。",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 39"
+        },
+        {
+          "claim": "引用一致率 — 人工基线 96%；本文流程 92%",
+          "kind": "bullet",
+          "quote": "引用一致率 — 人工基线 96%；本文流程 92%",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 41"
+        },
+        {
+          "claim": "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+          "kind": "bullet",
+          "quote": "单篇耗时 — 人工基线 95 分钟；本文流程 12 分钟",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 42"
+        },
+        {
+          "claim": "结构完整度 — 人工基线 100%；本文流程 88%",
+          "kind": "bullet",
+          "quote": "结构完整度 — 人工基线 100%；本文流程 88%",
+          "source": "short-paper.md",
+          "section": "4 实验",
+          "locator": "line 43"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 6,
+      "role": "limitation",
+      "title": "5 局限性",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "本文的评测规模有限，40 篇论文不足以覆盖所有学科。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "lead sentence"
+        },
+        {
+          "claim": "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+          "kind": "bullet",
+          "quote": "公式密集的论文在文本抽取阶段会丢失符号，扫描版 PDF 没有文本层，当前版本无法处理。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "line 49"
+        },
+        {
+          "claim": "此外，模板适配只覆盖占位符填充，没有重排版式。",
+          "kind": "bullet",
+          "quote": "此外，模板适配只覆盖占位符填充，没有重排版式。",
+          "source": "short-paper.md",
+          "section": "5 局限性",
+          "locator": "line 49"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 7,
+      "role": "conclusion",
+      "title": "6 结论",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "lead sentence"
+        },
+        {
+          "claim": "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+          "kind": "bullet",
+          "quote": "实验显示该流程能把单篇准备时间从 95 分钟降到 12 分钟，引用一致率为 92%。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "line 53"
+        },
+        {
+          "claim": "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。",
+          "kind": "bullet",
+          "quote": "下一步计划加入公式与表格的结构化抽取，并在更多学科上扩大评测。",
+          "source": "short-paper.md",
+          "section": "6 结论",
+          "locator": "line 53"
+        }
+      ],
+      "unverified": false
+    },
+    {
+      "slide": 8,
+      "role": "closing",
+      "title": "谢谢 · 欢迎提问",
+      "claims": [
+        {
+          "claim": "",
+          "kind": "takeaway",
+          "quote": "本文给出一个可复核的证据抽取基线，把演示生成拆成结构恢复、句子抽取与引用绑定三步。",
+          "source": "short-paper.md",
+          "section": "conclusion",
+          "locator": "summary"
+        }
+      ],
+      "unverified": false
+    }
+  ],
+  "summary": {
+    "slides": 8,
+    "slides_with_evidence": 7,
+    "claims": 22,
+    "sources": [
+      "short-paper.md"
+    ]
+  }
+}

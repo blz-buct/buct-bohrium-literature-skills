@@ -1,0 +1,22 @@
+{
+  "case_id": "example-evidence-deck-001",
+  "task": "根据 short-paper.md 生成一份 8 页左右的组会汇报 PPT，保留证据映射，并按契约输出 result.json。",
+  "materials": ["short-paper.md"],
+  "requirements": {
+    "target_slides": 8,
+    "duration_min": 12,
+    "audience": "课题组研究生与导师",
+    "language": "zh",
+    "notes_required": true
+  },
+  "output_contract": {
+    "case_id": "案例标识",
+    "status": "PASS / PARTIAL / FAILED",
+    "slides": "逐页清单",
+    "outputs": "交付文件清单",
+    "evidence_map": "要点到原文的映射文件",
+    "limitations": "已知限制",
+    "summary": "人类可读摘要",
+    "quality_checks": "自检结果"
+  }
+}

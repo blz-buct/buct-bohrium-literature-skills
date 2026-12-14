@@ -1,0 +1,13 @@
+{
+  "schema": "academic-deck.usage/1.0",
+  "requests": 1,
+  "budget": {
+    "requests": 64,
+    "seconds": 900
+  },
+  "wall_seconds": 0.41,
+  "backend": "python-pptx",
+  "offline": true,
+  "model_calls": 0,
+  "note": "Deterministic local pipeline; one local run consumes 1 of the 64-request budget and 0 model calls."
+}

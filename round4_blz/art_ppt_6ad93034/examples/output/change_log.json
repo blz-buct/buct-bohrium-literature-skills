@@ -1,0 +1,18 @@
+{
+  "schema": "academic-deck.change-log/1.0",
+  "generated_at": "2026-12-14T04:04:13Z",
+  "mode": "generate",
+  "backend": "python-pptx",
+  "template": null,
+  "starting_deck": null,
+  "edit_log": [],
+  "requested_edits": [],
+  "materials": [
+    {
+      "rel": "short-paper.md",
+      "kind": "md"
+    }
+  ],
+  "warnings": [],
+  "duration_s": 0.41
+}

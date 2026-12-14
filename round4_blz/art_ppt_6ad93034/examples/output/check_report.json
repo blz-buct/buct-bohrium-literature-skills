@@ -1,0 +1,191 @@
+{
+  "schema": "academic-deck.check/1.0",
+  "generated_at": "2026-12-14T04:04:13Z",
+  "pptx": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_6ad93034\\examples\\output\\deck.pptx",
+  "ok": true,
+  "slides": 8,
+  "checks": [
+    {
+      "id": "file_exists",
+      "status": "pass",
+      "detail": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_6ad93034\\examples\\output\\deck.pptx (55226 bytes)"
+    },
+    {
+      "id": "zip_integrity",
+      "status": "pass",
+      "detail": "zip CRC ok"
+    },
+    {
+      "id": "opc_required_parts",
+      "status": "pass",
+      "detail": "all required parts present"
+    },
+    {
+      "id": "presentation_slide_list",
+      "status": "pass",
+      "detail": "presentation lists 8 slides"
+    },
+    {
+      "id": "slide_parts_exist",
+      "status": "pass",
+      "detail": "all 8 slide parts exist"
+    },
+    {
+      "id": "slides_parse",
+      "status": "pass",
+      "detail": "all slides parsed"
+    },
+    {
+      "id": "slide_count",
+      "status": "pass",
+      "detail": "8 slide parts, 8 parsed"
+    },
+    {
+      "id": "slide_count_matches_plan",
+      "status": "pass",
+      "detail": "deck=8 plan=8"
+    },
+    {
+      "id": "no_empty_slides",
+      "status": "pass",
+      "detail": "all slides carry text"
+    },
+    {
+      "id": "no_missing_titles",
+      "status": "pass",
+      "detail": "every slide starts with a title"
+    },
+    {
+      "id": "no_placeholder_text",
+      "status": "pass",
+      "detail": "no placeholder prompts left"
+    },
+    {
+      "id": "notes_present",
+      "status": "pass",
+      "detail": "speaker notes present on every content slide"
+    },
+    {
+      "id": "text_fit_estimate",
+      "status": "pass",
+      "detail": "no text box looks overfull"
+    },
+    {
+      "id": "bullets_traceable",
+      "status": "pass",
+      "detail": "every bullet maps to a verbatim source quote"
+    },
+    {
+      "id": "evidence_coverage",
+      "status": "pass",
+      "detail": "7/8 slides carry evidence"
+    },
+    {
+      "id": "result_exists",
+      "status": "pass",
+      "detail": "result.json present"
+    },
+    {
+      "id": "result_parses",
+      "status": "pass",
+      "detail": "result.json parses"
+    },
+    {
+      "id": "contract_fields_filled",
+      "status": "pass",
+      "detail": "all 8 contract fields filled"
+    },
+    {
+      "id": "case_id_present",
+      "status": "pass",
+      "detail": "case_id=example-evidence-deck-001"
+    },
+    {
+      "id": "status_honest",
+      "status": "pass",
+      "detail": "status=PASS"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "per_slide": [
+    {
+      "slide": 1,
+      "chars": 40,
+      "paragraphs": 2,
+      "notes_chars": 53,
+      "tight_boxes": 0,
+      "max_ratio": 0.33,
+      "placeholder_left": false
+    },
+    {
+      "slide": 2,
+      "chars": 38,
+      "paragraphs": 14,
+      "notes_chars": 25,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 3,
+      "chars": 120,
+      "paragraphs": 8,
+      "notes_chars": 99,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 4,
+      "chars": 207,
+      "paragraphs": 9,
+      "notes_chars": 122,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 5,
+      "chars": 158,
+      "paragraphs": 9,
+      "notes_chars": 105,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 6,
+      "chars": 118,
+      "paragraphs": 7,
+      "notes_chars": 127,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 7,
+      "chars": 137,
+      "paragraphs": 7,
+      "notes_chars": 125,
+      "tight_boxes": 0,
+      "max_ratio": 0.54,
+      "placeholder_left": false
+    },
+    {
+      "slide": 8,
+      "chars": 48,
+      "paragraphs": 2,
+      "notes_chars": 22,
+      "tight_boxes": 0,
+      "max_ratio": 0.37,
+      "placeholder_left": false
+    }
+  ],
+  "stats": {
+    "slides": 8,
+    "bytes": 55226,
+    "checks": 20,
+    "passed": 20
+  }
+}

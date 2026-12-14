@@ -1,0 +1,23 @@
+{
+  "schema": "academic-deck.preview/1.0",
+  "generated_at": "2026-12-14T04:04:13Z",
+  "pptx": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_6ad93034\\examples\\output\\deck.pptx",
+  "method": "schematic",
+  "fidelity": "low (schematic drawing from plan, NOT a PowerPoint render)",
+  "files": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png",
+    "slide-04.png",
+    "slide-05.png",
+    "slide-06.png",
+    "slide-07.png",
+    "slide-08.png"
+  ],
+  "notes": [
+    "LibreOffice/soffice not found",
+    "Pillow schematic from deck_plan.json (approximation, not a PowerPoint render)"
+  ],
+  "soffice": null,
+  "font": "C:\\Windows\\Fonts\\msyh.ttc"
+}
