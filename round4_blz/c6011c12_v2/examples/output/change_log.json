@@ -1,0 +1,278 @@
+{
+  "spec": "style_spec.json",
+  "figures": [
+    {
+      "figure": "fig01-workflow.svg",
+      "output": "fig01-workflow.svg",
+      "panel_label": "a",
+      "panel_label_found": true,
+      "changes": {
+        "color:#000000->#1a1a1a": 2,
+        "color:#000080->#0072b2": 2,
+        "color:#0000ff->#0072b2": 9,
+        "color:#006400->#009e73": 2,
+        "color:#228b22->#009e73": 1,
+        "color:#404040->#333333": 1,
+        "color:#4b0082->#cc79a7": 1,
+        "color:#555555->#333333": 1,
+        "color:#8b0000->#d55e00": 3,
+        "color:#8b4513->#d55e00": 2,
+        "color:#90ee90->#009e73": 1,
+        "color:#9370db->#cc79a7": 1,
+        "color:#add8e6->#56b4e9": 1,
+        "color:#b8860b->#e69f00": 1,
+        "color:#f0e68c->#e69f00": 1,
+        "color:#ff0000->#d55e00": 2,
+        "color:#ff8c00->#e69f00": 5,
+        "color:#ffd700->#e69f00": 1,
+        "font-family:Times New Roman->Arial": 12,
+        "font-size:11->12": 3,
+        "font-size:13->14": 3,
+        "font-size:19->16": 1,
+        "panel-label:A->a": 1,
+        "stroke-width:2.5->2": 3,
+        "stroke-width:3->2": 13
+      },
+      "color_map_applied": {
+        "#000000": {
+          "to": "#1a1a1a",
+          "reason": "gray-snapped-by-luminance"
+        },
+        "#8b0000": {
+          "to": "#d55e00",
+          "reason": "nearest-categorical-deltaE-35.0"
+        },
+        "#ffd700": {
+          "to": "#e69f00",
+          "reason": "explicit-color_map"
+        },
+        "#ff8c00": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-20.4"
+        },
+        "#0000ff": {
+          "to": "#0072b2",
+          "reason": "explicit-color_map"
+        },
+        "#9370db": {
+          "to": "#cc79a7",
+          "reason": "explicit-color_map"
+        },
+        "#4b0082": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-60.4"
+        },
+        "#ff0000": {
+          "to": "#d55e00",
+          "reason": "explicit-color_map"
+        },
+        "#404040": {
+          "to": "#333333",
+          "reason": "gray-snapped-by-luminance"
+        },
+        "#add8e6": {
+          "to": "#56b4e9",
+          "reason": "nearest-categorical-deltaE-27.2"
+        },
+        "#000080": {
+          "to": "#0072b2",
+          "reason": "nearest-categorical-deltaE-64.5"
+        },
+        "#f0e68c": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-43.8"
+        },
+        "#b8860b": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-17.8"
+        },
+        "#8b4513": {
+          "to": "#d55e00",
+          "reason": "nearest-categorical-deltaE-32.6"
+        },
+        "#90ee90": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-37.6"
+        },
+        "#228b22": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-33.3"
+        },
+        "#006400": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-36.3"
+        },
+        "#555555": {
+          "to": "#333333",
+          "reason": "gray-snapped-by-luminance"
+        }
+      },
+      "elements": 40,
+      "texts_preserved": true,
+      "problems": []
+    },
+    {
+      "figure": "fig02-rates.svg",
+      "output": "fig02-rates.svg",
+      "panel_label": "b",
+      "panel_label_found": true,
+      "changes": {
+        "color:#000000->#1a1a1a": 12,
+        "color:#00008b->#0072b2": 1,
+        "color:#006400->#009e73": 3,
+        "color:#00bfff->#56b4e9": 1,
+        "color:#32cd32->#009e73": 1,
+        "color:#4b0082->#cc79a7": 1,
+        "color:#555555->#333333": 1,
+        "color:#8b008b->#cc79a7": 1,
+        "color:#8b4513->#d55e00": 1,
+        "color:#9370db->#cc79a7": 1,
+        "color:#ff1493->#cc79a7": 1,
+        "color:#ff8c00->#e69f00": 1,
+        "font-family:Comic Sans MS->Arial": 13,
+        "font-size:13->14": 6,
+        "font-size:17->16": 1,
+        "panel-label:2->b": 1,
+        "stroke-width:0.6->0.8": 7
+      },
+      "color_map_applied": {
+        "#006400": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-36.3"
+        },
+        "#000000": {
+          "to": "#1a1a1a",
+          "reason": "gray-snapped-by-luminance"
+        },
+        "#32cd32": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-55.2"
+        },
+        "#ff8c00": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-20.4"
+        },
+        "#8b4513": {
+          "to": "#d55e00",
+          "reason": "nearest-categorical-deltaE-32.6"
+        },
+        "#ff1493": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-46.6"
+        },
+        "#8b008b": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-46.7"
+        },
+        "#00bfff": {
+          "to": "#56b4e9",
+          "reason": "nearest-categorical-deltaE-10.0"
+        },
+        "#00008b": {
+          "to": "#0072b2",
+          "reason": "nearest-categorical-deltaE-67.4"
+        },
+        "#9370db": {
+          "to": "#cc79a7",
+          "reason": "explicit-color_map"
+        },
+        "#4b0082": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-60.4"
+        },
+        "#555555": {
+          "to": "#333333",
+          "reason": "gray-snapped-by-luminance"
+        }
+      },
+      "elements": 25,
+      "texts_preserved": true,
+      "problems": []
+    },
+    {
+      "figure": "fig03-mechanism.svg",
+      "output": "fig03-mechanism.svg",
+      "panel_label": "c",
+      "panel_label_found": true,
+      "changes": {
+        "color:#008080->#009e73": 3,
+        "color:#008b8b->#009e73": 3,
+        "color:#2f4f4f->#0072b2": 9,
+        "color:#40e0d0->#009e73": 1,
+        "color:#696969->#777777": 2,
+        "color:#708090->#56b4e9": 1,
+        "color:#b22222->#d55e00": 3,
+        "color:#c71585->#cc79a7": 3,
+        "color:#daa520->#e69f00": 3,
+        "color:#db7093->#cc79a7": 1,
+        "color:#ff6347->#d55e00": 3,
+        "color:#ffb6c1->#cc79a7": 1,
+        "color:#ffe4b5->#e69f00": 1,
+        "font-family:Verdana->Arial": 10,
+        "font-size:10.5->10": 2,
+        "font-size:11->12": 6,
+        "font-size:15->16": 1,
+        "panel-label:(C)->c": 1,
+        "stroke-width:2.2->2": 12
+      },
+      "color_map_applied": {
+        "#008080": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-28.7"
+        },
+        "#ffe4b5": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-54.6"
+        },
+        "#daa520": {
+          "to": "#e69f00",
+          "reason": "nearest-categorical-deltaE-9.9"
+        },
+        "#2f4f4f": {
+          "to": "#0072b2",
+          "reason": "nearest-categorical-deltaE-41.4"
+        },
+        "#40e0d0": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-28.9"
+        },
+        "#ffb6c1": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-27.5"
+        },
+        "#db7093": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-13.0"
+        },
+        "#c71585": {
+          "to": "#cc79a7",
+          "reason": "nearest-categorical-deltaE-36.6"
+        },
+        "#008b8b": {
+          "to": "#009e73",
+          "reason": "nearest-categorical-deltaE-27.1"
+        },
+        "#ff6347": {
+          "to": "#d55e00",
+          "reason": "nearest-categorical-deltaE-23.7"
+        },
+        "#b22222": {
+          "to": "#d55e00",
+          "reason": "nearest-categorical-deltaE-32.3"
+        },
+        "#696969": {
+          "to": "#777777",
+          "reason": "gray-snapped-by-luminance"
+        },
+        "#708090": {
+          "to": "#56b4e9",
+          "reason": "nearest-categorical-deltaE-31.2"
+        }
+      },
+      "elements": 37,
+      "texts_preserved": true,
+      "problems": []
+    }
+  ],
+  "note": "Geometry, element order/count and text (except panel labels) are preserved and re-verified after writing."
+}

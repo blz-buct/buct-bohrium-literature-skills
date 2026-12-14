@@ -1,0 +1,16 @@
+{
+  "case_id": "SAMPLE-c6011c12-local",
+  "note": "Author-made sample case for local validation; not an official platform case. All values invented.",
+  "task": "Unify the style of fig01-fig03.svg to style-brief.json, keep every designated object (sun, catalyst-particle, co2-molecule) at its declared count, preserve all text and data values, deliver unified SVGs + reusable style_spec.json + asset_mapping.json + result.json.",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "outputs",
+      "style_spec",
+      "asset_mapping",
+      "consistency",
+      "limitations"
+    ]
+  }
+}

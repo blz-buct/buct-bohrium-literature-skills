@@ -1,0 +1,100 @@
+{
+  "spec_version": 1,
+  "name": "<series-name>-style",
+  "source": {
+    "derived_from": "reference figure(s) / journal spec / case brief - record which, with filenames",
+    "locked_on": "<date>",
+    "note": "Once locked, this file is the single source of truth; a new/replaced figure is styled from it, never from memory."
+  },
+  "canvas": {
+    "width_px": 640,
+    "height_px": 480,
+    "dpi": 300,
+    "margin_px": 24
+  },
+  "palette": {
+    "categorical": [
+      "#0072b2",
+      "#e69f00",
+      "#009e73",
+      "#d55e00",
+      "#56b4e9",
+      "#cc79a7"
+    ],
+    "grays": [
+      "#333333",
+      "#777777",
+      "#bbbbbb",
+      "#eeeeee"
+    ],
+    "background": "#ffffff",
+    "text": "#1a1a1a",
+    "axis": "#333333",
+    "roles": {
+      "<category-or-object>": "#0072b2"
+    },
+    "color_map": {
+      "<old-hex>": "#0072b2"
+    }
+  },
+  "typography": {
+    "font_family": "Arial",
+    "fallback": "Helvetica, sans-serif",
+    "sizes_pt": {
+      "title": 16,
+      "panel_label": 14,
+      "axis_label": 12,
+      "tick": 10,
+      "annotation": 10,
+      "legend": 10
+    },
+    "size_tiers_pt": [
+      16,
+      14,
+      12,
+      10
+    ],
+    "weights": {
+      "panel_label": "bold",
+      "title": "bold",
+      "body": "normal"
+    }
+  },
+  "strokes": {
+    "widths": {
+      "emphasis": 2.0,
+      "line": 1.2,
+      "axis": 0.8
+    },
+    "width_tiers": [
+      2.0,
+      1.2,
+      0.8
+    ],
+    "linejoin": "round",
+    "arrowhead": "filled triangle, length 3x stroke width, same in every figure",
+    "markers": {
+      "series_1": "circle",
+      "series_2": "square",
+      "series_3": "triangle"
+    }
+  },
+  "panel_labels": {
+    "convention": "lowercase-letter",
+    "position": "top-left inside panel",
+    "weight": "bold",
+    "size_pt": 14
+  },
+  "iconography": {
+    "<object>": "<one-line drawing recipe: shape, fill role, outline, relative size>"
+  },
+  "legend": {
+    "position": "same corner in every figure",
+    "swatch": "12x12 px square, 6 px gap",
+    "order": "fixed category order"
+  },
+  "accessibility": {
+    "colorblind_safe_palette": "okabe-ito",
+    "redundant_encoding": "direct labels + marker shapes"
+  }
+}

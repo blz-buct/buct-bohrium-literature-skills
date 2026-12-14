@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect x="0" y="0" width="640" height="480" fill="#ffffff"/>
+<text class="panel-label" x="18" y="34" font-family="Times New Roman" font-size="20" font-weight="bold" fill="#000000">A</text>
+<text x="320" y="40" font-family="Times New Roman" font-size="19" text-anchor="middle" fill="#8b0000">Photocatalytic CO2 reduction workflow</text>
+<g data-asset="sun">
+<circle cx="90" cy="110" r="26" fill="#ffd700" stroke="#ff8c00" stroke-width="3"/>
+<line x1="90" y1="66" x2="90" y2="78" stroke="#ff8c00" stroke-width="3"/>
+<line x1="90" y1="142" x2="90" y2="154" stroke="#ff8c00" stroke-width="3"/>
+<line x1="46" y1="110" x2="58" y2="110" stroke="#ff8c00" stroke-width="3"/>
+<line x1="122" y1="110" x2="134" y2="110" stroke="#ff8c00" stroke-width="3"/>
+</g>
+<text x="90" y="178" font-family="Times New Roman" font-size="13" text-anchor="middle" fill="#333333">sunlight</text>
+<line x1="150" y1="110" x2="215" y2="110" stroke="#0000ff" stroke-width="3"/>
+<polygon points="215,102 232,110 215,118" fill="#0000ff"/>
+<g data-asset="catalyst-particle">
+<circle cx="300" cy="110" r="34" fill="#9370db" stroke="#4b0082" stroke-width="3"/>
+<circle cx="286" cy="98" r="7" fill="#ffffff"/>
+<circle cx="312" cy="118" r="5" fill="#ffffff"/>
+<circle cx="300" cy="126" r="4" fill="#ffffff"/>
+</g>
+<text x="300" y="178" font-family="Times New Roman" font-size="13" text-anchor="middle" fill="#333333">catalyst</text>
+<line x1="352" y1="110" x2="417" y2="110" stroke="#0000ff" stroke-width="3"/>
+<polygon points="417,102 434,110 417,118" fill="#0000ff"/>
+<g data-asset="co2-molecule">
+<circle cx="470" cy="110" r="13" fill="#ff0000" stroke="#8b0000" stroke-width="2.5"/>
+<circle cx="508" cy="110" r="17" fill="#404040" stroke="#000000" stroke-width="2.5"/>
+<circle cx="546" cy="110" r="13" fill="#ff0000" stroke="#8b0000" stroke-width="2.5"/>
+</g>
+<text x="508" y="152" font-family="Times New Roman" font-size="13" text-anchor="middle" fill="#333333">CO2 feed</text>
+<rect x="70" y="230" width="150" height="64" fill="#add8e6" stroke="#0000ff" stroke-width="3"/>
+<text x="145" y="258" font-family="Times New Roman" font-size="14" text-anchor="middle" fill="#000080">1. absorption</text>
+<text x="145" y="280" font-family="Times New Roman" font-size="11" text-anchor="middle" fill="#000080">light harvesting</text>
+<line x1="220" y1="262" x2="252" y2="262" stroke="#0000ff" stroke-width="3"/>
+<polygon points="252,254 269,262 252,270" fill="#0000ff"/>
+<rect x="270" y="230" width="150" height="64" fill="#f0e68c" stroke="#b8860b" stroke-width="3"/>
+<text x="345" y="258" font-family="Times New Roman" font-size="14" text-anchor="middle" fill="#8b4513">2. charge separation</text>
+<text x="345" y="280" font-family="Times New Roman" font-size="11" text-anchor="middle" fill="#8b4513">e- / h+ pairs</text>
+<line x1="420" y1="262" x2="452" y2="262" stroke="#0000ff" stroke-width="3"/>
+<polygon points="452,254 469,262 452,270" fill="#0000ff"/>
+<rect x="470" y="230" width="130" height="64" fill="#90ee90" stroke="#228b22" stroke-width="3"/>
+<text x="535" y="258" font-family="Times New Roman" font-size="14" text-anchor="middle" fill="#006400">3. reaction</text>
+<text x="535" y="280" font-family="Times New Roman" font-size="11" text-anchor="middle" fill="#006400">CO + O2</text>
+<text x="320" y="350" font-family="Times New Roman" font-size="12" text-anchor="middle" fill="#555555">Sample figure (invented values) - three stages, left to right</text>
+</svg>

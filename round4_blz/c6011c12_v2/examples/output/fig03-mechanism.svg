@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect x="0" y="0" width="640" height="480" fill="#ffffff" />
+<text class="panel-label" x="14" y="30" font-family="Arial" font-size="14" fill="#009e73" font-weight="bold">c</text>
+<text x="320" y="38" font-family="Arial" font-size="16" text-anchor="middle" fill="#009e73">Charge-transfer mechanism</text>
+<g data-asset="sun">
+<circle cx="100" cy="96" r="20" fill="#e69f00" stroke="#e69f00" stroke-width="2" />
+</g>
+<text x="100" y="134" font-family="Arial" font-size="10" text-anchor="middle" fill="#0072b2">hv</text>
+<line x1="128" y1="110" x2="196" y2="150" stroke="#e69f00" stroke-width="2" />
+<polygon points="196,142 210,154 192,160" fill="#e69f00" />
+<g data-asset="catalyst-particle">
+<circle cx="270" cy="190" r="52" fill="#009e73" stroke="#009e73" stroke-width="2" />
+<circle cx="248" cy="172" r="9" fill="#ffffff" />
+<circle cx="292" cy="204" r="7" fill="#ffffff" />
+</g>
+<text x="270" y="266" font-family="Arial" font-size="12" text-anchor="middle" fill="#0072b2">semiconductor core</text>
+<g data-asset="catalyst-particle">
+<circle cx="430" cy="190" r="52" fill="#cc79a7" stroke="#cc79a7" stroke-width="2" />
+<circle cx="410" cy="170" r="9" fill="#ffffff" />
+<circle cx="450" cy="206" r="7" fill="#ffffff" />
+</g>
+<text x="430" y="266" font-family="Arial" font-size="12" text-anchor="middle" fill="#0072b2">co-catalyst shell</text>
+<line x1="326" y1="176" x2="372" y2="176" stroke="#cc79a7" stroke-width="2" />
+<polygon points="372,168 389,176 372,184" fill="#cc79a7" />
+<text x="350" y="162" font-family="Arial" font-size="12" text-anchor="middle" fill="#cc79a7">e-</text>
+<line x1="374" y1="214" x2="328" y2="214" stroke="#009e73" stroke-width="2" />
+<polygon points="328,206 311,214 328,222" fill="#009e73" />
+<text x="350" y="234" font-family="Arial" font-size="12" text-anchor="middle" fill="#009e73">h+</text>
+<g data-asset="co2-molecule">
+<circle cx="220" cy="340" r="11" fill="#d55e00" stroke="#d55e00" stroke-width="2" />
+<circle cx="252" cy="340" r="14" fill="#777777" stroke="#0072b2" stroke-width="2" />
+<circle cx="284" cy="340" r="11" fill="#d55e00" stroke="#d55e00" stroke-width="2" />
+</g>
+<text x="252" y="376" font-family="Arial" font-size="12" text-anchor="middle" fill="#0072b2">CO2 in</text>
+<line x1="312" y1="340" x2="372" y2="340" stroke="#0072b2" stroke-width="2" />
+<polygon points="372,332 389,340 372,348" fill="#0072b2" />
+<g data-asset="co2-molecule">
+<circle cx="440" cy="340" r="14" fill="#777777" stroke="#0072b2" stroke-width="2" />
+<circle cx="472" cy="340" r="11" fill="#d55e00" stroke="#d55e00" stroke-width="2" />
+</g>
+<text x="456" y="376" font-family="Arial" font-size="12" text-anchor="middle" fill="#0072b2">CO out</text>
+<text x="320" y="430" font-family="Arial" font-size="10" text-anchor="middle" fill="#56b4e9">Sample figure (invented) - electron and hole paths</text>
+</svg>

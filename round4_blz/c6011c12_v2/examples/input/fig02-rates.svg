@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect x="0" y="0" width="640" height="480" fill="#ffffff"/>
+<text class="panel-label" x="16" y="32" font-family="Comic Sans MS" font-size="22" fill="#006400">2</text>
+<text x="320" y="42" font-family="Comic Sans MS" font-size="17" text-anchor="middle" fill="#006400">CO production rate by catalyst</text>
+<line x1="90" y1="400" x2="580" y2="400" stroke="#000000" stroke-width="0.6"/>
+<line x1="90" y1="400" x2="90" y2="80" stroke="#000000" stroke-width="0.6"/>
+<rect x="130" y="280" width="70" height="120" fill="#32cd32" stroke="#006400" stroke-width="0.6"/>
+<rect x="240" y="220" width="70" height="180" fill="#ff8c00" stroke="#8b4513" stroke-width="0.6"/>
+<rect x="350" y="160" width="70" height="240" fill="#ff1493" stroke="#8b008b" stroke-width="0.6"/>
+<rect x="460" y="115" width="70" height="285" fill="#00bfff" stroke="#00008b" stroke-width="0.6"/>
+<text x="165" y="268" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000">12</text>
+<text x="275" y="208" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000">18</text>
+<text x="385" y="148" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000">24</text>
+<text x="495" y="103" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000">28.5</text>
+<text x="165" y="424" font-family="Comic Sans MS" font-size="12" text-anchor="middle" fill="#000000">bare</text>
+<text x="275" y="424" font-family="Comic Sans MS" font-size="12" text-anchor="middle" fill="#000000">doped</text>
+<text x="385" y="424" font-family="Comic Sans MS" font-size="12" text-anchor="middle" fill="#000000">core-shell</text>
+<text x="495" y="424" font-family="Comic Sans MS" font-size="12" text-anchor="middle" fill="#000000">core-shell + Au</text>
+<text x="335" y="456" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000">catalyst variant</text>
+<text x="34" y="240" font-family="Comic Sans MS" font-size="13" text-anchor="middle" fill="#000000" transform="rotate(-90 34 240)">rate (umol g-1 h-1)</text>
+<g data-asset="catalyst-particle">
+<circle cx="548" cy="76" r="14" fill="#9370db" stroke="#4b0082" stroke-width="0.6"/>
+<circle cx="542" cy="71" r="3" fill="#ffffff"/>
+<circle cx="553" cy="80" r="2.2" fill="#ffffff"/>
+</g>
+<text x="548" y="106" font-family="Comic Sans MS" font-size="10" text-anchor="middle" fill="#555555">catalyst</text>
+</svg>
