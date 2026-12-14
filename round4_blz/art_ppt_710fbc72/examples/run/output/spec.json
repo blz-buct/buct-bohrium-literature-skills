@@ -4,7 +4,7 @@
   "title": "长文档检索增强生成中的证据对齐",
   "task": "把这份论文草稿组织成 8 页组会汇报：保留每页的行级证据引用，套用 template-spec.json 中的学术模板，生成可编辑 pptx 与预检报告。",
   "task_statement_excerpt": "# 示例任务（与正式案例无关）\n\n把 `materials/paper.md` 组织成 8 页学术汇报，模板见 `template-spec.json`。\n\n要求：\n\n1. 每页覆盖论文主线的一段，封面与结论页不可省略；\n2. 每个要点写出 `materials/...#Lx-Ly` 形式的证据引用，脚本会解析成原文摘录；\n3. 至少一页图表、一页表格、一页双栏对比；\n4. 讲稿/备注必填；表格与柱状图中的数字必须能在引用摘录中找到，否则检查脚本判失败；\n5. 产物为可编辑 pptx、检查报告、结果 JSON，以及几何重建的 PDF 预览（预览会在 result.preview 中标明非逐像素渲染）。\n",
-  "generated_at": "2026-12-14T04:10:09+00:00",
+  "generated_at": "2026-12-14T04:13:16+00:00",
   "input_root": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_710fbc72\\examples\\run\\input",
   "requirements": {
     "target_slides": 8,
