@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "skill_version": "1.0.0",
-  "generated_at": "2026-12-14T04:01:55+00:00",
+  "generated_at": "2026-12-14T04:13:05+00:00",
   "case_id": "example-specdec-001",
   "status": "ok",
   "language": "en",
@@ -777,11 +777,11 @@
     ]
   },
   "build": {
-    "planned_at": "2026-12-14T04:01:55+00:00",
-    "built_at": "2026-12-14T04:01:56+00:00",
+    "planned_at": "2026-12-14T04:13:05+00:00",
+    "built_at": "2026-12-14T04:13:05+00:00",
     "deck_path": "demo.pptx",
     "deck_bytes": 48749,
-    "deck_sha256": "8530e56c41de77a4fe78934a406f2268742ea4a392c77699f59d683a2cd45cf7",
+    "deck_sha256": "32a3fc98c0b25b047157bb7ed130a711d6292f5f54e460a6f3094c89d24a1165",
     "actual_slide_count": 6,
     "zip_entries": 63,
     "writer": "python-pptx"

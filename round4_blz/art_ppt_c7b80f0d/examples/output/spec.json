@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "skill_version": "1.0.0",
-  "generated_at": "2026-12-14T04:01:52+00:00",
+  "generated_at": "2026-12-14T04:13:04+00:00",
   "status": "ok",
   "case": {
     "case_id": "example-specdec-001",
@@ -30,7 +30,7 @@
       ],
       "declared_in_case": true
     },
-    "input_dir": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4\\ppt_c7b80f0d\\examples\\minimal",
+    "input_dir": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_c7b80f0d\\examples\\minimal",
     "task_path": "task.md",
     "materials": [
       {

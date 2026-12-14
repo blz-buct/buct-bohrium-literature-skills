@@ -2,7 +2,7 @@
   "checks": [
     {
       "id": "deck_exists",
-      "message": "deck file exists: C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\demo.pptx",
+      "message": "deck file exists: C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_c7b80f0d\\examples\\output\\demo.pptx",
       "ok": true,
       "severity": "error"
     },
@@ -536,7 +536,7 @@
     },
     {
       "id": "plan_deck_sha256",
-      "message": "deck sha256 matches plan (8530e56c41de77a4)",
+      "message": "deck sha256 matches plan (32a3fc98c0b25b04)",
       "ok": true,
       "severity": "warning"
     },
@@ -571,16 +571,16 @@
       "severity": "error"
     }
   ],
-  "deck": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\demo.pptx",
+  "deck": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_c7b80f0d\\examples\\output\\demo.pptx",
   "deck_bytes": 48749,
-  "deck_sha256": "8530e56c41de77a4fe78934a406f2268742ea4a392c77699f59d683a2cd45cf7",
+  "deck_sha256": "32a3fc98c0b25b047157bb7ed130a711d6292f5f54e460a6f3094c89d24a1165",
   "expect_slides": null,
   "failures": [],
-  "generated_at": "2026-12-14T04:01:56+00:00",
-  "plan": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\plan.json",
+  "generated_at": "2026-12-14T04:13:05+00:00",
+  "plan": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_c7b80f0d\\examples\\output\\plan.json",
   "schema_version": "1.0",
   "slide_count": 6,
-  "spec": "C:\\Users\\38596\\AppData\\Local\\Temp\\c7btest\\spec.json",
+  "spec": "C:\\Users\\38596\\Documents\\deepseek-harness\\default-workspace\\buct\\round4_blz\\art_ppt_c7b80f0d\\examples\\output\\spec.json",
   "status": "pass",
   "strict": true,
   "summary": {
