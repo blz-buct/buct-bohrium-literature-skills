@@ -1,0 +1,55 @@
+{
+ "_note": "合成示意输入（虚构），非正式案例",
+ "case_id": "demo-c6011c12",
+ "output_contract": [
+  "case_id",
+  "status",
+  "style_config",
+  "unified_figures",
+  "asset_mapping",
+  "compliance_checks",
+  "exceptions"
+ ],
+ "figures": [
+  "fig1.svg",
+  "fig2.svg"
+ ],
+ "asset_mapping": {
+  "cell": "素材A-细胞.svg",
+  "protein": "素材B-蛋白.svg",
+  "arrow": "素材C-箭头.svg"
+ },
+ "style_rules": {
+  "palette": {
+   "primary": "#1f4e79",
+   "accent": "#e07b39",
+   "series1": "#4472c4"
+  },
+  "fonts": {
+   "title": {
+    "family": "Arial",
+    "size": 14
+   },
+   "label": {
+    "family": "Arial",
+    "size": 10
+   }
+  },
+  "icons": {
+   "arrow": {
+    "shape": "实线箭头",
+    "width": 2
+   },
+   "marker": {
+    "shape": "圆形",
+    "radius": 4
+   }
+  },
+  "object_styles": {
+   "cell": {
+    "fill": "#eaf1f8",
+    "stroke": "#1f4e79"
+   }
+  }
+ }
+}

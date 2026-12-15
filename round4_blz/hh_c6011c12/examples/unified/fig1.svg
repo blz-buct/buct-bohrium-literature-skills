@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100"><rect id="cell" x="10" y="10" width="50" height="50" fill="#eaf1f8" stroke="#1f4e79"/><text id="label" x="70" y="40" font-family="Arial" font-size="10" fill="#1f4e79">Cell</text></svg>
