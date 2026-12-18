@@ -1,0 +1,37 @@
+{
+  "spec_version": "1.0",
+  "case_id": "synthetic-public-interface",
+  "task": "Synthetic demonstration only: show two material calibration series by batch. This is not an organizer case answer.",
+  "sources": {
+    "main": {"path": "observations.csv", "format": "csv"}
+  },
+  "fields": {
+    "time_s": {"role": "sequence", "label": "Calibration time", "unit": "s"},
+    "mass_g": {"role": "continuous", "label": "Measured mass", "unit": "g"},
+    "material": {"role": "category", "label": "Material", "unit": ""},
+    "batch": {"role": "category", "label": "Synthetic batch", "unit": ""}
+  },
+  "data_policy": {"missing": "exclude", "duplicates": "keep", "max_categories": 8, "max_facets": 4},
+  "palette": {
+    "name": "Okabe-Ito",
+    "colors": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#000000"]
+  },
+  "font": {"family": ["DejaVu Sans"], "size_pt": 8},
+  "export": {"width_mm": 180, "height_mm": 92, "dpi": 320},
+  "figures": [
+    {
+      "id": "calibration_scatter",
+      "type": "scatter",
+      "source": "main",
+      "title": "Synthetic material calibration by batch",
+      "x": "time_s",
+      "y": "mass_g",
+      "group": "material",
+      "facet": "batch",
+      "category_orders": {"material": ["A", "B"], "batch": ["one", "two"]},
+      "x_scale": "linear",
+      "y_scale": "linear",
+      "n_labels": true
+    }
+  ]
+}
