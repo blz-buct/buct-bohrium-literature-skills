@@ -1,0 +1,219 @@
+{
+ "case_id": "SYN-ex",
+ "status": "success",
+ "editable_source": {
+  "path": "/app/output/presentation.pptx",
+  "format": "pptx",
+  "plan": "/app/output/plan.json",
+  "slides": 8,
+  "template": "target-template.pptx",
+  "sha256": "64117a0b0be597bacb556d33bf9e7b99bf160a9cbf171b26d5aaf0319ca29bce"
+ },
+ "export_artifact": {
+  "pdf": "/app/output/presentation.pdf",
+  "preview_png_dir": "/app/output/preview",
+  "pages": 8,
+  "renderer": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728",
+  "fonts_rendered": [
+   "Arial-BoldMT",
+   "Arial-ItalicMT",
+   "ArialMT",
+   "Georgia",
+   "LiberationSerif"
+  ],
+  "fonts_requested": [
+   "Arial",
+   "Georgia",
+   "Songti SC"
+  ],
+  "rendered": true
+ },
+ "content_map": {
+  "file": "/app/output/slide_evidence_map.json",
+  "markdown": "/app/output/slide_evidence_map.md",
+  "slides": [
+   {
+    "slide": 1,
+    "role": "title",
+    "title": "Journal-club talk (fictional example paper), 10 minutes",
+    "evidence": [],
+    "figure_or_table": null,
+    "source_line": ""
+   },
+   {
+    "slide": 2,
+    "role": "problem",
+    "title": "With few labels, can slope and rainfall help optical imagery?",
+    "evidence": [
+     "E003.2 (p.1)",
+     "E003.3 (p.1)"
+    ],
+    "figure_or_table": null,
+    "source_line": "Source: Sec. 1, p.1"
+   },
+   {
+    "slide": 3,
+    "role": "method",
+    "title": "Three input layers are fused and passed to a random forest",
+    "evidence": [
+     "E002.2 (p.1)",
+     "E004.4 (p.2)"
+    ],
+    "figure_or_table": "fig:1",
+    "source_line": "Source: Abstract, p.1; Sec. 2, p.2; Fig. 1, p.2"
+   },
+   {
+    "slide": 4,
+    "role": "method",
+    "title": "120 samples, a 70/30 split and a 312 km2 study area",
+    "evidence": [
+     "E004.1 (p.2)",
+     "E004.3 (p.2)"
+    ],
+    "figure_or_table": null,
+    "source_line": "Source: Sec. 2, p.2"
+   },
+   {
+    "slide": 5,
+    "role": "result",
+    "title": "The fused model reaches 91.2% accuracy, above both baselines",
+    "evidence": [
+     "E005.2 (p.2)"
+    ],
+    "figure_or_table": "fig:2",
+    "source_line": "Source: Sec. 3, p.2; Fig. 2, p.2"
+   },
+   {
+    "slide": 6,
+    "role": "result",
+    "title": "Recall also rises: 88% against 81% for the optical baseline",
+    "evidence": [
+     "E005.3 (p.2)"
+    ],
+    "figure_or_table": "tab:1",
+    "source_line": "Source: Sec. 3, p.2; Table 1, p.3"
+   },
+   {
+    "slide": 7,
+    "role": "limitation",
+    "title": "Accuracy falls to 76% where vegetation is sparse",
+    "evidence": [
+     "E006.2 (p.3)",
+     "E006.3 (p.3)"
+    ],
+    "figure_or_table": null,
+    "source_line": "Source: Sec. 4, p.3"
+   },
+   {
+    "slide": 8,
+    "role": "conclusion",
+    "title": "Fusion helps with 120 samples; generality is the open question",
+    "evidence": [
+     "E007.1 (p.3)",
+     "E007.2 (p.3)"
+    ],
+    "figure_or_table": null,
+    "source_line": "Source: Sec. 5, p.3"
+   }
+  ]
+ },
+ "compliance_checks": [
+  {
+   "check": "slide_count_matches_workorder",
+   "status": "pass",
+   "detail": "deck has 8 slides, workorder asks 8"
+  },
+  {
+   "check": "every_bullet_has_evidence_anchor",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "quotes_verbatim",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "numbers_and_units_in_cited_evidence",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "figures_not_mislabelled",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "notes_present_and_not_a_copy",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "density_limits",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "required_story_roles_present",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "uses_template_layouts_and_theme",
+   "status": "pass",
+   "detail": "layouts used: {\"Title Slide\": 1, \"Title and Content\": 4, \"Two Content\": 3}"
+  },
+  {
+   "check": "pdf_page_count_equals_slides",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "no_text_overflow",
+   "status": "pass",
+   "detail": "0 text boxes could not be matched in the PDF (unverified)"
+  },
+  {
+   "check": "glyphs_visible_in_render",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "pictures_rendered",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "fonts_as_requested",
+   "status": "substituted",
+   "detail": "rendered with: Arial-BoldMT, Arial-ItalicMT, ArialMT, Georgia, LiberationSerif"
+  },
+  {
+   "check": "no_auto_drafted_slides",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "check": "speaker_notes_in_file",
+   "status": "pass",
+   "detail": ""
+  }
+ ],
+ "exceptions": [
+  "[render info] FONT_SUBSTITUTED: theme font 'Songti SC' is not among the fonts embedded in the PDF (rendered with: Arial-BoldMT, Arial-ItalicMT, ArialMT, Georgia, LiberationSerif)"
+ ],
+ "_meta": {
+  "tool": "paper-slide-ledger",
+  "source": {
+   "pdf": "example-paper.pdf",
+   "pdf_sha256": "09f8d059dd9cc7e5cd92146c3d2c065a625b920b9f21212136ef1b3b24e6382a",
+   "pages": 3
+  },
+  "unfilled_fields": [],
+  "change_log": "/app/output/change_log.md",
+  "evidence_map": "/app/output/slide_evidence_map.json",
+  "generated_at": "(example)",
+  "elapsed_s": null
+ },
+ "_example_note": "EXAMPLE result.json produced by running the Skill on the FICTIONAL example paper (examples/make_example_paper.py) with a self-made 16:9 template. It is not an organiser case and not a score."
+}

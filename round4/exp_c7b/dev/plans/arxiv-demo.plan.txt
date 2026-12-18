@@ -1,0 +1,73 @@
+=== meta
+title: Deep learning for low-magnitude earthquake detection on a multi-level sensor network
+subtitle: Journal-club talk, 12 minutes
+language: en
+=== slide s1
+role: title
+title: Detecting small earthquakes with a CNN and a borehole array
+notes: Introduce the paper and the speaker role. Say that the talk follows the paper's own line: why small events matter, why one sensor is not enough, what the network does with four depths, and what it still misses. Mention the 12-minute budget.
+=== slide s2
+role: problem
+title: Small induced earthquakes are hard to tell from surface noise
+- Detecting low-magnitude events matters for hazard monitoring @E002.2
+- Existing detectors still confuse local noise with weak events @E002.5
+- On a single sensor, deep and surface sources can look the same @E019.5
+notes: Open with why anyone cares about micro-earthquakes, then land on the real difficulty. A weak signal from below and a local noise burst can produce the same trace on one sensor, which is exactly the confusion the paper attacks. Keep this slide to one idea and move on quickly.
+transition: So what does a second and third sensor buy us?
+=== slide s3
+role: method
+title: Moveout across four depths separates events from noise
+- Each station has four geophones at 50, 100, 150 and 200 meters @E002.8
+- Events and surface noise show opposite moveout patterns @E019.6
+- The whole borehole record is one training example @E002.9
+figure: fig:2 own
+notes: Point at the figure and read the moveout from top to bottom. The audience should see that the pattern is a property of the whole borehole, not of one trace. This is the central idea, so slow down here and let people look at the picture before reading any bullet.
+transition: Next, the network that learns this pattern.
+qa: Why four depths rather than one? ?? On one sensor the two sources can look alike, the borehole gives the direction of travel. @E019.5
+=== slide s4
+role: method
+title: A small three-layer CNN reads the borehole record
+- Three convolutional layers, each followed by max-pooling @E035.1 @E035.2
+- Two fully connected layers and a single output neuron: event or noise @E035.3
+- Trained with Adam, batch size 64, 14 epochs @E045.1
+figure: fig:5 schematic
+notes: This is the architecture diagram, not a result, so do not read numbers off it. The point is that the model is small and was chosen empirically; the training recipe fits on one line. If someone asks about depth of the network, say the authors report picking it after trying several architectures.
+transition: Now the test on two months of continuous data.
+=== slide s5
+role: result
+title: The CNN reaches 88.9% precision on two months of data
+- CNN precision on the two-month dataset: 88.9% @E050.1 || "We evaluate the precision of the CNN model on the two-month dataset to be 88.9%"
+- STA/LTA does not exceed 67% precision at any threshold @E050.1
+- It flags 45 windows: 40 true events, 5 false detections @E046.1 @E046.2
+figure: fig:11 own
+notes: Read the figure as a trade-off: strict thresholds raise precision but detect almost nothing. The CNN sits above the whole STA/LTA curve. Emphasise the two numbers that matter, 88.9 and 67, and keep the 45 windows as supporting detail. If asked about recall, the paper reports 20 of 23 cataloged events.
+transition: How many of those detections are new?
+qa: How many cataloged events did it miss? ?? It picked 20 of the 23 cataloged events; the three misses were very low magnitude and buried under noise. @E046.3 @E046.4
+=== slide s6
+role: result
+title: It finds 20 low-magnitude events missing from the catalog
+- 20 more low-magnitude events were picked than the catalog lists @E046.7
+- Detected events roughly double compared with the original catalog @E020.3
+notes: This is the practical payoff. Stress that these were checked manually against the catalog, so they are not just model output. Do not claim the catalog was wrong, only incomplete for small events. Leave the appendix table as the backup if someone wants the list.
+transition: And what does it cost in labelled data?
+=== slide s7
+role: result
+title: A small labelled set was enough
+- Only 3,991 labels, augmented to 17 times more training data @E054.3
+- Earlier deep learning studies used hundreds of thousands to millions of labels @E054.1
+notes: This slide is about effort, not accuracy. The authors attribute the small data need to the moveout feature, which gives the network a strong discriminating signal. Be careful to say earlier studies used other tasks and networks, so this is a rough comparison.
+transition: Now the limits.
+=== slide s8
+role: limitation
+title: Events buried under noise are still missed
+- The model cannot detect events buried under noise @E055.1
+- Training used only events a human could confirm visually @E055.3
+notes: Say plainly that the training labels came from visible events, so masked events were never shown to the network. The authors suggest template matching as a way to prepare better training data. This is the honest boundary of the result and should not be rushed.
+transition: To wrap up.
+=== slide s9
+role: conclusion
+title: Multi-level sensing makes a small CNN a strong detector
+- CNN performs better than STA/LTA and template matching on this dataset @E052.2
+- It can give detection results in real time once trained @E052.6
+notes: Close on the single message: use the geometry of the array, not just more data. Mention that the test is one network and one two-month window, so the claim is about this dataset. Invite questions on the training set or the comparison methods.
+=== 

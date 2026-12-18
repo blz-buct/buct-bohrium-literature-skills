@@ -1,0 +1,71 @@
+=== meta
+title: Few-shot landslide identification from terrain and rainfall features
+subtitle: Journal-club talk (fictional example paper), 10 minutes
+language: en
+=== story
+problem: Early landslide identification has to work with very few labelled samples. @E002.1 @E003.3
+approach: Fuse optical imagery, slope and seven-day rainfall in a random forest. @E002.2 @E004.4
+finding: With 120 samples the fused model reaches 91.2% accuracy, 6.5 points above the optical baseline. @E002.3
+limit: Trained on one catchment; accuracy falls to 76% where vegetation cover is below 15%. @E002.4 @E006.2
+conclusion: Fusion helps, but transfer to other catchments is untested. @E006.3 @E007.2
+=== slide s1
+role: title
+title: Few-shot landslide identification from terrain and rainfall features
+notes: Introduce the paper and say it is a fictional study used to demonstrate the workflow. State the one question of the talk: with only 120 labelled samples, do slope and rainfall add anything to optical imagery? Mention that the talk ends with where the method fails.
+=== slide s2
+role: problem
+title: With few labels, can slope and rainfall help optical imagery?
+- Most pipelines depend on thousands of hand labels @E003.2
+- The paper asks what happens with only 120 samples @E003.3
+notes: Set up why label scarcity is the real constraint, not model size. The number to keep in mind is 120, because every result later is conditional on it. If asked why not label more, the paper simply fixes the budget to make the question sharp.
+transition: So what exactly was built?
+=== slide s3
+role: method
+title: Three input layers are fused and passed to a random forest
+- Inputs: optical imagery, slope, seven-day rainfall @E002.2
+- Classifier: random forest with 200 trees @E004.4
+figure: fig:1 schematic
+notes: Walk the schematic left to right: three feature sources, one fusion step, one classifier. This is a design diagram, not a result, so do not read numbers from it. If someone asks about the rainfall window, it is the previous seven days, in millimetres.
+transition: Next, the data budget.
+qa: How were the 120 samples split? ?? 48 landslide and 72 non-landslide samples; 70% for training and 30% for testing. @E004.3
+=== slide s8
+role: method
+order: 3.5
+title: 120 samples, a 70/30 split and a 312 km2 study area
+- Study area of 312 km2 in an invented catchment @E004.1
+- 120 labelled samples: 48 landslide, 72 non-landslide @E004.3
+- 70% of samples for training, 30% for testing @E004.3
+notes: This is the whole data budget in one slide, so the audience can judge every later number against it. Stress that the test set is only about 36 samples, which is why differences of a few points should be read with care. The study area is fictional, as is everything in this example.
+transition: Now the evidence on the test set.
+=== slide s4
+role: result
+title: The fused model reaches 91.2% accuracy, above both baselines
+- Fused model: 91.2% overall accuracy @E005.2 || "The fused model reaches 91.2%"
+- Optical-only baseline: 84.7% @E005.2
+- Slope-only baseline: 79.3% @E005.2
+figure: fig:2 own
+notes: Read the bar chart left to right and stop at the gap between the first two bars: that gap is the contribution of slope and rainfall. Do not oversell the slope-only bar, it is just a second baseline. If asked for significance, say the paper reports none, so treat the gap as indicative.
+transition: Does it also find the landslides, not just classify correctly?
+=== slide s5
+role: result
+title: Recall also rises: 88% against 81% for the optical baseline
+- Fused model recovers 88% of landslides @E005.3
+- Optical baseline recovers 81% @E005.3
+table: tab:1
+notes: The table gives accuracy and recall together; point at the recall column only. The practical meaning is fewer missed landslides for the same labelling effort. If asked about false alarms, the paper does not report them.
+transition: Now the part the authors are honest about.
+=== slide s6
+role: limitation
+title: Accuracy falls to 76% where vegetation is sparse
+- Trained on a single catchment @E006.2
+- Accuracy drops to 76% where vegetation cover is below 15% @E006.2
+- Transfer to other catchments needs testing @E006.3
+notes: Say plainly that the model has seen one catchment only. The authors suggest optical features separate poorly on bare ground, which is an explanation, not a tested cause. This is the boundary of the claim and should get time.
+transition: To close.
+=== slide s7
+role: conclusion
+title: Fusion helps with 120 samples; generality is the open question
+- 91.2% accuracy with 120 labelled samples, 6.5 points above optical only @E007.1
+- Next: more catchments and a vegetation index @E007.2
+notes: Close on two sentences: the fusion helps under a tight label budget, and nobody should assume it transfers. Invite questions on the split or the baselines. Keep the next-steps bullet short because it is a plan, not a result.
+=== 

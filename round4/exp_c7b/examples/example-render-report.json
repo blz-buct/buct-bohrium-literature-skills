@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "pages": 8,
+ "errors": 0,
+ "warnings": 0,
+ "unverified_boxes": 0,
+ "fonts_rendered": [
+  "Arial-BoldMT",
+  "Arial-ItalicMT",
+  "ArialMT",
+  "Georgia",
+  "LiberationSerif"
+ ],
+ "fonts_requested": [
+  "Arial",
+  "Georgia",
+  "Songti SC"
+ ],
+ "version": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728",
+ "seconds": 6.1,
+ "issues": [
+  {
+   "level": "info",
+   "code": "FONT_SUBSTITUTED",
+   "slide": null,
+   "msg": "theme font 'Songti SC' is not among the fonts embedded in the PDF (rendered with: Arial-BoldMT, Arial-ItalicMT, ArialMT, Georgia, LiberationSerif)"
+  }
+ ],
+ "_note": "EXAMPLE output of `pslide.py render` on the fictional example paper - not an organiser case, not a score."
+}

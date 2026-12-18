@@ -1,0 +1,9 @@
+=== slide s9
+role: result
+title: Accuracy of the three models side by side
+layout: title_only
+figure: fig:2 own
+- Fused model: 91.2% overall accuracy @E005.2
+notes: Use this wide view when the audience wants the comparison without the bullets. The point is the ranking, fused first and slope-only last, which is also the order of the paper's discussion. Keep any numbers on the chart rather than on the slide.
+transition: Back to the story.
+===
