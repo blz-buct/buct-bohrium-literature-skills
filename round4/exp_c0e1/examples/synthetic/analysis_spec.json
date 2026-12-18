@@ -1,0 +1,39 @@
+{
+  "schema_version": "stat-analysis-spec/1.0",
+  "title": "Synthetic end-to-end skill example (not an official case)",
+  "case_id": "synthetic-only",
+  "sample_design": "Synthetic paired before/after measurements and independent arms/strata; one intentional exact duplicate and one missing response retained under explicit rules.",
+  "alpha": 0.05,
+  "seed": 2026,
+  "duplicate_policy": "keep",
+  "multiple_comparison": "holm",
+  "variables": [
+    {"field": "id", "type": "categorical"},
+    {"field": "arm", "type": "categorical"},
+    {"field": "stratum", "type": "categorical"},
+    {"field": "outcome", "type": "categorical"},
+    {"field": "before", "type": "numeric", "unit": "synthetic unit"},
+    {"field": "after", "type": "numeric", "unit": "synthetic unit"},
+    {"field": "response", "type": "numeric", "unit": "synthetic unit"},
+    {"field": "predictor", "type": "numeric", "unit": "synthetic predictor unit"},
+    {"field": "constant", "type": "numeric", "unit": "synthetic unit"}
+  ],
+  "descriptives": ["before", "after", "response", "predictor", "constant"],
+  "practical_thresholds": {"arm_welch": 1.0, "before_after": 0.5},
+  "analyses": [
+    {"id": "arm_welch", "method": "welch_t", "value": "response", "group": "arm", "group_order": ["A", "B"]},
+    {"id": "before_after", "method": "paired_t", "wide_fields": ["before", "after"]},
+    {"id": "before_after_rank", "method": "wilcoxon", "wide_fields": ["before", "after"]},
+    {"id": "strata_aov", "method": "anova", "value": "response", "group": "stratum", "group_order": ["a", "b", "c"]},
+    {"id": "strata_kw", "method": "kruskal", "value": "response", "group": "stratum", "group_order": ["a", "b", "c"]},
+    {"id": "arm_outcome_chi", "method": "chi_square", "row": "arm", "column": "outcome"},
+    {"id": "linear_association", "method": "pearson", "x": "predictor", "y": "response"},
+    {"id": "rank_association", "method": "spearman", "x": "predictor", "y": "response"},
+    {"id": "unadjusted_slope", "method": "ols_simple", "x": "predictor", "y": "response"}
+  ],
+  "figures": [
+    {"id": "response_by_stratum", "type": "boxplot", "field": "response", "group": "stratum", "group_order": ["a", "b", "c"], "title": "Synthetic response by stratum"},
+    {"id": "response_histogram", "type": "histogram", "field": "response", "bins": 7, "title": "Synthetic response distribution"},
+    {"id": "response_scatter", "type": "scatter", "x": "predictor", "y": "response", "title": "Synthetic predictor and response"}
+  ]
+}

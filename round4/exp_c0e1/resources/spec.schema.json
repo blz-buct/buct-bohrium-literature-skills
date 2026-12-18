@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Predeclared statistical analysis specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "sample_design", "alpha", "multiple_comparison", "variables", "analyses", "figures"],
+  "properties": {
+    "schema_version": {"const": "stat-analysis-spec/1.0"},
+    "title": {"type": "string"},
+    "case_id": {"type": ["string", "null"]},
+    "sample_design": {"type": "string", "minLength": 1},
+    "alpha": {"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 1},
+    "seed": {"type": "integer", "minimum": 0},
+    "query": {"type": "string", "description": "Exactly one SELECT or allow-listed schema PRAGMA for SQLite."},
+    "duplicate_policy": {"enum": ["keep", "exclude_exact_rows"]},
+    "multiple_comparison": {"enum": ["none", "holm"]},
+    "descriptives": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "practical_thresholds": {"type": "object", "additionalProperties": {"type": "number", "exclusiveMinimum": 0}},
+    "variables": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["field", "type"],
+        "properties": {
+          "field": {"type": "string", "minLength": 1},
+          "type": {"enum": ["numeric", "categorical"]},
+          "unit": {"type": "string"},
+          "description": {"type": "string"}
+        },
+        "allOf": [{"if": {"properties": {"type": {"const": "numeric"}}}, "then": {"required": ["unit"]}}]
+      }
+    },
+    "analyses": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "method"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "method": {"enum": ["welch_t", "student_t", "mann_whitney", "paired_t", "wilcoxon", "anova", "kruskal", "chi_square", "fisher", "pearson", "spearman", "ols_simple"]},
+          "value": {"type": "string"}, "group": {"type": "string"},
+          "pair_id": {"type": "string"}, "condition": {"type": "string"},
+          "wide_fields": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"type": "string"}},
+          "row": {"type": "string"}, "column": {"type": "string"},
+          "x": {"type": "string"}, "y": {"type": "string"},
+          "group_order": {"type": "array", "minItems": 2, "uniqueItems": true},
+          "condition_order": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true}
+        },
+        "allOf": [
+          {"if": {"properties": {"method": {"enum": ["welch_t", "student_t", "mann_whitney", "anova", "kruskal"]}}}, "then": {"required": ["value", "group"]}},
+          {"if": {"properties": {"method": {"enum": ["paired_t", "wilcoxon"]}}}, "then": {"oneOf": [{"required": ["wide_fields"]}, {"required": ["value", "condition", "pair_id"]}]}},
+          {"if": {"properties": {"method": {"enum": ["chi_square", "fisher"]}}}, "then": {"required": ["row", "column"]}},
+          {"if": {"properties": {"method": {"enum": ["pearson", "spearman", "ols_simple"]}}}, "then": {"required": ["x", "y"]}}
+        ]
+      }
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "type"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+          "type": {"enum": ["boxplot", "histogram", "scatter"]},
+          "field": {"type": "string"}, "group": {"type": "string"},
+          "x": {"type": "string"}, "y": {"type": "string"},
+          "title": {"type": "string"},
+          "bins": {"type": "integer", "minimum": 1, "maximum": 100},
+          "group_order": {"type": "array", "minItems": 2, "uniqueItems": true}
+        },
+        "allOf": [
+          {"if": {"properties": {"type": {"const": "boxplot"}}}, "then": {"required": ["field", "group"]}},
+          {"if": {"properties": {"type": {"const": "histogram"}}}, "then": {"required": ["field"]}},
+          {"if": {"properties": {"type": {"const": "scatter"}}}, "then": {"required": ["x", "y"]}}
+        ]
+      }
+    }
+  }
+}
